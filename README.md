@@ -1,6 +1,8 @@
 # leetcode-mastery
 
-Interview-grade LeetCode practice for **Bobur Tukhtamurodov** — pattern-first, tested, production-clean Python.
+Interview-grade LeetCode practice for **Bobur Tukhtamurodov** ([GitHub](https://github.com/boburjon98) · [LeetCode](https://leetcode.com/u/boburjon98/)).
+
+**Primary language: Python 3.** Solutions are written and submitted in Python. C++ is not the focus of this track (Python is the interview language of choice here).
 
 Not a dump of accepted submissions. Each problem teaches a **reusable pattern**, states **time/space**, and ships with **unit tests**.
 
