@@ -49,6 +49,8 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3998 | Transform Binary String Using Subsequence Sort | Contests | Accepted | Python3; ones window; bilingual |
 | 2026-12-16 | 4007 | Widest Possible Fence | Contests | Accepted | Python3; height pairs; bilingual |
 | 2026-12-16 | 4010 | Maximize Pair Strength Using GCD | Contests | Accepted | Python3; pair + gcd; bilingual |
+| 2026-12-16 | 4016 | Maximum Area of Two Non-Overlapping Square Submatrices | Contests | Accepted | Python3; square DP + BS; bilingual |
+| 2026-12-16 | 4017 | Peaks in Array II | Contests | Accepted | Python3; segtree peaks; bilingual |
 | 2026-12-16 | 4022 | K-th Digit in Infinite String | Contests | Accepted | Python3; digit math; bilingual |
 | 2026-12-16 | 4023 | Elevator Requests II | Contests | Accepted | Python3; interval DP; bilingual |
 | 2026-12-16 | 4038 | Count Integers Appearing in a Single Block | Contests | Accepted | Python3; block counts; bilingual |
@@ -59,6 +61,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4055 | Count Shadow Pairs II | Contests | Accepted | Python3; merge + mono stack; bilingual |
 | 2026-12-16 | 4058 | Maximum Pulse Value After One Subarray Rotation | Contests | Accepted | Python3; alt prefix; bilingual |
 | 2026-12-16 | 4059 | Lexicographically Largest Power Array | Contests | Accepted | Python3; bit groups; bilingual |
+| 2026-12-16 | 4061 | Minimum Queen Moves to Reach Target | Contests | Accepted | Python3; chess cases; bilingual |
 | 2026-12-16 | 4063 | Longest Subarray Divisible by K (One Negation I) | Contests | Accepted | Python3; window 2x; bilingual |
 | 2026-12-16 | 4064 | Longest Subarray Divisible by K (One Negation II) | Contests | Accepted | Python3; prefix mod; bilingual |
 | 2026-12-16 | 4067 | Longest Subarray With Restricted Pair Sums | Contests | Accepted | Python3; freq window; bilingual |

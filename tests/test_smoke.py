@@ -226,6 +226,30 @@ def test_maximize_pair_strength_using_gcd():
     assert s.maxPairStrength([3, 3]) == 1
 
 
+def test_maximum_area_two_non_overlapping_square_submatrices():
+    s = load(
+        "13-contests/4016-maximum-area-of-two-non-overlapping-square-submatrices.py"
+    )
+    assert s.maxArea([[1, 1, 1, 0], [1, 1, 1, 1], [0, 0, 1, 1]]) == 4
+    assert s.maxArea([[0, 1], [1, 0]]) == 1
+    assert s.maxArea([[0, 0], [0, 1]]) == 0
+
+
+def test_peaks_in_array_ii():
+    s = load("13-contests/4017-peaks-in-array-ii.py")
+    assert s.countOfPeaks([1, 3, 2, 4], [[1, 0, 3], [2, 1, 1], [1, 0, 3]]) == [
+        2,
+        0,
+    ]
+    assert s.countOfPeaks([9, 8, 9, 8], [[1, 1, 3], [2, 2, 1], [1, 0, 2]]) == [
+        1,
+        0,
+    ]
+    assert s.countOfPeaks(
+        [3, 6, 2, 7, 1], [[1, 1, 3], [2, 3, 0], [1, 0, 4]]
+    ) == [0, 3]
+
+
 def test_kth_digit_in_infinite_string():
     s = load("13-contests/4022-k-th-digit-in-infinite-string.py")
     assert s.kthDigit(4) == 4
@@ -327,6 +351,13 @@ def test_count_subarrays_with_distant_sums():
     assert s.distantSubarrays([1, 2, 1], 4, 1) == 5
     assert s.distantSubarrays([2, -1, 3], 2, 2) == 2
     assert s.distantSubarrays([-3, 1, 2], 0, 3) == 2
+
+
+def test_minimum_queen_moves_to_reach_target():
+    s = load("13-contests/4061-minimum-queen-moves-to-reach-target.py")
+    assert s.minQueenMoves([8, 1], [1, 8]) == 1
+    assert s.minQueenMoves([4, 2], [1, 3]) == 2
+    assert s.minQueenMoves([1, 1], [1, 1]) == 0
 
 
 def test_maximum_pulse_value_after_one_subarray_rotation():
