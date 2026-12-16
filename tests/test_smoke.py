@@ -141,6 +141,23 @@ def test_number_of_pairs_after_increment():
     ) == [1, 0]
 
 
+def test_exactly_one_consecutive_set_bits_pair():
+    s = load("13-contests/3950-exactly-one-consecutive-set-bits-pair.py")
+    assert s.consecutiveSetBits(6) is True
+    assert s.consecutiveSetBits(5) is False
+    assert s.consecutiveSetBits(7) is False
+    assert s.consecutiveSetBits(12) is True
+
+
+def test_palindromic_subarray_sum():
+    s = load("13-contests/3985-palindromic-subarray-sum.py")
+    assert s.getSum([10, 10]) == 20
+    assert s.getSum([1, 2, 3, 2, 1, 5, 6]) == 9
+    assert s.getSum([7, 1, 2, 1, 7, 3, 4, 3, 4]) == 18
+    assert s.getSum([1, 2, 3, 4, 5]) == 5
+    assert s.getSum([1000]) == 1000
+
+
 def test_max_sum_m_non_overlapping_subarrays_i():
     s = load("13-contests/3956-maximum-sum-of-m-non-overlapping-subarrays-i.py")
     assert s.maximumSum([4, 1, -5, 2], 2, 1, 3) == 7
@@ -257,6 +274,13 @@ def test_max_product_pair_with_target_sum():
     assert s.maxProductPair([1, 2, 3, 4], 5) == [2, 1]
     assert s.maxProductPair([-3, -1, 4, 2], 1) == [3, 1]
     assert s.maxProductPair([3, 3, 5], 6) == [-1, -1]
+
+
+def test_longest_resilient_subarray_i():
+    s = load("13-contests/4075-longest-resilient-subarray-i.py")
+    assert s.resilientSubarray([2, 4, 6, 3], 2) == 3
+    assert s.resilientSubarray([1, 4, 7, 1], 3) == 4
+    assert s.resilientSubarray([5, 5, 4, 8], 4) == 2
 
 
 def test_min_interval_selection_cover_targets():
