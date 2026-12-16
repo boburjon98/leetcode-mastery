@@ -45,6 +45,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |
 | 2026-12-16 | 3985 | Palindromic Subarray Sum | Contests | Accepted | Python3; Manacher + prefix; bilingual |
+| 2026-12-16 | 3993 | Maximum Value of an Alternating Sequence | Contests | Accepted | Python3; O(1) formula; bilingual |
 | 2026-12-16 | 3998 | Transform Binary String Using Subsequence Sort | Contests | Accepted | Python3; ones window; bilingual |
 | 2026-12-16 | 4007 | Widest Possible Fence | Contests | Accepted | Python3; height pairs; bilingual |
 | 2026-12-16 | 4010 | Maximize Pair Strength Using GCD | Contests | Accepted | Python3; pair + gcd; bilingual |
@@ -52,6 +53,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4023 | Elevator Requests II | Contests | Accepted | Python3; interval DP; bilingual |
 | 2026-12-16 | 4038 | Count Integers Appearing in a Single Block | Contests | Accepted | Python3; block counts; bilingual |
 | 2026-12-16 | 4045 | Count Robot Groups | Contests | Accepted | Python3; R→L greedy; bilingual |
+| 2026-12-16 | 4051 | Count Subarrays with Distant Sums | Contests | Accepted | Python3; prefix + BIT; bilingual |
 | 2026-12-16 | 4053 | Minimum Operations to Make Every Element Palindromic | Contests | Accepted | Python3; pals + bisect; bilingual |
 | 2026-12-16 | 4054 | Count Shadow Pairs I | Contests | Accepted | Python3; mono stack; bilingual |
 | 2026-12-16 | 4055 | Count Shadow Pairs II | Contests | Accepted | Python3; merge + mono stack; bilingual |

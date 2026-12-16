@@ -179,6 +179,13 @@ def test_palindromic_subarray_sum():
     assert s.getSum([1000]) == 1000
 
 
+def test_maximum_value_of_an_alternating_sequence():
+    s = load("13-contests/3993-maximum-value-of-an-alternating-sequence.py")
+    assert s.maximumValue(4, 3, 5) == 12
+    assert s.maximumValue(2, 4, 3) == 7
+    assert s.maximumValue(1, 9, 5) == 9
+
+
 def test_transform_binary_string_using_subsequence_sort():
     s = load("13-contests/3998-transform-binary-string-using-subsequence-sort.py")
     assert s.transformStr("101", ["1?1", "0?1", "0?0"]) == [True, True, False]
@@ -313,6 +320,13 @@ def test_longest_subarray_with_restricted_pair_sums():
     assert s.maxSubarray([2, 3, 5, 3, 2, 1]) == 3
     assert s.maxSubarray([3, 4, 5, 6]) == 4
     assert s.maxSubarray([3, 1, 2]) == 2
+
+
+def test_count_subarrays_with_distant_sums():
+    s = load("13-contests/4051-count-subarrays-with-distant-sums.py")
+    assert s.distantSubarrays([1, 2, 1], 4, 1) == 5
+    assert s.distantSubarrays([2, -1, 3], 2, 2) == 2
+    assert s.distantSubarrays([-3, 1, 2], 0, 3) == 2
 
 
 def test_maximum_pulse_value_after_one_subarray_rotation():
