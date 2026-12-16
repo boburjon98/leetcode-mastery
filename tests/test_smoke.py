@@ -127,6 +127,20 @@ def test_kth_largest():
 # --- 13-contests (session + WC532) ---
 
 
+def test_number_of_pairs_after_increment():
+    s = load("13-contests/3943-number-of-pairs-after-increment.py")
+    assert s.numberOfPairs([1, 2], [3, 4], [[2, 5], [1, 0, 0, 2], [2, 5]]) == [
+        2,
+        1,
+    ]
+    assert s.numberOfPairs(
+        [1, 1], [2, 2, 3], [[2, 4], [1, 0, 1, 1], [2, 4]]
+    ) == [2, 6]
+    assert s.numberOfPairs(
+        [2, 5, 8, 4], [1, 3, 8], [[2, 9], [1, 1, 2, 1], [2, 10]]
+    ) == [1, 0]
+
+
 def test_max_sum_m_non_overlapping_subarrays_i():
     s = load("13-contests/3956-maximum-sum-of-m-non-overlapping-subarrays-i.py")
     assert s.maximumSum([4, 1, -5, 2], 2, 1, 3) == 7
@@ -147,6 +161,13 @@ def test_count_integers_single_block():
     s = load("13-contests/4038-count-integers-appearing-in-a-single-block.py")
     assert s.countSpecialIntegers([1, 2, 2, 1]) == 1
     assert s.countSpecialIntegers([3, 3, 1, 2, 2, 1]) == 2
+
+
+def test_count_robot_groups():
+    s = load("13-contests/4045-count-robot-groups.py")
+    assert s.countGroups([1, 5, 6, 20], [4, 3, 2, 3], 1) == 2
+    assert s.countGroups([1, 5, 9], [3, 2, 2], 2) == 2
+    assert s.countGroups([9], [8], 5) == 1
 
 
 def test_min_ops_every_element_palindromic():
