@@ -148,6 +148,12 @@ def test_count_shadow_pairs_ii():
     assert s.shadowPairs([6, 7, 8, 9]) == 3
 
 
+def test_lex_largest_power_array():
+    s = load("13-contests/4059-lexicographically-largest-power-array.py")
+    assert s.largestPower([7, 5]) == [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2]
+    assert s.largestPower([3, 1, 7]) == [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3]
+
+
 def test_longest_subarray_one_negation_ii():
     s = load(
         "13-contests/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii.py"
@@ -155,6 +161,15 @@ def test_longest_subarray_one_negation_ii():
     assert s.longestSubarray([4, 1, 2], 3) == 3
     assert s.longestSubarray([5, 3, 4], 7) == 2
     assert s.longestSubarray([2, 2, 5], 6) == 2
+
+
+def test_max_alternating_sum_one_deletion():
+    s = load(
+        "13-contests/4072-maximum-alternating-subarray-sum-with-one-deletion.py"
+    )
+    assert s.maxAlternatingSum([5, -5, 1]) == 11
+    assert s.maxAlternatingSum([10, -5, -100]) == 110
+    assert s.maxAlternatingSum([4, 7]) == 7
 
 
 def test_min_interval_selection_cover_targets():
