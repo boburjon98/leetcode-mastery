@@ -12,6 +12,7 @@ Update after each LeetCode submit.
 | | 15 | 3Sum | Two Pointers | | |
 | | 11 | Container With Most Water | Two Pointers | | |
 | 2026-12-16 | 26 | Remove Duplicates from Sorted Array | Two Pointers | Accepted | Python3; bilingual writeup |
+| 2026-12-16 | 41 | First Missing Positive | Arrays & Hashing | Accepted | Python3; cyclic place; bilingual |
 | 2026-12-16 | 88 | Merge Sorted Array | Two Pointers | Accepted | Python3; bilingual writeup |
 | | 121 | Best Time to Buy and Sell Stock | Sliding Window | | |
 | | 3 | Longest Substring Without Repeating | Sliding Window | | |
@@ -49,6 +50,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4130 | Time Needed to Receive Candy | Contests | Accepted | Python3 |
 | 2026-12-16 | 4132 | Valid Prefix Sum Rearrangement | Contests | Accepted | C++ submit → Python writeup |
 | 2026-12-16 | 4133 | Longest Mirror Subsequence | Contests | Accepted | C++ submit → Python writeup |
+| 2026-12-16 | 4135 | Minimum Steps to Target Cell | Contests | Accepted | Python3; grid BFS; bilingual |
 | 2026-12-16 | 4136 | Minimum Operations to Make Array Palindromic | Contests | Accepted | C++ submit → Python writeup |
 | 2026-12-16 | 4137 | Sort Array Using Prefix Reversals II | Contests | Accepted | Python3; Dijkstra |
 | 2026-12-16 | 4139 | Longest Subsequence With Prime Differences I | Contests | Accepted | WC532 Virtual |

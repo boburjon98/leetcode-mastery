@@ -21,6 +21,13 @@ def test_two_sum():
     assert s.twoSum([2, 7, 11, 15], 9) == [0, 1]
 
 
+def test_first_missing_positive():
+    s = load("01-arrays-hashing/0041-first-missing-positive.py")
+    assert s.firstMissingPositive([1, 2, 0]) == 3
+    assert s.firstMissingPositive([3, 4, -1, 1]) == 2
+    assert s.firstMissingPositive([7, 8, 9, 11, 12]) == 1
+
+
 def test_contains_duplicate():
     s = load("01-arrays-hashing/0217-contains-duplicate.py")
     assert s.containsDuplicate([1, 2, 3, 1]) is True
@@ -125,6 +132,13 @@ def test_count_consistent_subarrays_ii():
     assert s.countConsistent([5, 3, 1, 2]) == 6
     assert s.countConsistent([1, 1, 1]) == 6
     assert s.countConsistent([0]) == 1
+
+
+def test_min_steps_to_target_cell():
+    s = load("13-contests/4135-minimum-steps-to-target-cell.py")
+    assert s.minStepsToTarget([[3, 12, 0], [0, 3, 8]], [1, 2]) == 4
+    assert s.minStepsToTarget([[6, 12], [3, 9]], [1, 1]) == -1
+    assert s.minStepsToTarget([[1]], [0, 0]) == 1
 
 
 def test_count_frequency_staircase_ii():
