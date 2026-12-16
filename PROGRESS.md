@@ -40,6 +40,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3943 | Number of Pairs After Increment | Contests | Accepted | Python3; sqrt decomp; bilingual |
 | 2026-12-16 | 3956 | Maximum Sum of M Non-Overlapping Subarrays I | Contests | Accepted | Python3; DP + deque; bilingual |
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
+| 2026-12-16 | 4010 | Maximize Pair Strength Using GCD | Contests | Accepted | Python3; pair + gcd; bilingual |
 | 2026-12-16 | 4038 | Count Integers Appearing in a Single Block | Contests | Accepted | Python3; block counts; bilingual |
 | 2026-12-16 | 4045 | Count Robot Groups | Contests | Accepted | Python3; R→L greedy; bilingual |
 | 2026-12-16 | 4053 | Minimum Operations to Make Every Element Palindromic | Contests | Accepted | Python3; pals + bisect; bilingual |

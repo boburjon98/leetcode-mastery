@@ -157,6 +157,13 @@ def test_max_sum_m_non_overlapping_subarrays_ii():
     assert s.maximumSum([-3, -4, -1], 2, 1, 2) == -1
 
 
+def test_maximize_pair_strength_using_gcd():
+    s = load("13-contests/4010-maximize-pair-strength-using-gcd.py")
+    assert s.maxPairStrength([2, 3, 5]) == 15
+    assert s.maxPairStrength([4, 6, 8]) == 12
+    assert s.maxPairStrength([3, 3]) == 1
+
+
 def test_count_integers_single_block():
     s = load("13-contests/4038-count-integers-appearing-in-a-single-block.py")
     assert s.countSpecialIntegers([1, 2, 2, 1]) == 1
