@@ -228,6 +228,12 @@ def test_min_cost_even_xor_parity():
     assert s.minActivationCost([[0, 1, 5], [0, 2, 7], [0, 3, 9]], [1, 3, 5, 9]) == -1
 
 
+def test_find_the_mirror_exception():
+    s = load("13-contests/4125-find-the-mirror-exception.py")
+    assert s.findMirrorException([19, 18, 18, 18, 91]) == 18
+    assert s.findMirrorException([7]) == -1
+
+
 def test_count_valid_k_distance_strings():
     s = load("13-contests/4126-count-valid-k-distance-strings.py")
     assert s.countValidStrings(3, 1) == 16250

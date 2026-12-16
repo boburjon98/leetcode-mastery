@@ -50,6 +50,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4121 | Minimum Cost to Make All Array Elements Equal | Contests | Accepted | C++ submit → Python writeup |
 | 2026-12-16 | 4122 | Earliest Signal Activation Times | Contests | Accepted | Python3; heap sim; bilingual |
 | 2026-12-16 | 4123 | Minimum Cost to Delete Array | Contests | Accepted | C++ submit → Python writeup |
+| 2026-12-16 | 4125 | Find the Mirror Exception | Contests | Accepted | Python3; set + reverse; bilingual |
 | 2026-12-16 | 4126 | Count Valid K-Distance Strings | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 4127 | Maximum Billboard Revenue | Contests | Accepted | Python3 |
 | 2026-12-16 | 4128 | Weighted Range Sum Queries | Contests | Accepted | Python3; Fenwick |
