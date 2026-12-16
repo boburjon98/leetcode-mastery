@@ -127,6 +127,22 @@ def test_kth_largest():
 # --- 13-contests (session + WC532) ---
 
 
+def test_longest_subarray_one_negation_ii():
+    s = load(
+        "13-contests/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii.py"
+    )
+    assert s.longestSubarray([4, 1, 2], 3) == 3
+    assert s.longestSubarray([5, 3, 4], 7) == 2
+    assert s.longestSubarray([2, 2, 5], 6) == 2
+
+
+def test_repeated_string_match_ii():
+    s = load("13-contests/4105-repeated-string-match-ii.py")
+    assert s.repeatedStringMatch("ab", "abab", 2, 1) is True
+    assert s.repeatedStringMatch("abc", "bc", 2, 3) is False
+    assert s.repeatedStringMatch("abcd", "cdab", 2, 1) is True
+
+
 def test_count_valid_suffix_sorts_ii():
     s = load("13-contests/4109-count-valid-suffix-sorts-ii.py")
     assert s.countSuffix([2, 2, 3], [2, 2, 3, 2, 1, 3, 2, 2]) == [1, 1, 0, 0, 0, 1]
@@ -138,6 +154,14 @@ def test_game_of_divisible_sums():
     assert s.maxDifference([3, 6, 4]) == 5
     assert s.maxDifference([6, 1, 2, 1, 2]) == 12
     assert s.maxDifference([3, 3, 4, 5]) == -3
+
+
+def test_min_ops_mountain_array_i():
+    s = load("13-contests/4118-minimum-operations-to-make-mountain-array-i.py")
+    assert s.minOperations([2, 2, 3]) == 2
+    assert s.minOperations([9, 4, 9]) == 6
+    assert s.minOperations([5, 7, 7, 4]) == 1
+    assert s.minOperations([1, 2]) == -1
 
 
 def test_count_consistent_subarrays_ii():
