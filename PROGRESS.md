@@ -39,6 +39,8 @@ Update after each LeetCode submit.
 
 | 2026-12-16 | 4095 | Count Frequency Staircase Subarrays II | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 4100 | Minimum Cost Path With Even XOR Parity | Contests | Accepted | Python3; tree DP; bilingual |
+| 2026-12-16 | 4109 | Count Valid Suffix Sorts II | Contests | Accepted | Python3; Z + window; bilingual |
+| 2026-12-16 | 4113 | Game of Divisible Sums | Contests | Accepted | Python3; game DP; bilingual |
 | 2026-12-16 | 4114 | Count Consistent Subarrays II | Contests | Accepted | Python3; mono stack; bilingual |
 | 2026-12-16 | 4117 | Minimum Range After Sum Operations | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 4119 | Minimum Set Bits in a Valid Integer | Contests | Accepted | Python3; SOS DP; bilingual |

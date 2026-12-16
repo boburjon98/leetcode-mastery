@@ -127,6 +127,19 @@ def test_kth_largest():
 # --- 13-contests (session + WC532) ---
 
 
+def test_count_valid_suffix_sorts_ii():
+    s = load("13-contests/4109-count-valid-suffix-sorts-ii.py")
+    assert s.countSuffix([2, 2, 3], [2, 2, 3, 2, 1, 3, 2, 2]) == [1, 1, 0, 0, 0, 1]
+    assert s.countSuffix([5, 6, 5], [5, 6, 5, 5, 6, 5]) == [2, 1, 0, 2]
+
+
+def test_game_of_divisible_sums():
+    s = load("13-contests/4113-game-of-divisible-sums.py")
+    assert s.maxDifference([3, 6, 4]) == 5
+    assert s.maxDifference([6, 1, 2, 1, 2]) == 12
+    assert s.maxDifference([3, 3, 4, 5]) == -3
+
+
 def test_count_consistent_subarrays_ii():
     s = load("13-contests/4114-count-consistent-subarrays-ii.py")
     assert s.countConsistent([5, 3, 1, 2]) == 6
