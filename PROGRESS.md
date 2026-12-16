@@ -35,9 +35,11 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-16 | 4100 | Minimum Cost Path With Even XOR Parity | Contests | Accepted | Python3; tree DP; bilingual |
 | 2026-12-16 | 4117 | Minimum Range After Sum Operations | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 4121 | Minimum Cost to Make All Array Elements Equal | Contests | Accepted | C++ submit → Python writeup |
 | 2026-12-16 | 4123 | Minimum Cost to Delete Array | Contests | Accepted | C++ submit → Python writeup |
+| 2026-12-16 | 4126 | Count Valid K-Distance Strings | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 4127 | Maximum Billboard Revenue | Contests | Accepted | Python3 |
 | 2026-12-16 | 4128 | Weighted Range Sum Queries | Contests | Accepted | Python3; Fenwick |
 | 2026-12-16 | 4130 | Time Needed to Receive Candy | Contests | Accepted | Python3 |

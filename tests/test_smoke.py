@@ -110,6 +110,21 @@ def test_kth_largest():
 # --- 13-contests (session + WC532) ---
 
 
+def test_min_cost_even_xor_parity():
+    s = load("13-contests/4100-minimum-cost-path-with-even-xor-parity.py")
+    assert s.minActivationCost(
+        [[0, 1, 4], [0, 2, 6], [0, 3, 3], [3, 4, 5]], [3, 1, 7, 1, 3]
+    ) == 7
+    assert s.minActivationCost([[0, 1, 5], [1, 2, 10]], [1, 7, 3]) == 5
+    assert s.minActivationCost([[0, 1, 5], [0, 2, 7], [0, 3, 9]], [1, 3, 5, 9]) == -1
+
+
+def test_count_valid_k_distance_strings():
+    s = load("13-contests/4126-count-valid-k-distance-strings.py")
+    assert s.countValidStrings(3, 1) == 16250
+    assert s.countValidStrings(3, 2) == 16900
+
+
 def test_min_range_after_sum_ops():
     s = load("13-contests/4117-minimum-range-after-sum-operations.py")
     assert s.minRange(9, 2, 5) == 5
