@@ -149,6 +149,13 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_maximum_total_value():
+    s = load("13-contests/3971-maximum-total-value.py")
+    assert s.maxTotalValue([6, 5, 4], [2, 1, 1], 4) == 19
+    assert s.maxTotalValue([7, 2, 2], [3, 2, 1], 2) == 11
+    assert s.maxTotalValue([4, 3], [5, 4], 5) == 7
+
+
 def test_palindromic_subarray_sum():
     s = load("13-contests/3985-palindromic-subarray-sum.py")
     assert s.getSum([10, 10]) == 20
@@ -274,6 +281,13 @@ def test_max_product_pair_with_target_sum():
     assert s.maxProductPair([1, 2, 3, 4], 5) == [2, 1]
     assert s.maxProductPair([-3, -1, 4, 2], 1) == [3, 1]
     assert s.maxProductPair([3, 3, 5], 6) == [-1, -1]
+
+
+def test_longest_subarray_with_restricted_pair_sums():
+    s = load("13-contests/4067-longest-subarray-with-restricted-pair-sums.py")
+    assert s.maxSubarray([2, 3, 5, 3, 2, 1]) == 3
+    assert s.maxSubarray([3, 4, 5, 6]) == 4
+    assert s.maxSubarray([3, 1, 2]) == 2
 
 
 def test_longest_resilient_subarray_i():
