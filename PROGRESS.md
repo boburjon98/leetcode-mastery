@@ -11,6 +11,7 @@ Update after each LeetCode submit.
 | | 125 | Valid Palindrome | Two Pointers | | |
 | | 15 | 3Sum | Two Pointers | | |
 | | 11 | Container With Most Water | Two Pointers | | |
+| 2026-12-16 | 26 | Remove Duplicates from Sorted Array | Two Pointers | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 88 | Merge Sorted Array | Two Pointers | Accepted | Python3; bilingual writeup |
 | | 121 | Best Time to Buy and Sell Stock | Sliding Window | | |
 | | 3 | Longest Substring Without Repeating | Sliding Window | | |
@@ -37,6 +38,7 @@ Update after each LeetCode submit.
 
 | 2026-12-16 | 4095 | Count Frequency Staircase Subarrays II | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 4100 | Minimum Cost Path With Even XOR Parity | Contests | Accepted | Python3; tree DP; bilingual |
+| 2026-12-16 | 4114 | Count Consistent Subarrays II | Contests | Accepted | Python3; mono stack; bilingual |
 | 2026-12-16 | 4117 | Minimum Range After Sum Operations | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 4121 | Minimum Cost to Make All Array Elements Equal | Contests | Accepted | C++ submit → Python writeup |
 | 2026-12-16 | 4122 | Earliest Signal Activation Times | Contests | Accepted | Python3; heap sim; bilingual |

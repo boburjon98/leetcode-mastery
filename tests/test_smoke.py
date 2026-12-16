@@ -37,6 +37,16 @@ def test_max_area():
     assert s.maxArea([1, 8, 6, 2, 5, 4, 8, 3, 7]) == 49
 
 
+def test_remove_duplicates_sorted_array():
+    s = load("02-two-pointers/0026-remove-duplicates-from-sorted-array.py")
+    a = [1, 1, 2]
+    assert s.removeDuplicates(a) == 2
+    assert a[:2] == [1, 2]
+    b = [0, 0, 1, 1, 1, 2, 2, 3, 3, 4]
+    assert s.removeDuplicates(b) == 5
+    assert b[:5] == [0, 1, 2, 3, 4]
+
+
 def test_merge_sorted_array():
     s = load("02-two-pointers/0088-merge-sorted-array.py")
     a = [1, 2, 3, 0, 0, 0]
@@ -108,6 +118,13 @@ def test_kth_largest():
 
 
 # --- 13-contests (session + WC532) ---
+
+
+def test_count_consistent_subarrays_ii():
+    s = load("13-contests/4114-count-consistent-subarrays-ii.py")
+    assert s.countConsistent([5, 3, 1, 2]) == 6
+    assert s.countConsistent([1, 1, 1]) == 6
+    assert s.countConsistent([0]) == 1
 
 
 def test_count_frequency_staircase_ii():
