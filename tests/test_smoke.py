@@ -141,6 +141,25 @@ def test_min_steps_to_target_cell():
     assert s.minStepsToTarget([[1]], [0, 0]) == 1
 
 
+def test_decrypt_the_message():
+    s = load("13-contests/4131-decrypt-the-message.py")
+    assert s.decryptMessage("abc#1") == "zab"
+    assert s.decryptMessage("az#2 bcd#27") == "yx abc"
+
+
+def test_min_set_bits_valid_integer():
+    s = load("13-contests/4119-minimum-set-bits-in-a-valid-integer.py")
+    assert s.minSetBits([6, 7, 3], 2) == 1
+    assert s.minSetBits([3, 5, 12], 1) == 2
+    assert s.minSetBits([2, 1], 2) == -1
+
+
+def test_k_step_array_simulation():
+    s = load("13-contests/4134-k-step-array-simulation.py")
+    assert s.simulateArray([3, 1, 2, 4, 2], 1) == [3, 0, 2, 5, 2]
+    assert s.simulateArray([1, 1, 2, 2], 2) == [-1, -1, 2, 2]
+
+
 def test_count_frequency_staircase_ii():
     s = load("13-contests/4095-count-frequency-staircase-subarrays-ii.py")
     assert s.countStaircase([5, 8, 8, 2, 2, 2]) == 9

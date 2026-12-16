@@ -41,6 +41,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4100 | Minimum Cost Path With Even XOR Parity | Contests | Accepted | Python3; tree DP; bilingual |
 | 2026-12-16 | 4114 | Count Consistent Subarrays II | Contests | Accepted | Python3; mono stack; bilingual |
 | 2026-12-16 | 4117 | Minimum Range After Sum Operations | Contests | Accepted | Python3; bilingual writeup |
+| 2026-12-16 | 4119 | Minimum Set Bits in a Valid Integer | Contests | Accepted | Python3; SOS DP; bilingual |
 | 2026-12-16 | 4121 | Minimum Cost to Make All Array Elements Equal | Contests | Accepted | C++ submit → Python writeup |
 | 2026-12-16 | 4122 | Earliest Signal Activation Times | Contests | Accepted | Python3; heap sim; bilingual |
 | 2026-12-16 | 4123 | Minimum Cost to Delete Array | Contests | Accepted | C++ submit → Python writeup |
@@ -48,8 +49,10 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4127 | Maximum Billboard Revenue | Contests | Accepted | Python3 |
 | 2026-12-16 | 4128 | Weighted Range Sum Queries | Contests | Accepted | Python3; Fenwick |
 | 2026-12-16 | 4130 | Time Needed to Receive Candy | Contests | Accepted | Python3 |
+| 2026-12-16 | 4131 | Decrypt the Message | Contests | Accepted | Python3; Caesar; bilingual |
 | 2026-12-16 | 4132 | Valid Prefix Sum Rearrangement | Contests | Accepted | C++ submit → Python writeup |
 | 2026-12-16 | 4133 | Longest Mirror Subsequence | Contests | Accepted | C++ submit → Python writeup |
+| 2026-12-16 | 4134 | K-Step Array Simulation | Contests | Accepted | Python3; simulate; bilingual |
 | 2026-12-16 | 4135 | Minimum Steps to Target Cell | Contests | Accepted | Python3; grid BFS; bilingual |
 | 2026-12-16 | 4136 | Minimum Operations to Make Array Palindromic | Contests | Accepted | C++ submit → Python writeup |
 | 2026-12-16 | 4137 | Sort Array Using Prefix Reversals II | Contests | Accepted | Python3; Dijkstra |
