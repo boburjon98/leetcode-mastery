@@ -31,6 +31,7 @@ Target cadence: **2–4 quality problems / day** beats 20 rushed ones.
 | 10 | Graphs | BFS / DFS / topo | Ready |
 | 11 | 1D DP | Optimal substructure on sequences | Ready |
 | 12 | 2D DP | Grid / string alignment | Ready |
+| 13 | Contests / recent | Weekly & biweekly accepts + bilingual notes | Ready |
 
 ## Repo layout
 
@@ -38,8 +39,9 @@ Target cadence: **2–4 quality problems / day** beats 20 rushed ones.
 solutions/<pattern>/<id>-<slug>.py
 tests/test_smoke.py
 PROGRESS.md
-scripts/new_problem.py
 ```
+
+Contest / recent accepts live under `solutions/13-contests/` with **Uzbek + English** approach notes in each file docstring.
 
 ## Quick start
 

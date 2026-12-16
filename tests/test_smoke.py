@@ -92,3 +92,102 @@ def test_course_schedule():
 def test_kth_largest():
     s = load("08-heap-priority-queue/0215-kth-largest-element-in-an-array.py")
     assert s.findKthLargest([3, 2, 1, 5, 6, 4], 2) == 5
+
+
+# --- 13-contests (session + WC532) ---
+
+
+def test_min_range_after_sum_ops():
+    s = load("13-contests/4117-minimum-range-after-sum-operations.py")
+    assert s.minRange(9, 2, 5) == 5
+    assert s.minRange(5, 7, 6) == 2
+    assert s.minRange(3, 3, 3) == 0
+
+
+def test_min_cost_make_equal():
+    s = load("13-contests/4121-minimum-cost-to-make-all-array-elements-equal.py")
+    assert s.minCost([1, 2, 3]) == 4
+    assert s.minCost([3, 3, 3, 6, 3, 3]) == 9
+    assert s.minCost([3, 4, 4, 5, 4, 4, 3]) == 20
+
+
+def test_min_cost_delete_array():
+    s = load("13-contests/4123-minimum-cost-to-delete-array.py")
+    assert s.minCost([2, -7, 3, -5]) == -7
+    assert s.minCost([4, 0, -5, 2]) == 1
+    assert s.minCost([7, -8, 1]) == 8
+
+
+def test_max_billboard_revenue():
+    s = load("13-contests/4127-maximum-billboard-revenue.py")
+    assert s.maxRevenue([1, 5, 9], [2, 3, 4], 4, 2) == 10
+    assert s.maxRevenue([1, 3, 5], [2, 6, 3], 2, 2) == 12
+    assert s.maxRevenue([1, 3, 5], [2, 3, 2], 2, 2) == 7
+
+
+def test_weighted_range_sum_queries():
+    s = load("13-contests/4128-weighted-range-sum-queries.py")
+    assert s.rangeWeightedSum(
+        [1, 2, 3, 4, 5], [[2, 0, 2], [1, 2, 6], [2, 1, 3], [2, 3, 4]]
+    ) == [14, 26, 14]
+    assert s.rangeWeightedSum([10, 20], [[1, 0, 5], [1, 1, 15]]) == []
+
+
+def test_time_needed_to_receive_candy():
+    s = load("13-contests/4130-time-needed-to-receive-candy.py")
+    assert s.candyDistribution(9, 15) == 5
+    assert s.candyDistribution(6, 16) == 5
+    assert s.candyDistribution(7, 3) == 0
+
+
+def test_valid_prefix_sum_rearrangement():
+    s = load("13-contests/4132-valid-prefix-sum-rearrangement.py")
+    assert s.rearrangeArray([3, 1, 4, 2], 5) == [1, 2, 3, 4]
+    assert s.rearrangeArray([1, 2, 3], 6) == []
+
+
+def test_longest_mirror_subsequence():
+    s = load("13-contests/4133-longest-mirror-subsequence.py")
+    assert s.longestMirrorSubsequence([4, -5, 9, 2, 3, -4]) == 5
+    assert s.longestMirrorSubsequence([1, 2, 1, 2]) == 4
+    assert s.longestMirrorSubsequence([1, 2, 3]) == 1
+
+
+def test_min_ops_array_palindromic():
+    s = load("13-contests/4136-minimum-operations-to-make-array-palindromic.py")
+    assert s.minOperations([1, 2, 3, 3, 1, 4]) == 2
+    assert s.minOperations([1, 2, 3, 4, 5]) == 2
+    assert s.minOperations([3, 4, 3]) == 0
+
+
+def test_sort_prefix_reversals_ii():
+    s = load("13-contests/4137-sort-array-using-prefix-reversals-ii.py")
+    assert s.sortArray([3, 2, 0, 1], [2, 3, 4], [2, 3, 7]) == 9
+    assert s.sortArray([2, 1, 0], [2, 1], [5, 8]) == -1
+    assert s.sortArray([0, 1, 3, 2], [2, 3, 4], [1, 1, 9]) == 12
+
+
+def test_prime_diff_subsequence_i():
+    s = load("13-contests/4139-longest-subsequence-with-prime-differences-i.py")
+    assert s.longestGoodSubsequence([5, 20, 11]) == 2
+    assert s.longestGoodSubsequence([12, 5, 10, 13, 15, 6]) == 3
+
+
+def test_count_pairs_digit_sum_gap():
+    s = load("13-contests/4140-count-pairs-with-equal-digit-sum-and-index-gap.py")
+    assert s.countPairs([12, 21, 30, 3], 1) == 6
+    assert s.countPairs([13, 23, 5, 31], 2) == 1
+    assert s.countPairs([5], 1) == 0
+
+
+def test_prime_diff_subsequence_ii():
+    s = load("13-contests/4141-longest-subsequence-with-prime-differences-ii.py")
+    assert s.longestGoodSubsequence([1, 4, 6, 10]) == 3
+    assert s.longestGoodSubsequence([1, 4, 10, 9, 6]) == 4
+
+
+def test_smallest_balanced_split_queries():
+    s = load("13-contests/4142-smallest-balanced-split-queries.py")
+    assert s.balancedSplits("abcba", ["ac", "aa", "bb", "yz"]) == [-1, 0, 1, 0]
+    assert s.balancedSplits("aabbc", ["ac", "ab", "cc", "dz"]) == [2, 1, -1, 0]
+    assert s.balancedSplits("ab", ["ab", "aa", "yz"]) == [0, -1, 0]

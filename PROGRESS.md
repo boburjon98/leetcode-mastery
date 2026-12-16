@@ -34,8 +34,23 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-16 | 4117 | Minimum Range After Sum Operations | Contests | Accepted | Python3; bilingual writeup |
+| 2026-12-16 | 4121 | Minimum Cost to Make All Array Elements Equal | Contests | Accepted | C++ submit → Python writeup |
+| 2026-12-16 | 4123 | Minimum Cost to Delete Array | Contests | Accepted | C++ submit → Python writeup |
+| 2026-12-16 | 4127 | Maximum Billboard Revenue | Contests | Accepted | Python3 |
+| 2026-12-16 | 4128 | Weighted Range Sum Queries | Contests | Accepted | Python3; Fenwick |
+| 2026-12-16 | 4130 | Time Needed to Receive Candy | Contests | Accepted | Python3 |
+| 2026-12-16 | 4132 | Valid Prefix Sum Rearrangement | Contests | Accepted | C++ submit → Python writeup |
+| 2026-12-16 | 4133 | Longest Mirror Subsequence | Contests | Accepted | C++ submit → Python writeup |
+| 2026-12-16 | 4136 | Minimum Operations to Make Array Palindromic | Contests | Accepted | C++ submit → Python writeup |
+| 2026-12-16 | 4137 | Sort Array Using Prefix Reversals II | Contests | Accepted | Python3; Dijkstra |
+| 2026-12-16 | 4139 | Longest Subsequence With Prime Differences I | Contests | Accepted | WC532 Virtual |
+| 2026-12-16 | 4140 | Count Pairs With Equal Digit Sum and Index Gap | Contests | Accepted | WC532 Virtual |
+| 2026-12-16 | 4141 | Longest Subsequence With Prime Differences II | Contests | Accepted | WC532 Virtual |
+| 2026-12-16 | 4142 | Smallest Balanced Split Queries | Contests | Accepted | WC532 Virtual |
+
 ## Contests / rating notes
 
 | Date | Contest | Rank / Rating | Takeaway |
 |------|---------|---------------|----------|
-| | | | |
+| 2026-12-16 | Weekly Contest 532 (Virtual) | 4/4 Accepted | Prime-diff subsequences, digit-sum pairs, balanced splits |
