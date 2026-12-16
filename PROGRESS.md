@@ -11,6 +11,7 @@ Update after each LeetCode submit.
 | | 125 | Valid Palindrome | Two Pointers | | |
 | | 15 | 3Sum | Two Pointers | | |
 | | 11 | Container With Most Water | Two Pointers | | |
+| 2026-12-16 | 88 | Merge Sorted Array | Two Pointers | Accepted | Python3; bilingual writeup |
 | | 121 | Best Time to Buy and Sell Stock | Sliding Window | | |
 | | 3 | Longest Substring Without Repeating | Sliding Window | | |
 | | 20 | Valid Parentheses | Stack | | |

@@ -37,6 +37,19 @@ def test_max_area():
     assert s.maxArea([1, 8, 6, 2, 5, 4, 8, 3, 7]) == 49
 
 
+def test_merge_sorted_array():
+    s = load("02-two-pointers/0088-merge-sorted-array.py")
+    a = [1, 2, 3, 0, 0, 0]
+    s.merge(a, 3, [2, 5, 6], 3)
+    assert a == [1, 2, 2, 3, 5, 6]
+    b = [1]
+    s.merge(b, 1, [], 0)
+    assert b == [1]
+    c = [0]
+    s.merge(c, 0, [1], 1)
+    assert c == [1]
+
+
 def test_stock():
     s = load("03-sliding-window/0121-best-time-to-buy-and-sell-stock.py")
     assert s.maxProfit([7, 1, 5, 3, 6, 4]) == 5
