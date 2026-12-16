@@ -179,6 +179,33 @@ def test_palindromic_subarray_sum():
     assert s.getSum([1000]) == 1000
 
 
+def test_create_grid_with_exactly_k_paths_i():
+    s = load("13-contests/3988-create-grid-with-exactly-k-paths-i.py")
+
+    def count_paths(g):
+        if not g:
+            return None
+        m, n = len(g), len(g[0])
+        if g[0][0] == "#" or g[m - 1][n - 1] == "#":
+            return 0
+        dp = [[0] * n for _ in range(m)]
+        dp[0][0] = 1
+        for i in range(m):
+            for j in range(n):
+                if g[i][j] == "#" or (i == 0 and j == 0):
+                    continue
+                dp[i][j] = (dp[i - 1][j] if i else 0) + (
+                    dp[i][j - 1] if j else 0
+                )
+        return dp[m - 1][n - 1]
+
+    g1 = s.createGrid(2, 3, 2)
+    assert count_paths(g1) == 2
+    g2 = s.createGrid(3, 3, 4)
+    assert count_paths(g2) == 4
+    assert s.createGrid(1, 4, 2) == []
+
+
 def test_maximum_value_of_an_alternating_sequence():
     s = load("13-contests/3993-maximum-value-of-an-alternating-sequence.py")
     assert s.maximumValue(4, 3, 5) == 12
@@ -217,6 +244,13 @@ def test_widest_possible_fence():
     s = load("13-contests/4007-widest-possible-fence.py")
     assert s.maximumWidth([1, 3, 2, 5, 7, 5, 4, 2, 1]) == 4
     assert s.maximumWidth([2, 3, 7]) == 1
+
+
+def test_minimum_possible_maximum_waiting_time():
+    s = load("13-contests/4009-minimum-possible-maximum-waiting-time.py")
+    assert s.minMaxWaitingTime([6, 8, 4, 6, 5], [16, 13]) == 6
+    assert s.minMaxWaitingTime([10, 15], [12, 17]) == 0
+    assert s.minMaxWaitingTime([10, 5], [8, 8]) == -1
 
 
 def test_maximize_pair_strength_using_gcd():

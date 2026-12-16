@@ -45,9 +45,11 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |
 | 2026-12-16 | 3985 | Palindromic Subarray Sum | Contests | Accepted | Python3; Manacher + prefix; bilingual |
+| 2026-12-16 | 3988 | Create Grid With Exactly K Paths I | Contests | Accepted | Python3; construct k≤4; bilingual |
 | 2026-12-16 | 3993 | Maximum Value of an Alternating Sequence | Contests | Accepted | Python3; O(1) formula; bilingual |
 | 2026-12-16 | 3998 | Transform Binary String Using Subsequence Sort | Contests | Accepted | Python3; ones window; bilingual |
 | 2026-12-16 | 4007 | Widest Possible Fence | Contests | Accepted | Python3; height pairs; bilingual |
+| 2026-12-16 | 4009 | Minimum Possible Maximum Waiting Time | Contests | Accepted | Python3; knapsack + BS DP; bilingual |
 | 2026-12-16 | 4010 | Maximize Pair Strength Using GCD | Contests | Accepted | Python3; pair + gcd; bilingual |
 | 2026-12-16 | 4016 | Maximum Area of Two Non-Overlapping Square Submatrices | Contests | Accepted | Python3; square DP + BS; bilingual |
 | 2026-12-16 | 4017 | Peaks in Array II | Contests | Accepted | Python3; segtree peaks; bilingual |
