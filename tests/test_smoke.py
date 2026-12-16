@@ -127,6 +127,12 @@ def test_kth_largest():
 # --- 13-contests (session + WC532) ---
 
 
+def test_count_integers_single_block():
+    s = load("13-contests/4038-count-integers-appearing-in-a-single-block.py")
+    assert s.countSpecialIntegers([1, 2, 2, 1]) == 1
+    assert s.countSpecialIntegers([3, 3, 1, 2, 2, 1]) == 2
+
+
 def test_min_ops_every_element_palindromic():
     s = load(
         "13-contests/4053-minimum-operations-to-make-every-element-palindromic.py"
