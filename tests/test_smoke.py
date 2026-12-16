@@ -177,6 +177,13 @@ def test_kth_digit_in_infinite_string():
     assert s.kthDigit(11) == 9
 
 
+def test_elevator_requests_ii():
+    s = load("13-contests/4023-elevator-requests-ii.py")
+    assert s.elevatorRequests(6, 4, [1, 5]) == 6
+    assert s.elevatorRequests(8, 3, [3, 7, 1]) == 10
+    assert s.elevatorRequests(10, 5, [0, 2, 9]) == 22
+
+
 def test_count_integers_single_block():
     s = load("13-contests/4038-count-integers-appearing-in-a-single-block.py")
     assert s.countSpecialIntegers([1, 2, 2, 1]) == 1
@@ -197,6 +204,13 @@ def test_min_ops_every_element_palindromic():
     assert s.minOperations([10, 12, 14, 16]) == 9
     assert s.minOperations([9, 10, 11, 10]) == 2
     assert s.minOperations([125]) == 2
+
+
+def test_count_shadow_pairs_i():
+    s = load("13-contests/4054-count-shadow-pairs-i.py")
+    assert s.shadowPairs([3, 1, 4, 1, 5]) == 3
+    assert s.shadowPairs([6, 7, 6, 6, 7]) == 4
+    assert s.shadowPairs([1, 2, 3, 4]) == 6
 
 
 def test_count_shadow_pairs_ii():
