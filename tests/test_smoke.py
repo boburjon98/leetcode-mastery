@@ -189,6 +189,13 @@ def test_max_alternating_sum_one_deletion():
     assert s.maxAlternatingSum([4, 7]) == 7
 
 
+def test_max_product_pair_with_target_sum():
+    s = load("13-contests/4074-maximum-product-pair-with-target-sum.py")
+    assert s.maxProductPair([1, 2, 3, 4], 5) == [2, 1]
+    assert s.maxProductPair([-3, -1, 4, 2], 1) == [3, 1]
+    assert s.maxProductPair([3, 3, 5], 6) == [-1, -1]
+
+
 def test_min_interval_selection_cover_targets():
     s = load(
         "13-contests/4086-minimum-interval-selection-to-cover-target-intervals.py"
