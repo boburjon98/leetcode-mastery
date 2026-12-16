@@ -37,8 +37,10 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
-| 2026-12-16 | 4095 | Count Frequency Staircase Subarrays II | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 4064 | Longest Subarray Divisible by K (One Negation II) | Contests | Accepted | Python3; prefix mod; bilingual |
+| 2026-12-16 | 4086 | Minimum Interval Selection to Cover Target Intervals | Contests | Accepted | Python3; greedy cover; bilingual |
+| 2026-12-16 | 4095 | Count Frequency Staircase Subarrays II | Contests | Accepted | Python3; bilingual writeup |
+| 2026-12-16 | 4098 | Minimize the Maximum Value of GCD-Connected Array | Contests | Accepted | Python3; SPF math; bilingual |
 | 2026-12-16 | 4100 | Minimum Cost Path With Even XOR Parity | Contests | Accepted | Python3; tree DP; bilingual |
 | 2026-12-16 | 4105 | Repeated String Match II | Contests | Accepted | Python3; periodic check; bilingual |
 | 2026-12-16 | 4109 | Count Valid Suffix Sorts II | Contests | Accepted | Python3; Z + window; bilingual |

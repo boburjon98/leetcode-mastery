@@ -136,6 +136,27 @@ def test_longest_subarray_one_negation_ii():
     assert s.longestSubarray([2, 2, 5], 6) == 2
 
 
+def test_min_interval_selection_cover_targets():
+    s = load(
+        "13-contests/4086-minimum-interval-selection-to-cover-target-intervals.py"
+    )
+    assert (
+        s.minSelection(
+            [[1, 4], [1, 7], [3, 9], [5, 10], [10, 15]],
+            [[1, 3], [2, 5], [7, 8], [10, 13], [11, 15], [12, 13]],
+        )
+        == 3
+    )
+    assert s.minSelection([[5, 5]], [[5, 5]]) == 1
+
+
+def test_minimize_max_gcd_connected_array():
+    s = load("13-contests/4098-minimize-the-maximum-value-of-gcd-connected-array.py")
+    assert s.minimumMaxValue(4, 2, 8) == 10
+    assert s.minimumMaxValue(2, 1, 3) == -1
+    assert s.minimumMaxValue(2, 0, 3) == 6
+
+
 def test_repeated_string_match_ii():
     s = load("13-contests/4105-repeated-string-match-ii.py")
     assert s.repeatedStringMatch("ab", "abab", 2, 1) is True
