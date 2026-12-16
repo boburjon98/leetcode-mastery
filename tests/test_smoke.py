@@ -135,6 +135,14 @@ def test_max_sum_m_non_overlapping_subarrays_i():
     assert s.maximumSum([-3, -4, -1], 2, 1, 2) == -1
 
 
+def test_max_sum_m_non_overlapping_subarrays_ii():
+    s = load("13-contests/3957-maximum-sum-of-m-non-overlapping-subarrays-ii.py")
+    assert s.maximumSum([4, 1, -5, 2], 2, 1, 3) == 7
+    assert s.maximumSum([1, 0, 3, 4], 2, 1, 2) == 8
+    assert s.maximumSum([-1, 7, -4], 1, 2, 3) == 6
+    assert s.maximumSum([-3, -4, -1], 2, 1, 2) == -1
+
+
 def test_count_integers_single_block():
     s = load("13-contests/4038-count-integers-appearing-in-a-single-block.py")
     assert s.countSpecialIntegers([1, 2, 2, 1]) == 1
@@ -222,6 +230,13 @@ def test_repeated_string_match_ii():
     assert s.repeatedStringMatch("ab", "abab", 2, 1) is True
     assert s.repeatedStringMatch("abc", "bc", 2, 3) is False
     assert s.repeatedStringMatch("abcd", "cdab", 2, 1) is True
+
+
+def test_count_valid_suffix_sorts_i():
+    s = load("13-contests/4107-count-valid-suffix-sorts-i.py")
+    assert s.countSuffix([1, 2, 3], [3, 2, 1]) == 1
+    assert s.countSuffix([1, 5, 6, 4, 6], [1, 5, 6, 6, 4]) == 2
+    assert s.countSuffix([7, 6, 8], [8, 6, 7]) == 0
 
 
 def test_count_valid_suffix_sorts_ii():
