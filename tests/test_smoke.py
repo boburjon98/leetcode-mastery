@@ -127,6 +127,21 @@ def test_kth_largest():
 # --- 13-contests (session + WC532) ---
 
 
+def test_min_ops_every_element_palindromic():
+    s = load(
+        "13-contests/4053-minimum-operations-to-make-every-element-palindromic.py"
+    )
+    assert s.minOperations([10, 12, 14, 16]) == 9
+    assert s.minOperations([9, 10, 11, 10]) == 2
+    assert s.minOperations([125]) == 2
+
+
+def test_count_shadow_pairs_ii():
+    s = load("13-contests/4055-count-shadow-pairs-ii.py")
+    assert s.shadowPairs([3, 1, 4, 2, 5]) == 5
+    assert s.shadowPairs([6, 7, 8, 9]) == 3
+
+
 def test_longest_subarray_one_negation_ii():
     s = load(
         "13-contests/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii.py"

@@ -37,6 +37,8 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-16 | 4053 | Minimum Operations to Make Every Element Palindromic | Contests | Accepted | Python3; pals + bisect; bilingual |
+| 2026-12-16 | 4055 | Count Shadow Pairs II | Contests | Accepted | Python3; merge + mono stack; bilingual |
 | 2026-12-16 | 4064 | Longest Subarray Divisible by K (One Negation II) | Contests | Accepted | Python3; prefix mod; bilingual |
 | 2026-12-16 | 4086 | Minimum Interval Selection to Cover Target Intervals | Contests | Accepted | Python3; greedy cover; bilingual |
 | 2026-12-16 | 4095 | Count Frequency Staircase Subarrays II | Contests | Accepted | Python3; bilingual writeup |
