@@ -149,6 +149,13 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_maximize_fixed_points_after_deletions():
+    s = load("13-contests/3920-maximize-fixed-points-after-deletions.py")
+    assert s.maxFixedPoints([0, 2, 1]) == 2
+    assert s.maxFixedPoints([3, 1, 2]) == 2
+    assert s.maxFixedPoints([1, 0, 1, 2]) == 3
+
+
 def test_maximum_score_with_co_prime_element():
     s = load("13-contests/3953-maximum-score-with-co-prime-element.py")
     assert s.maxScore([3, 4, 6], 5) == 4
@@ -170,6 +177,17 @@ def test_palindromic_subarray_sum():
     assert s.getSum([7, 1, 2, 1, 7, 3, 4, 3, 4]) == 18
     assert s.getSum([1, 2, 3, 4, 5]) == 5
     assert s.getSum([1000]) == 1000
+
+
+def test_transform_binary_string_using_subsequence_sort():
+    s = load("13-contests/3998-transform-binary-string-using-subsequence-sort.py")
+    assert s.transformStr("101", ["1?1", "0?1", "0?0"]) == [True, True, False]
+    assert s.transformStr("1100", ["0011", "11?1", "1?1?"]) == [
+        True,
+        False,
+        True,
+    ]
+    assert s.transformStr("1010", ["0011"]) == [True]
 
 
 def test_max_sum_m_non_overlapping_subarrays_i():
@@ -431,6 +449,13 @@ def test_min_cost_even_xor_parity():
     ) == 7
     assert s.minActivationCost([[0, 1, 5], [1, 2, 10]], [1, 7, 3]) == 5
     assert s.minActivationCost([[0, 1, 5], [0, 2, 7], [0, 3, 9]], [1, 3, 5, 9]) == -1
+
+
+def test_count_dominant_elements():
+    s = load("13-contests/4120-count-dominant-elements.py")
+    assert s.countDominantElements([1, 10, 2]) == 1
+    assert s.countDominantElements([6, 4, 2]) == 2
+    assert s.countDominantElements([7]) == 1
 
 
 def test_find_the_mirror_exception():

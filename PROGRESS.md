@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-16 | 3920 | Maximize Fixed Points After Deletions | Contests | Accepted | Python3; sort + LIS; bilingual |
 | 2026-12-16 | 3943 | Number of Pairs After Increment | Contests | Accepted | Python3; sqrt decomp; bilingual |
 | 2026-12-16 | 3950 | Exactly One Consecutive Set Bits Pair | Contests | Accepted | Python3; bit trick; bilingual |
 | 2026-12-16 | 3953 | Maximum Score with Co-Prime Element | Contests | Accepted | Python3; Möbius sieve; bilingual |
@@ -44,6 +45,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |
 | 2026-12-16 | 3985 | Palindromic Subarray Sum | Contests | Accepted | Python3; Manacher + prefix; bilingual |
+| 2026-12-16 | 3998 | Transform Binary String Using Subsequence Sort | Contests | Accepted | Python3; ones window; bilingual |
 | 2026-12-16 | 4007 | Widest Possible Fence | Contests | Accepted | Python3; height pairs; bilingual |
 | 2026-12-16 | 4010 | Maximize Pair Strength Using GCD | Contests | Accepted | Python3; pair + gcd; bilingual |
 | 2026-12-16 | 4022 | K-th Digit in Infinite String | Contests | Accepted | Python3; digit math; bilingual |
@@ -73,6 +75,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4117 | Minimum Range After Sum Operations | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 4118 | Minimum Operations to Make Mountain Array I | Contests | Accepted | Python3; value DP; bilingual |
 | 2026-12-16 | 4119 | Minimum Set Bits in a Valid Integer | Contests | Accepted | Python3; SOS DP; bilingual |
+| 2026-12-16 | 4120 | Count Dominant Elements | Contests | Accepted | Python3; neighbor avg; bilingual |
 | 2026-12-16 | 4121 | Minimum Cost to Make All Array Elements Equal | Contests | Accepted | C++ submit → Python writeup |
 | 2026-12-16 | 4122 | Earliest Signal Activation Times | Contests | Accepted | Python3; heap sim; bilingual |
 | 2026-12-16 | 4123 | Minimum Cost to Delete Array | Contests | Accepted | C++ submit → Python writeup |
