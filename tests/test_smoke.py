@@ -110,6 +110,28 @@ def test_kth_largest():
 # --- 13-contests (session + WC532) ---
 
 
+def test_count_frequency_staircase_ii():
+    s = load("13-contests/4095-count-frequency-staircase-subarrays-ii.py")
+    assert s.countStaircase([5, 8, 8, 2, 2, 2]) == 9
+    assert s.countStaircase([6, 6, 9, 9]) == 5
+    assert s.countStaircase([2, 3, 4, 4, 3, 4]) == 8
+
+
+def test_earliest_signal_activation_times():
+    s = load("13-contests/4122-earliest-signal-activation-times.py")
+    assert s.earliestActivationTimes(3, [[0, 1, 1], [0, 2, 1]], [1, 1, 2]) == [
+        0,
+        1,
+        -1,
+    ]
+    assert s.earliestActivationTimes(
+        4, [[0, 1, 1], [0, 2, 1], [1, 3, 2], [2, 3, 2]], [3, 1, 1, 2]
+    ) == [0, 1, 1, 3]
+    assert s.earliestActivationTimes(
+        4, [[0, 1, 2], [1, 2, 3], [0, 2, 5], [2, 3, 1]], [3, 1, 2, 1]
+    ) == [0, 2, 5, 6]
+
+
 def test_min_cost_even_xor_parity():
     s = load("13-contests/4100-minimum-cost-path-with-even-xor-parity.py")
     assert s.minActivationCost(
