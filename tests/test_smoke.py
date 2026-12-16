@@ -127,6 +127,14 @@ def test_kth_largest():
 # --- 13-contests (session + WC532) ---
 
 
+def test_max_sum_m_non_overlapping_subarrays_i():
+    s = load("13-contests/3956-maximum-sum-of-m-non-overlapping-subarrays-i.py")
+    assert s.maximumSum([4, 1, -5, 2], 2, 1, 3) == 7
+    assert s.maximumSum([1, 0, 3, 4], 2, 1, 2) == 8
+    assert s.maximumSum([-1, 7, -4], 1, 2, 3) == 6
+    assert s.maximumSum([-3, -4, -1], 2, 1, 2) == -1
+
+
 def test_count_integers_single_block():
     s = load("13-contests/4038-count-integers-appearing-in-a-single-block.py")
     assert s.countSpecialIntegers([1, 2, 2, 1]) == 1
@@ -152,6 +160,15 @@ def test_lex_largest_power_array():
     s = load("13-contests/4059-lexicographically-largest-power-array.py")
     assert s.largestPower([7, 5]) == [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2]
     assert s.largestPower([3, 1, 7]) == [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3]
+
+
+def test_longest_subarray_one_negation_i():
+    s = load(
+        "13-contests/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i.py"
+    )
+    assert s.longestSubarray([4, 1, 2], 3) == 3
+    assert s.longestSubarray([5, 3, 4], 7) == 2
+    assert s.longestSubarray([2, 2, 5], 6) == 2
 
 
 def test_longest_subarray_one_negation_ii():

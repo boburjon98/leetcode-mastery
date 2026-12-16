@@ -37,10 +37,12 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-16 | 3956 | Maximum Sum of M Non-Overlapping Subarrays I | Contests | Accepted | Python3; DP + deque; bilingual |
 | 2026-12-16 | 4038 | Count Integers Appearing in a Single Block | Contests | Accepted | Python3; block counts; bilingual |
 | 2026-12-16 | 4053 | Minimum Operations to Make Every Element Palindromic | Contests | Accepted | Python3; pals + bisect; bilingual |
 | 2026-12-16 | 4055 | Count Shadow Pairs II | Contests | Accepted | Python3; merge + mono stack; bilingual |
 | 2026-12-16 | 4059 | Lexicographically Largest Power Array | Contests | Accepted | Python3; bit groups; bilingual |
+| 2026-12-16 | 4063 | Longest Subarray Divisible by K (One Negation I) | Contests | Accepted | Python3; window 2x; bilingual |
 | 2026-12-16 | 4064 | Longest Subarray Divisible by K (One Negation II) | Contests | Accepted | Python3; prefix mod; bilingual |
 | 2026-12-16 | 4072 | Maximum Alternating Subarray Sum With One Deletion | Contests | Accepted | Python3; sign DP; bilingual |
 | 2026-12-16 | 4086 | Minimum Interval Selection to Cover Target Intervals | Contests | Accepted | Python3; greedy cover; bilingual |
