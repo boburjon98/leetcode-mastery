@@ -157,11 +157,24 @@ def test_max_sum_m_non_overlapping_subarrays_ii():
     assert s.maximumSum([-3, -4, -1], 2, 1, 2) == -1
 
 
+def test_widest_possible_fence():
+    s = load("13-contests/4007-widest-possible-fence.py")
+    assert s.maximumWidth([1, 3, 2, 5, 7, 5, 4, 2, 1]) == 4
+    assert s.maximumWidth([2, 3, 7]) == 1
+
+
 def test_maximize_pair_strength_using_gcd():
     s = load("13-contests/4010-maximize-pair-strength-using-gcd.py")
     assert s.maxPairStrength([2, 3, 5]) == 15
     assert s.maxPairStrength([4, 6, 8]) == 12
     assert s.maxPairStrength([3, 3]) == 1
+
+
+def test_kth_digit_in_infinite_string():
+    s = load("13-contests/4022-k-th-digit-in-infinite-string.py")
+    assert s.kthDigit(4) == 4
+    assert s.kthDigit(15) == 7
+    assert s.kthDigit(11) == 9
 
 
 def test_count_integers_single_block():
