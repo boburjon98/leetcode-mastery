@@ -149,6 +149,13 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_maximum_score_with_co_prime_element():
+    s = load("13-contests/3953-maximum-score-with-co-prime-element.py")
+    assert s.maxScore([3, 4, 6], 5) == 4
+    assert s.maxScore([1, 2, 3], 4) == 3
+    assert s.maxScore([2, 2], 1) == 1
+
+
 def test_maximum_total_value():
     s = load("13-contests/3971-maximum-total-value.py")
     assert s.maxTotalValue([6, 5, 4], [2, 1, 1], 4) == 19
@@ -288,6 +295,15 @@ def test_longest_subarray_with_restricted_pair_sums():
     assert s.maxSubarray([2, 3, 5, 3, 2, 1]) == 3
     assert s.maxSubarray([3, 4, 5, 6]) == 4
     assert s.maxSubarray([3, 1, 2]) == 2
+
+
+def test_maximum_pulse_value_after_one_subarray_rotation():
+    s = load(
+        "13-contests/4058-maximum-pulse-value-after-one-subarray-rotation.py"
+    )
+    assert s.maxValue([1, 5, 2]) == 6
+    assert s.maxValue([6, 4, 3]) == 7
+    assert s.maxValue([9, 7]) == 2
 
 
 def test_longest_resilient_subarray_i():
