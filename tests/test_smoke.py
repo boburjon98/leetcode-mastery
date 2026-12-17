@@ -149,6 +149,12 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_count_good_subarrays():
+    s = load("13-contests/3878-count-good-subarrays.py")
+    assert s.countGoodSubarrays([4, 2, 3]) == 4
+    assert s.countGoodSubarrays([1, 3, 1]) == 6
+
+
 def test_minimum_operations_to_achieve_at_least_k_peaks():
     s = load("13-contests/3892-minimum-operations-to-achieve-at-least-k-peaks.py")
     assert s.minOperations([2, 1, 2], 1) == 1
@@ -401,6 +407,12 @@ def test_count_of_unfinished_tasks_after_each_shift():
     assert s.countTasks([1, 4, 4], [9, 1, 4]) == [0, 2, 1]
     assert s.countTasks([2, 3, 4], [20, 4, 5]) == [0, 2, 0]
     assert s.countTasks([4, 2], [3, 6, 1]) == [2, 0, 2]
+
+
+def test_weighted_sum_of_a_tree():
+    s = load("13-contests/4015-weighted-sum-of-a-tree.py")
+    assert s.weightedSum([-1, 0, 0, 0, 2, 2], [5, 2, 3, 1, 4, 6]) == 37
+    assert s.weightedSum([-1, 0, 1, 2], [1, 2, 3, 4]) == 20
 
 
 def test_maximize_pair_strength_using_gcd():
