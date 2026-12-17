@@ -149,6 +149,12 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_maximum_value_of_concatenated_binary_segments():
+    s = load("13-contests/3897-maximum-value-of-concatenated-binary-segments.py")
+    assert s.maxValue([1, 2], [1, 0]) == 14
+    assert s.maxValue([3, 1], [0, 3]) == 120
+
+
 def test_good_subsequence_queries():
     s = load("13-contests/3901-good-subsequence-queries.py")
     assert s.countGoodSubseq([4, 8, 12, 16], 2, [[0, 3], [2, 6]]) == 1
@@ -195,6 +201,13 @@ def test_maximum_total_value():
     assert s.maxTotalValue([6, 5, 4], [2, 1, 1], 4) == 19
     assert s.maxTotalValue([7, 2, 2], [3, 2, 1], 2) == 11
     assert s.maxTotalValue([4, 3], [5, 4], 5) == 7
+
+
+def test_minimum_operations_to_transform_binary_string():
+    s = load("13-contests/3980-minimum-operations-to-transform-binary-string.py")
+    assert s.minOperations("11", "00") == 1
+    assert s.minOperations("01", "10") == 3
+    assert s.minOperations("1", "0") == -1
 
 
 def test_subsequence_after_one_replacement():
