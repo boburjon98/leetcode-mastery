@@ -162,6 +162,13 @@ def test_find_nth_smallest_integer_with_k_one_bits():
     assert s.nthSmallest(3, 1) == 4
 
 
+def test_minimum_partition_score():
+    s = load("13-contests/3826-minimum-partition-score.py")
+    assert s.minPartitionScore([5, 1, 2, 1], 2) == 25
+    assert s.minPartitionScore([1, 2, 3, 4], 1) == 55
+    assert s.minPartitionScore([1, 1, 1], 3) == 3
+
+
 def test_count_monobit_integers():
     s = load("13-contests/3827-count-monobit-integers.py")
     assert s.countMonobit(1) == 2
@@ -357,6 +364,13 @@ def test_maximum_total_value():
     assert s.maxTotalValue([6, 5, 4], [2, 1, 1], 4) == 19
     assert s.maxTotalValue([7, 2, 2], [3, 2, 1], 2) == 11
     assert s.maxTotalValue([4, 3], [5, 4], 5) == 7
+
+
+def test_maximum_total_sum_of_k_selected_elements():
+    s = load("13-contests/3974-maximum-total-sum-of-k-selected-elements.py")
+    assert s.maxSum([6, 1, 2, 9], 3, 2) == 26
+    assert s.maxSum([3, 7, 5, 2], 2, 4) == 43
+    assert s.maxSum([4, 4], 1, 1) == 4
 
 
 def test_filter_occupied_intervals():

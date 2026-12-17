@@ -38,6 +38,7 @@ Update after each LeetCode submit.
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
 | 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
+| 2026-12-17 | 3826 | Minimum Partition Score | Contests | Accepted | Python3; partition DP DnC; bilingual |
 | 2026-12-17 | 3827 | Count Monobit Integers | Contests | Accepted | Python3; Mersenne enum; bilingual |
 | 2026-12-17 | 3833 | Count Dominant Indices | Contests | Accepted | Python3; suffix avg compare; bilingual |
 | 2026-12-17 | 3836 | Maximum Score Using Exactly K Pairs | Contests | Accepted | Python3; pair DP prefixes; bilingual |
@@ -70,6 +71,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3964 | Minimum Lights to Illuminate a Road | Contests | Accepted | Python3; diff + gap greedy; bilingual |
 | 2026-12-17 | 3969 | Valid Subarrays With Matching Sum Digits I | Contests | Accepted | Python3; O(n²) first/last digit; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |
+| 2026-12-17 | 3974 | Maximum Total Sum of K Selected Elements | Contests | Accepted | Python3; sort + mul weights; bilingual |
 | 2026-12-17 | 3975 | Filter Occupied Intervals | Contests | Accepted | Python3; merge + clip free; bilingual |
 | 2026-12-17 | 3976 | Maximum Subarray Sum After Multiplier | Contests | Accepted | Python3; scale middle + arms; bilingual |
 | 2026-12-17 | 3977 | Minimum Time to Reach Target With Limited Power | Contests | Accepted | Python3; Dijkstra (node,power); bilingual |
