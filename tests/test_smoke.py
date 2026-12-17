@@ -295,10 +295,38 @@ def test_maximum_total_value():
     assert s.maxTotalValue([4, 3], [5, 4], 5) == 7
 
 
+def test_filter_occupied_intervals():
+    s = load("13-contests/3975-filter-occupied-intervals.py")
+    assert s.filterOccupiedIntervals(
+        [[2, 6], [4, 8], [10, 10], [10, 12], [14, 16]], 7, 11
+    ) == [[2, 6], [12, 12], [14, 16]]
+    assert s.filterOccupiedIntervals([[1, 5], [2, 3]], 3, 8) == [[1, 2]]
+
+
 def test_maximum_subarray_sum_after_multiplier():
     s = load("13-contests/3976-maximum-subarray-sum-after-multiplier.py")
     assert s.maxSubarraySum([1, -2, 3, 4, -5], 2) == 14
     assert s.maxSubarraySum([-5, -4, -3], 2) == -1
+
+
+def test_minimum_time_to_reach_target_with_limited_power():
+    s = load(
+        "13-contests/3977-minimum-time-to-reach-target-with-limited-power.py"
+    )
+    assert s.minTimeMaxPower(
+        5,
+        [[0, 1, 1], [1, 4, 1], [0, 2, 1], [2, 3, 1], [3, 4, 1]],
+        4,
+        [2, 3, 1, 1, 1],
+        0,
+        4,
+    ) == [3, 0]
+    assert s.minTimeMaxPower(
+        3, [[0, 1, 2], [1, 2, 2], [2, 0, 2]], 3, [1, 1, 1], 1, 1
+    ) == [0, 3]
+    assert s.minTimeMaxPower(
+        4, [[0, 1, 3], [2, 3, 4]], 3, [1, 1, 1, 1], 0, 3
+    ) == [-1, -1]
 
 
 def test_minimum_operations_to_transform_binary_string():
