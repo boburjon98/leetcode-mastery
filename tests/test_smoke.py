@@ -149,6 +149,13 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_count_dominant_indices():
+    s = load("13-contests/3833-count-dominant-indices.py")
+    assert s.dominantIndices([5, 4, 3]) == 2
+    assert s.dominantIndices([4, 1, 2]) == 1
+    assert s.dominantIndices([4, 3, 5, 4]) == 1
+
+
 def test_first_unique_even_element():
     s = load("13-contests/3866-first-unique-even-element.py")
     assert s.firstUniqueEven([3, 4, 2, 5, 4, 6]) == 2
