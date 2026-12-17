@@ -205,6 +205,22 @@ def test_maximize_fixed_points_after_deletions():
     assert s.maxFixedPoints([1, 0, 1, 2]) == 3
 
 
+def test_minimum_cost_to_buy_apples_ii():
+    s = load("13-contests/3928-minimum-cost-to-buy-apples-ii.py")
+    assert s.minCost(2, [8, 3], [[0, 1, 1, 2]]) == [6, 3]
+    assert s.minCost(3, [9, 4, 6], [[0, 1, 1, 3], [1, 2, 4, 2]]) == [8, 4, 6]
+    assert s.minCost(
+        3, [10, 11, 1], [[0, 2, 1, 3], [1, 2, 3, 4], [0, 1, 5, 2]]
+    ) == [5, 11, 1]
+
+
+def test_minimum_swaps_to_move_zeros_to_end():
+    s = load("13-contests/3936-minimum-swaps-to-move-zeros-to-end.py")
+    assert s.minimumSwaps([0, 1, 0, 3, 12]) == 2
+    assert s.minimumSwaps([0, 1, 0, 2]) == 1
+    assert s.minimumSwaps([1, 2, 0]) == 0
+
+
 def test_maximum_score_with_co_prime_element():
     s = load("13-contests/3953-maximum-score-with-co-prime-element.py")
     assert s.maxScore([3, 4, 6], 5) == 4
@@ -243,6 +259,13 @@ def test_subsequence_after_one_replacement():
     assert s.canMakeSubsequence("cat", "chat") is True
     assert s.canMakeSubsequence("plane", "apple") is False
     assert s.canMakeSubsequence("a", "b") is True
+
+
+def test_divisible_game():
+    s = load("13-contests/3984-divisible-game.py")
+    assert s.divisibleGame([1, 4, 6, 8]) == 36
+    assert s.divisibleGame([2, 1, 2]) == 6
+    assert s.divisibleGame([1]) == 1000000005
 
 
 def test_palindromic_subarray_sum():
