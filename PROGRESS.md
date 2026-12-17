@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-17 | 3901 | Good Subsequence Queries | Contests | Accepted | Python3; GCD segtree queries; bilingual |
 | 2026-12-16 | 3911 | K-th Smallest Remaining Even Integer in Subarray Queries | Contests | Accepted | Python3; even rank BS; bilingual |
 | 2026-12-16 | 3912 | Valid Elements in an Array | Contests | Accepted | Python3; prefix/suffix max; bilingual |
 | 2026-12-16 | 3920 | Maximize Fixed Points After Deletions | Contests | Accepted | Python3; sort + LIS; bilingual |
@@ -46,6 +47,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3956 | Maximum Sum of M Non-Overlapping Subarrays I | Contests | Accepted | Python3; DP + deque; bilingual |
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |
+| 2026-12-17 | 3983 | Subsequence After One Replacement | Contests | Accepted | Python3; L/R match gap; bilingual |
 | 2026-12-16 | 3985 | Palindromic Subarray Sum | Contests | Accepted | Python3; Manacher + prefix; bilingual |
 | 2026-12-16 | 3987 | Minimum Total Cost to Process All Elements | Contests | Accepted | Python3; top-up triangle; bilingual |
 | 2026-12-16 | 3988 | Create Grid With Exactly K Paths I | Contests | Accepted | Python3; construct k≤4; bilingual |
@@ -84,6 +86,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4109 | Count Valid Suffix Sorts II | Contests | Accepted | Python3; Z + window; bilingual |
 | 2026-12-16 | 4113 | Game of Divisible Sums | Contests | Accepted | Python3; game DP; bilingual |
 | 2026-12-16 | 4114 | Count Consistent Subarrays II | Contests | Accepted | Python3; mono stack; bilingual |
+| 2026-12-17 | 4116 | Assign Umbrella on Rainy Days | Contests | Accepted | Python3; Alice/Bob simulate; bilingual |
 | 2026-12-16 | 4117 | Minimum Range After Sum Operations | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 4118 | Minimum Operations to Make Mountain Array I | Contests | Accepted | Python3; value DP; bilingual |
 | 2026-12-16 | 4119 | Minimum Set Bits in a Valid Integer | Contests | Accepted | Python3; SOS DP; bilingual |

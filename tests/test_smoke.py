@@ -149,6 +149,13 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_good_subsequence_queries():
+    s = load("13-contests/3901-good-subsequence-queries.py")
+    assert s.countGoodSubseq([4, 8, 12, 16], 2, [[0, 3], [2, 6]]) == 1
+    assert s.countGoodSubseq([4, 5, 7, 8], 3, [[0, 6], [1, 9], [2, 3]]) == 2
+    assert s.countGoodSubseq([5, 7, 9], 2, [[1, 4], [2, 8]]) == 0
+
+
 def test_kth_smallest_remaining_even_integer_subarray_queries():
     s = load(
         "13-contests/3911-k-th-smallest-remaining-even-integer-in-subarray-queries.py"
@@ -188,6 +195,13 @@ def test_maximum_total_value():
     assert s.maxTotalValue([6, 5, 4], [2, 1, 1], 4) == 19
     assert s.maxTotalValue([7, 2, 2], [3, 2, 1], 2) == 11
     assert s.maxTotalValue([4, 3], [5, 4], 5) == 7
+
+
+def test_subsequence_after_one_replacement():
+    s = load("13-contests/3983-subsequence-after-one-replacement.py")
+    assert s.canMakeSubsequence("cat", "chat") is True
+    assert s.canMakeSubsequence("plane", "apple") is False
+    assert s.canMakeSubsequence("a", "b") is True
 
 
 def test_palindromic_subarray_sum():
@@ -512,6 +526,18 @@ def test_count_consistent_subarrays_ii():
     assert s.countConsistent([5, 3, 1, 2]) == 6
     assert s.countConsistent([1, 1, 1]) == 6
     assert s.countConsistent([0]) == 1
+
+
+def test_assign_umbrella_on_rainy_days():
+    s = load("13-contests/4116-assign-umbrella-on-rainy-days.py")
+    assert s.assignUmbrella([1, 1, 0, 1, 1]) == [
+        "Alice",
+        "Bob",
+        "None",
+        "Alice",
+        "Bob",
+    ]
+    assert s.assignUmbrella([0, 1, 0, 1]) == ["None", "Bob", "None", "Bob"]
 
 
 def test_min_steps_to_target_cell():
