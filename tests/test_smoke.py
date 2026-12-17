@@ -218,6 +218,34 @@ def test_maximize_fixed_points_after_deletions():
     assert s.maxFixedPoints([1, 0, 1, 2]) == 3
 
 
+def test_minimum_threshold_path_with_limited_heavy_edges():
+    s = load(
+        "13-contests/3924-minimum-threshold-path-with-limited-heavy-edges.py"
+    )
+    assert (
+        s.minimumThreshold(
+            6,
+            [[0, 1, 5], [1, 2, 3], [3, 4, 4], [4, 5, 1], [1, 4, 2]],
+            0,
+            3,
+            1,
+        )
+        == 4
+    )
+    assert (
+        s.minimumThreshold(
+            6, [[0, 1, 3], [1, 2, 4], [3, 4, 5], [4, 5, 6]], 0, 4, 1
+        )
+        == -1
+    )
+    assert (
+        s.minimumThreshold(
+            4, [[0, 1, 2], [1, 2, 2], [2, 3, 2], [3, 0, 2]], 0, 0, 0
+        )
+        == 0
+    )
+
+
 def test_minimum_cost_to_buy_apples_ii():
     s = load("13-contests/3928-minimum-cost-to-buy-apples-ii.py")
     assert s.minCost(2, [8, 3], [[0, 1, 1, 2]]) == [6, 3]
@@ -484,6 +512,13 @@ def test_count_integers_single_block():
     s = load("13-contests/4038-count-integers-appearing-in-a-single-block.py")
     assert s.countSpecialIntegers([1, 2, 2, 1]) == 1
     assert s.countSpecialIntegers([3, 3, 1, 2, 2, 1]) == 2
+
+
+def test_sum_of_decoded_numbers():
+    s = load("13-contests/4039-sum-of-decoded-numbers.py")
+    assert s.sumDecoded([231]) == 8
+    assert s.sumDecoded([2522, 2101]) == 1649
+    assert s.sumDecoded([2301]) == 73741817
 
 
 def test_minimum_days_to_score_exactly_n_points():
