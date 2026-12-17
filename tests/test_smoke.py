@@ -222,6 +222,14 @@ def test_count_good_subarrays():
     assert s.countGoodSubarrays([1, 3, 1]) == 6
 
 
+def test_minimum_absolute_difference_between_two_values():
+    s = load(
+        "13-contests/3880-minimum-absolute-difference-between-two-values.py"
+    )
+    assert s.minAbsoluteDifference([1, 0, 0, 2, 0, 1]) == 2
+    assert s.minAbsoluteDifference([1, 0, 1, 0]) == -1
+
+
 def test_count_non_decreasing_arrays_with_given_digit_sums():
     s = load(
         "13-contests/3883-count-non-decreasing-arrays-with-given-digit-sums.py"

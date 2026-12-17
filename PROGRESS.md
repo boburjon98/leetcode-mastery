@@ -47,6 +47,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3850 | Count Sequences to K | Contests | Accepted | Python3; MITM exponent DP; bilingual |
 | 2026-12-17 | 3855 | Sum of K-Digit Numbers in a Range | Contests | Accepted | Python3; geo series modpow; bilingual |
 | 2026-12-17 | 3878 | Count Good Subarrays | Contests | Accepted | Python3; OR segment DP; bilingual |
+| 2026-12-17 | 3880 | Minimum Absolute Difference Between Two Values | Contests | Accepted | Python3; 1/2 index gaps; bilingual |
 | 2026-12-17 | 3883 | Count Non Decreasing Arrays With Given Digit Sums | Contests | Accepted | Python3; digit-sum DP prefixes; bilingual |
 | 2026-12-17 | 3892 | Minimum Operations to Achieve At Least K Peaks | Contests | Accepted | Python3; circular peak DP; bilingual |
 | 2026-12-17 | 3897 | Maximum Value of Concatenated Binary Segments | Contests | Accepted | Python3; denser-1s sort; bilingual |
