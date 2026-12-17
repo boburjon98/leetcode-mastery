@@ -149,6 +149,12 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_first_unique_even_element():
+    s = load("13-contests/3866-first-unique-even-element.py")
+    assert s.firstUniqueEven([3, 4, 2, 5, 4, 6]) == 2
+    assert s.firstUniqueEven([4, 4]) == -1
+
+
 def test_count_fancy_numbers_in_a_range():
     s = load("13-contests/3869-count-fancy-numbers-in-a-range.py")
     assert s.countFancy(8, 10) == 3
@@ -471,6 +477,13 @@ def test_count_of_unfinished_tasks_after_each_shift():
     assert s.countTasks([4, 2], [3, 6, 1]) == [2, 0, 2]
 
 
+def test_count_subarrays_with_even_odd_ratio_ii():
+    s = load("13-contests/4013-count-subarrays-with-even-odd-ratio-ii.py")
+    assert s.countRatioSubarrays([1, 2, 1, 2], 3, 2) == 7
+    assert s.countRatioSubarrays([2, 2, 1], 2, 1) == 3
+    assert s.countRatioSubarrays([2, 2, 2], 1, 1) == 0
+
+
 def test_weighted_sum_of_a_tree():
     s = load("13-contests/4015-weighted-sum-of-a-tree.py")
     assert s.weightedSum([-1, 0, 0, 0, 2, 2], [5, 2, 3, 1, 4, 6]) == 37
@@ -673,6 +686,14 @@ def test_three_fibonacci_sum():
     assert s.threeFibonacciSum(16) is True
     assert s.threeFibonacciSum(8) is False
     assert s.threeFibonacciSum(2) is True
+
+
+def test_prime_subset_selection_i():
+    s = load("13-contests/4079-prime-subset-selection-i.py")
+    assert s.maxPrimes(7, 20) == [2, 3, 5, 7]
+    out = s.maxPrimes(15, 15)
+    assert len(out) == 3 and sum(out) <= 15 and out == sorted(out)
+    assert s.maxPrimes(5, 1) == []
 
 
 def test_prime_subset_selection_ii():
