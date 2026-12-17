@@ -169,6 +169,15 @@ def test_good_subsequence_queries():
     assert s.countGoodSubseq([5, 7, 9], 2, [[1, 4], [2, 8]]) == 0
 
 
+def test_maximum_sum_of_alternating_subsequence_distance_k():
+    s = load(
+        "13-contests/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k.py"
+    )
+    assert s.maxAlternatingSum([5, 4, 2], 2) == 7
+    assert s.maxAlternatingSum([3, 5, 4, 2, 4], 1) == 14
+    assert s.maxAlternatingSum([5], 1) == 5
+
+
 def test_kth_smallest_remaining_even_integer_subarray_queries():
     s = load(
         "13-contests/3911-k-th-smallest-remaining-even-integer-in-subarray-queries.py"
@@ -214,6 +223,12 @@ def test_maximum_total_value():
     assert s.maxTotalValue([6, 5, 4], [2, 1, 1], 4) == 19
     assert s.maxTotalValue([7, 2, 2], [3, 2, 1], 2) == 11
     assert s.maxTotalValue([4, 3], [5, 4], 5) == 7
+
+
+def test_maximum_subarray_sum_after_multiplier():
+    s = load("13-contests/3976-maximum-subarray-sum-after-multiplier.py")
+    assert s.maxSubarraySum([1, -2, 3, 4, -5], 2) == 14
+    assert s.maxSubarraySum([-5, -4, -3], 2) == -1
 
 
 def test_minimum_operations_to_transform_binary_string():
