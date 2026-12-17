@@ -55,6 +55,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3954 | Sum of Compatible Numbers in Range I | Contests | Accepted | Python3; AND enum; bilingual |
 | 2026-12-16 | 3956 | Maximum Sum of M Non-Overlapping Subarrays I | Contests | Accepted | Python3; DP + deque; bilingual |
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
+| 2026-12-17 | 3960 | Frequency Balance Subarray | Contests | Accepted | Python3; freq-of-freq enum; bilingual |
 | 2026-12-17 | 3964 | Minimum Lights to Illuminate a Road | Contests | Accepted | Python3; diff + gap greedy; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |
 | 2026-12-17 | 3976 | Maximum Subarray Sum After Multiplier | Contests | Accepted | Python3; scale middle + arms; bilingual |
@@ -101,6 +102,8 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4074 | Maximum Product Pair With Target Sum | Contests | Accepted | Python3; pair scan; bilingual |
 | 2026-12-16 | 4075 | Longest Resilient Subarray I | Contests | Accepted | Python3; residue runs; bilingual |
 | 2026-12-17 | 4077 | Minimize Inversions in a Prefix Tree | Contests | Accepted | Python3; trie + bitmask DP; bilingual |
+| 2026-12-17 | 4078 | Three Fibonacci Sum | Contests | Accepted | Python3; 2×Fib membership; bilingual |
+| 2026-12-17 | 4081 | Prime Subset Selection II | Contests | Accepted | Python3; sieve + knapsack; bilingual |
 | 2026-12-17 | 4085 | Find Root of a Colored Tree | Contests | Accepted | Python3; color-cycle orient; bilingual |
 | 2026-12-16 | 4086 | Minimum Interval Selection to Cover Target Intervals | Contests | Accepted | Python3; greedy cover; bilingual |
 | 2026-12-17 | 4091 | Count Magical Substring Pairs II | Contests | Accepted | Python3; distinct split freqs; bilingual |

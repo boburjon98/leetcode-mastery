@@ -431,6 +431,13 @@ def test_max_sum_m_non_overlapping_subarrays_ii():
     assert s.maximumSum([-3, -4, -1], 2, 1, 2) == -1
 
 
+def test_frequency_balance_subarray():
+    s = load("13-contests/3960-frequency-balance-subarray.py")
+    assert s.getLength([1, 2, 2, 1, 2, 3, 3, 3]) == 5
+    assert s.getLength([5, 5, 5, 5]) == 4
+    assert s.getLength([1, 2, 3, 4]) == 1
+
+
 def test_minimum_lights_to_illuminate_a_road():
     s = load("13-contests/3964-minimum-lights-to-illuminate-a-road.py")
     assert s.minLights([0, 0, 0, 0]) == 2
@@ -652,6 +659,20 @@ def test_minimize_inversions_in_a_prefix_tree():
     s = load("13-contests/4077-minimize-inversions-in-a-prefix-tree.py")
     assert s.minInversions(["bad", "bag", "fig", "fed"], [3, 1, 0, 2]) == 2
     assert s.minInversions(["ab", "ac", "ba", "bc"], [0, 3, 1, 2]) == 1
+
+
+def test_three_fibonacci_sum():
+    s = load("13-contests/4078-three-fibonacci-sum.py")
+    assert s.threeFibonacciSum(16) is True
+    assert s.threeFibonacciSum(8) is False
+    assert s.threeFibonacciSum(2) is True
+
+
+def test_prime_subset_selection_ii():
+    s = load("13-contests/4081-prime-subset-selection-ii.py")
+    assert s.maxPrimeSubset(7, 20) == [2, 3, 5, 7]
+    assert s.maxPrimeSubset(15, 18) == [5, 13]
+    assert s.maxPrimeSubset(5, 1) == []
 
 
 def test_find_root_of_a_colored_tree():
