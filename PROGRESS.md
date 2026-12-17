@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
 | 2026-12-17 | 3827 | Count Monobit Integers | Contests | Accepted | Python3; Mersenne enum; bilingual |
 | 2026-12-17 | 3833 | Count Dominant Indices | Contests | Accepted | Python3; suffix avg compare; bilingual |
 | 2026-12-17 | 3836 | Maximum Score Using Exactly K Pairs | Contests | Accepted | Python3; pair DP prefixes; bilingual |
@@ -71,6 +72,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3975 | Filter Occupied Intervals | Contests | Accepted | Python3; merge + clip free; bilingual |
 | 2026-12-17 | 3976 | Maximum Subarray Sum After Multiplier | Contests | Accepted | Python3; scale middle + arms; bilingual |
 | 2026-12-17 | 3977 | Minimum Time to Reach Target With Limited Power | Contests | Accepted | Python3; Dijkstra (node,power); bilingual |
+| 2026-12-17 | 3979 | Maximum Valid Pair Sum | Contests | Accepted | Python3; prefix max gap k; bilingual |
 | 2026-12-17 | 3980 | Minimum Operations to Transform Binary String | Contests | Accepted | Python3; 0→1 / 11→00 greedy; bilingual |
 | 2026-12-17 | 3983 | Subsequence After One Replacement | Contests | Accepted | Python3; L/R match gap; bilingual |
 | 2026-12-17 | 3984 | Divisible Game | Contests | Accepted | Python3; k-Kadane ±nums; bilingual |

@@ -156,6 +156,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_find_nth_smallest_integer_with_k_one_bits():
+    s = load("13-contests/3821-find-nth-smallest-integer-with-k-one-bits.py")
+    assert s.nthSmallest(4, 2) == 9
+    assert s.nthSmallest(3, 1) == 4
+
+
 def test_count_monobit_integers():
     s = load("13-contests/3827-count-monobit-integers.py")
     assert s.countMonobit(1) == 2
@@ -351,6 +357,12 @@ def test_filter_occupied_intervals():
         [[2, 6], [4, 8], [10, 10], [10, 12], [14, 16]], 7, 11
     ) == [[2, 6], [12, 12], [14, 16]]
     assert s.filterOccupiedIntervals([[1, 5], [2, 3]], 3, 8) == [[1, 2]]
+
+
+def test_maximum_valid_pair_sum():
+    s = load("13-contests/3979-maximum-valid-pair-sum.py")
+    assert s.maxValidPairSum([1, 3, 5, 2, 8], 2) == 13
+    assert s.maxValidPairSum([5, 1, 9], 1) == 14
 
 
 def test_maximum_subarray_sum_after_multiplier():
