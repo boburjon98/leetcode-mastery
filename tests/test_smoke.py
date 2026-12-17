@@ -149,6 +149,13 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_minimum_operations_to_achieve_at_least_k_peaks():
+    s = load("13-contests/3892-minimum-operations-to-achieve-at-least-k-peaks.py")
+    assert s.minOperations([2, 1, 2], 1) == 1
+    assert s.minOperations([4, 5, 3, 6], 2) == 0
+    assert s.minOperations([3, 7, 3], 2) == -1
+
+
 def test_maximum_value_of_concatenated_binary_segments():
     s = load("13-contests/3897-maximum-value-of-concatenated-binary-segments.py")
     assert s.maxValue([1, 2], [1, 0]) == 14
@@ -194,6 +201,12 @@ def test_maximum_score_with_co_prime_element():
     assert s.maxScore([3, 4, 6], 5) == 4
     assert s.maxScore([1, 2, 3], 4) == 3
     assert s.maxScore([2, 2], 1) == 1
+
+
+def test_sum_of_compatible_numbers_in_range_i():
+    s = load("13-contests/3954-sum-of-compatible-numbers-in-range-i.py")
+    assert s.sumOfGoodIntegers(2, 3) == 10
+    assert s.sumOfGoodIntegers(5, 1) == 0
 
 
 def test_maximum_total_value():
@@ -370,6 +383,13 @@ def test_count_integers_single_block():
     s = load("13-contests/4038-count-integers-appearing-in-a-single-block.py")
     assert s.countSpecialIntegers([1, 2, 2, 1]) == 1
     assert s.countSpecialIntegers([3, 3, 1, 2, 2, 1]) == 2
+
+
+def test_minimum_days_to_score_exactly_n_points():
+    s = load("13-contests/4050-minimum-days-to-score-exactly-n-points.py")
+    assert s.minDays(2) == 3
+    assert s.minDays(9) == 6
+    assert s.minDays(12) == 7
 
 
 def test_count_robot_groups():

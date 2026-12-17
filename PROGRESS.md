@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-17 | 3892 | Minimum Operations to Achieve At Least K Peaks | Contests | Accepted | Python3; circular peak DP; bilingual |
 | 2026-12-17 | 3897 | Maximum Value of Concatenated Binary Segments | Contests | Accepted | Python3; denser-1s sort; bilingual |
 | 2026-12-17 | 3901 | Good Subsequence Queries | Contests | Accepted | Python3; GCD segtree queries; bilingual |
 | 2026-12-16 | 3911 | K-th Smallest Remaining Even Integer in Subarray Queries | Contests | Accepted | Python3; even rank BS; bilingual |
@@ -45,6 +46,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3943 | Number of Pairs After Increment | Contests | Accepted | Python3; sqrt decomp; bilingual |
 | 2026-12-16 | 3950 | Exactly One Consecutive Set Bits Pair | Contests | Accepted | Python3; bit trick; bilingual |
 | 2026-12-16 | 3953 | Maximum Score with Co-Prime Element | Contests | Accepted | Python3; Möbius sieve; bilingual |
+| 2026-12-17 | 3954 | Sum of Compatible Numbers in Range I | Contests | Accepted | Python3; AND enum; bilingual |
 | 2026-12-16 | 3956 | Maximum Sum of M Non-Overlapping Subarrays I | Contests | Accepted | Python3; DP + deque; bilingual |
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |
@@ -66,6 +68,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 4037 | Maximum Valid Split Positions II | Contests | Accepted | Python3; GCD ST + delete; bilingual |
 | 2026-12-16 | 4038 | Count Integers Appearing in a Single Block | Contests | Accepted | Python3; block counts; bilingual |
 | 2026-12-16 | 4045 | Count Robot Groups | Contests | Accepted | Python3; R→L greedy; bilingual |
+| 2026-12-17 | 4050 | Minimum Days to Score Exactly N Points | Contests | Accepted | Python3; streak knapsack DP; bilingual |
 | 2026-12-16 | 4051 | Count Subarrays with Distant Sums | Contests | Accepted | Python3; prefix + BIT; bilingual |
 | 2026-12-16 | 4053 | Minimum Operations to Make Every Element Palindromic | Contests | Accepted | Python3; pals + bisect; bilingual |
 | 2026-12-16 | 4054 | Count Shadow Pairs I | Contests | Accepted | Python3; mono stack; bilingual |
