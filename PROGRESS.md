@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-17 | 3827 | Count Monobit Integers | Contests | Accepted | Python3; Mersenne enum; bilingual |
 | 2026-12-17 | 3833 | Count Dominant Indices | Contests | Accepted | Python3; suffix avg compare; bilingual |
 | 2026-12-17 | 3836 | Maximum Score Using Exactly K Pairs | Contests | Accepted | Python3; pair DP prefixes; bilingual |
 | 2026-12-17 | 3866 | First Unique Even Element | Contests | Accepted | Python3; Counter scan; bilingual |

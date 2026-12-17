@@ -156,6 +156,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_count_monobit_integers():
+    s = load("13-contests/3827-count-monobit-integers.py")
+    assert s.countMonobit(1) == 2
+    assert s.countMonobit(4) == 3
+    assert s.countMonobit(0) == 1
+
+
 def test_count_dominant_indices():
     s = load("13-contests/3833-count-dominant-indices.py")
     assert s.dominantIndices([5, 4, 3]) == 2
