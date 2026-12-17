@@ -149,6 +149,26 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_kth_smallest_remaining_even_integer_subarray_queries():
+    s = load(
+        "13-contests/3911-k-th-smallest-remaining-even-integer-in-subarray-queries.py"
+    )
+    assert s.kthRemainingInteger(
+        [1, 4, 7], [[0, 2, 1], [1, 1, 2], [0, 0, 3]]
+    ) == [2, 6, 6]
+    assert s.kthRemainingInteger(
+        [2, 5, 8], [[0, 1, 2], [1, 2, 1], [0, 2, 4]]
+    ) == [6, 2, 12]
+    assert s.kthRemainingInteger([3, 6], [[0, 1, 1], [1, 1, 3]]) == [2, 8]
+
+
+def test_valid_elements_in_an_array():
+    s = load("13-contests/3912-valid-elements-in-an-array.py")
+    assert s.findValidElements([1, 2, 4, 2, 3, 2]) == [1, 2, 4, 3, 2]
+    assert s.findValidElements([5, 5, 5, 5]) == [5, 5]
+    assert s.findValidElements([1]) == [1]
+
+
 def test_maximize_fixed_points_after_deletions():
     s = load("13-contests/3920-maximize-fixed-points-after-deletions.py")
     assert s.maxFixedPoints([0, 2, 1]) == 2
@@ -177,6 +197,13 @@ def test_palindromic_subarray_sum():
     assert s.getSum([7, 1, 2, 1, 7, 3, 4, 3, 4]) == 18
     assert s.getSum([1, 2, 3, 4, 5]) == 5
     assert s.getSum([1000]) == 1000
+
+
+def test_minimum_total_cost_to_process_all_elements():
+    s = load("13-contests/3987-minimum-total-cost-to-process-all-elements.py")
+    assert s.minimumCost([1, 2, 3, 4], 4) == 3
+    assert s.minimumCost([1, 1, 7, 14], 4) == 15
+    assert s.minimumCost([1, 2, 3, 4], 10) == 0
 
 
 def test_create_grid_with_exactly_k_paths_i():
