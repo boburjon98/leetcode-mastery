@@ -66,10 +66,12 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4002 | Count Valid Sequences | Contests | Accepted | Python3; stars+bars complement; bilingual |
 | 2026-12-16 | 4009 | Minimum Possible Maximum Waiting Time | Contests | Accepted | Python3; knapsack + BS DP; bilingual |
 | 2026-12-16 | 4010 | Maximize Pair Strength Using GCD | Contests | Accepted | Python3; pair + gcd; bilingual |
+| 2026-12-17 | 4012 | Count of Unfinished Tasks After Each Shift | Contests | Accepted | Python3; pref + bisect; bilingual |
 | 2026-12-16 | 4016 | Maximum Area of Two Non-Overlapping Square Submatrices | Contests | Accepted | Python3; square DP + BS; bilingual |
 | 2026-12-16 | 4017 | Peaks in Array II | Contests | Accepted | Python3; segtree peaks; bilingual |
 | 2026-12-16 | 4022 | K-th Digit in Infinite String | Contests | Accepted | Python3; digit math; bilingual |
 | 2026-12-16 | 4023 | Elevator Requests II | Contests | Accepted | Python3; interval DP; bilingual |
+| 2026-12-17 | 4033 | Valid K-Unique Subarrays I | Contests | Accepted | Python3; Mo's even freqs; bilingual |
 | 2026-12-17 | 4037 | Maximum Valid Split Positions II | Contests | Accepted | Python3; GCD ST + delete; bilingual |
 | 2026-12-16 | 4038 | Count Integers Appearing in a Single Block | Contests | Accepted | Python3; block counts; bilingual |
 | 2026-12-16 | 4045 | Count Robot Groups | Contests | Accepted | Python3; R→L greedy; bilingual |

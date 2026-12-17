@@ -291,6 +291,16 @@ def test_count_valid_sequences():
     assert s.countValidSequences(5, 5) == 0
 
 
+def test_valid_k_unique_subarrays_i():
+    s = load("13-contests/4033-valid-k-unique-subarrays-i.py")
+    assert s.validSubarrays([1, 2, 2, 1], 2, [[0, 1], [0, 3], [1, 2]]) == [
+        False,
+        True,
+        False,
+    ]
+    assert s.validSubarrays([3, 3, 3], 1, [[1, 2], [0, 2]]) == [True, False]
+
+
 def test_maximum_valid_split_positions_ii():
     s = load("13-contests/4037-maximum-valid-split-positions-ii.py")
     assert s.maxValidSplits([10, 30, 15, 10]) == 2
@@ -370,6 +380,13 @@ def test_minimum_possible_maximum_waiting_time():
     assert s.minMaxWaitingTime([6, 8, 4, 6, 5], [16, 13]) == 6
     assert s.minMaxWaitingTime([10, 15], [12, 17]) == 0
     assert s.minMaxWaitingTime([10, 5], [8, 8]) == -1
+
+
+def test_count_of_unfinished_tasks_after_each_shift():
+    s = load("13-contests/4012-count-of-unfinished-tasks-after-each-shift.py")
+    assert s.countTasks([1, 4, 4], [9, 1, 4]) == [0, 2, 1]
+    assert s.countTasks([2, 3, 4], [20, 4, 5]) == [0, 2, 0]
+    assert s.countTasks([4, 2], [3, 6, 1]) == [2, 0, 2]
 
 
 def test_maximize_pair_strength_using_gcd():
