@@ -46,6 +46,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3850 | Count Sequences to K | Contests | Accepted | Python3; MITM exponent DP; bilingual |
 | 2026-12-17 | 3855 | Sum of K-Digit Numbers in a Range | Contests | Accepted | Python3; geo series modpow; bilingual |
 | 2026-12-17 | 3878 | Count Good Subarrays | Contests | Accepted | Python3; OR segment DP; bilingual |
+| 2026-12-17 | 3883 | Count Non Decreasing Arrays With Given Digit Sums | Contests | Accepted | Python3; digit-sum DP prefixes; bilingual |
 | 2026-12-17 | 3892 | Minimum Operations to Achieve At Least K Peaks | Contests | Accepted | Python3; circular peak DP; bilingual |
 | 2026-12-17 | 3897 | Maximum Value of Concatenated Binary Segments | Contests | Accepted | Python3; denser-1s sort; bilingual |
 | 2026-12-17 | 3901 | Good Subsequence Queries | Contests | Accepted | Python3; GCD segtree queries; bilingual |
@@ -65,6 +66,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
 | 2026-12-17 | 3960 | Frequency Balance Subarray | Contests | Accepted | Python3; freq-of-freq enum; bilingual |
 | 2026-12-17 | 3964 | Minimum Lights to Illuminate a Road | Contests | Accepted | Python3; diff + gap greedy; bilingual |
+| 2026-12-17 | 3969 | Valid Subarrays With Matching Sum Digits I | Contests | Accepted | Python3; O(n²) first/last digit; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |
 | 2026-12-17 | 3975 | Filter Occupied Intervals | Contests | Accepted | Python3; merge + clip free; bilingual |
 | 2026-12-17 | 3976 | Maximum Subarray Sum After Multiplier | Contests | Accepted | Python3; scale middle + arms; bilingual |

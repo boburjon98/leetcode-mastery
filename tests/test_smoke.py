@@ -216,6 +216,15 @@ def test_count_good_subarrays():
     assert s.countGoodSubarrays([1, 3, 1]) == 6
 
 
+def test_count_non_decreasing_arrays_with_given_digit_sums():
+    s = load(
+        "13-contests/3883-count-non-decreasing-arrays-with-given-digit-sums.py"
+    )
+    assert s.countArrays([25, 1]) == 6
+    assert s.countArrays([1]) == 4
+    assert s.countArrays([2, 49, 23]) == 0
+
+
 def test_minimum_operations_to_achieve_at_least_k_peaks():
     s = load("13-contests/3892-minimum-operations-to-achieve-at-least-k-peaks.py")
     assert s.minOperations([2, 1, 2], 1) == 1
@@ -524,6 +533,12 @@ def test_minimum_lights_to_illuminate_a_road():
     s = load("13-contests/3964-minimum-lights-to-illuminate-a-road.py")
     assert s.minLights([0, 0, 0, 0]) == 2
     assert s.minLights([0, 0, 0, 2, 0]) == 1
+
+
+def test_valid_subarrays_with_matching_sum_digits_i():
+    s = load("13-contests/3969-valid-subarrays-with-matching-sum-digits-i.py")
+    assert s.countValidSubarrays([1, 100, 1], 1) == 4
+    assert s.countValidSubarrays([1], 2) == 0
 
 
 def test_widest_possible_fence():
