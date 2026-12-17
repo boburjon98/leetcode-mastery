@@ -156,6 +156,13 @@ def test_count_fancy_numbers_in_a_range():
     assert s.countFancy(123456788, 123456788) == 0
 
 
+def test_count_sequences_to_k():
+    s = load("13-contests/3850-count-sequences-to-k.py")
+    assert s.countSequences([2, 3, 2], 6) == 2
+    assert s.countSequences([4, 6, 3], 2) == 2
+    assert s.countSequences([1, 5], 1) == 3
+
+
 def test_count_good_subarrays():
     s = load("13-contests/3878-count-good-subarrays.py")
     assert s.countGoodSubarrays([4, 2, 3]) == 4
@@ -787,6 +794,13 @@ def test_k_step_array_simulation():
     s = load("13-contests/4134-k-step-array-simulation.py")
     assert s.simulateArray([3, 1, 2, 4, 2], 1) == [3, 0, 2, 5, 2]
     assert s.simulateArray([1, 1, 2, 2], 2) == [-1, -1, 2, 2]
+
+
+def test_count_magical_substring_pairs_i():
+    s = load("13-contests/4090-count-magical-substring-pairs-i.py")
+    assert s.countMagicalPairs("aba") == 2
+    assert s.countMagicalPairs("kkk") == 4
+    assert s.countMagicalPairs("abcac") == 7
 
 
 def test_count_magical_substring_pairs_ii():

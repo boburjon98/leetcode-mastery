@@ -38,6 +38,7 @@ Update after each LeetCode submit.
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
 | 2026-12-17 | 3869 | Count Fancy Numbers in a Range | Contests | Accepted | Python3; digit DP fancy; bilingual |
+| 2026-12-17 | 3850 | Count Sequences to K | Contests | Accepted | Python3; MITM exponent DP; bilingual |
 | 2026-12-17 | 3878 | Count Good Subarrays | Contests | Accepted | Python3; OR segment DP; bilingual |
 | 2026-12-17 | 3892 | Minimum Operations to Achieve At Least K Peaks | Contests | Accepted | Python3; circular peak DP; bilingual |
 | 2026-12-17 | 3897 | Maximum Value of Concatenated Binary Segments | Contests | Accepted | Python3; denser-1s sort; bilingual |
@@ -106,6 +107,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 4081 | Prime Subset Selection II | Contests | Accepted | Python3; sieve + knapsack; bilingual |
 | 2026-12-17 | 4085 | Find Root of a Colored Tree | Contests | Accepted | Python3; color-cycle orient; bilingual |
 | 2026-12-16 | 4086 | Minimum Interval Selection to Cover Target Intervals | Contests | Accepted | Python3; greedy cover; bilingual |
+| 2026-12-17 | 4090 | Count Magical Substring Pairs I | Contests | Accepted | Python3; distinct split freqs; bilingual |
 | 2026-12-17 | 4091 | Count Magical Substring Pairs II | Contests | Accepted | Python3; distinct split freqs; bilingual |
 | 2026-12-16 | 4095 | Count Frequency Staircase Subarrays II | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 4098 | Minimize the Maximum Value of GCD-Connected Array | Contests | Accepted | Python3; SPF math; bilingual |
