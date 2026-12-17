@@ -206,6 +206,20 @@ def test_minimum_total_cost_to_process_all_elements():
     assert s.minimumCost([1, 2, 3, 4], 10) == 0
 
 
+def test_count_valid_sequences():
+    s = load("13-contests/4002-count-valid-sequences.py")
+    assert s.countValidSequences(5, 3) == 3
+    assert s.countValidSequences(3, 2) == 2
+    assert s.countValidSequences(5, 5) == 0
+
+
+def test_maximum_valid_split_positions_ii():
+    s = load("13-contests/4037-maximum-valid-split-positions-ii.py")
+    assert s.maxValidSplits([10, 30, 15, 10]) == 2
+    assert s.maxValidSplits([2, 10, 14]) == 1
+    assert s.maxValidSplits([2, 4]) == 0
+
+
 def test_create_grid_with_exactly_k_paths_i():
     s = load("13-contests/3988-create-grid-with-exactly-k-paths-i.py")
 
