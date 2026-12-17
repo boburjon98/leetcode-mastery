@@ -84,6 +84,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4053 | Minimum Operations to Make Every Element Palindromic | Contests | Accepted | Python3; pals + bisect; bilingual |
 | 2026-12-16 | 4054 | Count Shadow Pairs I | Contests | Accepted | Python3; mono stack; bilingual |
 | 2026-12-16 | 4055 | Count Shadow Pairs II | Contests | Accepted | Python3; merge + mono stack; bilingual |
+| 2026-12-17 | 4056 | Number of Intersecting Interval Pairs I | Contests | Accepted | Python3; brute pairs; bilingual |
 | 2026-12-16 | 4058 | Maximum Pulse Value After One Subarray Rotation | Contests | Accepted | Python3; alt prefix; bilingual |
 | 2026-12-16 | 4059 | Lexicographically Largest Power Array | Contests | Accepted | Python3; bit groups; bilingual |
 | 2026-12-16 | 4061 | Minimum Queen Moves to Reach Target | Contests | Accepted | Python3; chess cases; bilingual |
@@ -94,7 +95,9 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4072 | Maximum Alternating Subarray Sum With One Deletion | Contests | Accepted | Python3; sign DP; bilingual |
 | 2026-12-16 | 4074 | Maximum Product Pair With Target Sum | Contests | Accepted | Python3; pair scan; bilingual |
 | 2026-12-16 | 4075 | Longest Resilient Subarray I | Contests | Accepted | Python3; residue runs; bilingual |
+| 2026-12-17 | 4085 | Find Root of a Colored Tree | Contests | Accepted | Python3; color-cycle orient; bilingual |
 | 2026-12-16 | 4086 | Minimum Interval Selection to Cover Target Intervals | Contests | Accepted | Python3; greedy cover; bilingual |
+| 2026-12-17 | 4091 | Count Magical Substring Pairs II | Contests | Accepted | Python3; distinct split freqs; bilingual |
 | 2026-12-16 | 4095 | Count Frequency Staircase Subarrays II | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-16 | 4098 | Minimize the Maximum Value of GCD-Connected Array | Contests | Accepted | Python3; SPF math; bilingual |
 | 2026-12-16 | 4100 | Minimum Cost Path With Even XOR Parity | Contests | Accepted | Python3; tree DP; bilingual |

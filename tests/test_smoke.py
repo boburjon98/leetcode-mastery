@@ -502,6 +502,13 @@ def test_count_shadow_pairs_ii():
     assert s.shadowPairs([6, 7, 8, 9]) == 3
 
 
+def test_number_of_intersecting_interval_pairs_i():
+    s = load("13-contests/4056-number-of-intersecting-interval-pairs-i.py")
+    assert s.countIntersectingIntervals([[1, 2], [2, 3], [3, 4]]) == 2
+    assert s.countIntersectingIntervals([[1, 5], [2, 4], [3, 6]]) == 3
+    assert s.countIntersectingIntervals([[1, 2], [3, 4], [5, 6]]) == 0
+
+
 def test_lex_largest_power_array():
     s = load("13-contests/4059-lexicographically-largest-power-array.py")
     assert s.largestPower([7, 5]) == [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2]
@@ -584,6 +591,12 @@ def test_longest_resilient_subarray_i():
     assert s.resilientSubarray([2, 4, 6, 3], 2) == 3
     assert s.resilientSubarray([1, 4, 7, 1], 3) == 4
     assert s.resilientSubarray([5, 5, 4, 8], 4) == 2
+
+
+def test_find_root_of_a_colored_tree():
+    s = load("13-contests/4085-find-root-of-a-colored-tree.py")
+    assert s.findColoredRoot([[3, 1], [3, 2], [1, 4], [2, 0]], "BRRWB") == 3
+    assert s.findColoredRoot([[0, 1], [1, 2], [2, 3]], "RBRB") == -1
 
 
 def test_min_interval_selection_cover_targets():
@@ -685,6 +698,13 @@ def test_k_step_array_simulation():
     s = load("13-contests/4134-k-step-array-simulation.py")
     assert s.simulateArray([3, 1, 2, 4, 2], 1) == [3, 0, 2, 5, 2]
     assert s.simulateArray([1, 1, 2, 2], 2) == [-1, -1, 2, 2]
+
+
+def test_count_magical_substring_pairs_ii():
+    s = load("13-contests/4091-count-magical-substring-pairs-ii.py")
+    assert s.countMagicalPairs("aba") == 2
+    assert s.countMagicalPairs("kkk") == 4
+    assert s.countMagicalPairs("abcac") == 7
 
 
 def test_count_frequency_staircase_ii():
