@@ -54,6 +54,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3954 | Sum of Compatible Numbers in Range I | Contests | Accepted | Python3; AND enum; bilingual |
 | 2026-12-16 | 3956 | Maximum Sum of M Non-Overlapping Subarrays I | Contests | Accepted | Python3; DP + deque; bilingual |
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
+| 2026-12-17 | 3964 | Minimum Lights to Illuminate a Road | Contests | Accepted | Python3; diff + gap greedy; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |
 | 2026-12-17 | 3976 | Maximum Subarray Sum After Multiplier | Contests | Accepted | Python3; scale middle + arms; bilingual |
 | 2026-12-17 | 3980 | Minimum Operations to Transform Binary String | Contests | Accepted | Python3; 0→1 / 11→00 greedy; bilingual |
@@ -64,6 +65,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3988 | Create Grid With Exactly K Paths I | Contests | Accepted | Python3; construct k≤4; bilingual |
 | 2026-12-16 | 3993 | Maximum Value of an Alternating Sequence | Contests | Accepted | Python3; O(1) formula; bilingual |
 | 2026-12-16 | 3998 | Transform Binary String Using Subsequence Sort | Contests | Accepted | Python3; ones window; bilingual |
+| 2026-12-17 | 4000 | Largest Integer With Given Digit Sum | Contests | Accepted | Python3; greedy MSB digits; bilingual |
 | 2026-12-16 | 4007 | Widest Possible Fence | Contests | Accepted | Python3; height pairs; bilingual |
 | 2026-12-16 | 4002 | Count Valid Sequences | Contests | Accepted | Python3; stars+bars complement; bilingual |
 | 2026-12-16 | 4009 | Minimum Possible Maximum Waiting Time | Contests | Accepted | Python3; knapsack + BS DP; bilingual |
@@ -96,6 +98,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4072 | Maximum Alternating Subarray Sum With One Deletion | Contests | Accepted | Python3; sign DP; bilingual |
 | 2026-12-16 | 4074 | Maximum Product Pair With Target Sum | Contests | Accepted | Python3; pair scan; bilingual |
 | 2026-12-16 | 4075 | Longest Resilient Subarray I | Contests | Accepted | Python3; residue runs; bilingual |
+| 2026-12-17 | 4077 | Minimize Inversions in a Prefix Tree | Contests | Accepted | Python3; trie + bitmask DP; bilingual |
 | 2026-12-17 | 4085 | Find Root of a Colored Tree | Contests | Accepted | Python3; color-cycle orient; bilingual |
 | 2026-12-16 | 4086 | Minimum Interval Selection to Cover Target Intervals | Contests | Accepted | Python3; greedy cover; bilingual |
 | 2026-12-17 | 4091 | Count Magical Substring Pairs II | Contests | Accepted | Python3; distinct split freqs; bilingual |

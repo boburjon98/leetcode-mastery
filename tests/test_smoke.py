@@ -369,6 +369,13 @@ def test_maximum_value_of_an_alternating_sequence():
     assert s.maximumValue(1, 9, 5) == 9
 
 
+def test_largest_integer_with_given_digit_sum():
+    s = load("13-contests/4000-largest-integer-with-given-digit-sum.py")
+    assert s.largestInteger(2, 9) == 90
+    assert s.largestInteger(2, 19) == -1
+    assert s.largestInteger(5, 0) == 0
+
+
 def test_transform_binary_string_using_subsequence_sort():
     s = load("13-contests/3998-transform-binary-string-using-subsequence-sort.py")
     assert s.transformStr("101", ["1?1", "0?1", "0?0"]) == [True, True, False]
@@ -394,6 +401,12 @@ def test_max_sum_m_non_overlapping_subarrays_ii():
     assert s.maximumSum([1, 0, 3, 4], 2, 1, 2) == 8
     assert s.maximumSum([-1, 7, -4], 1, 2, 3) == 6
     assert s.maximumSum([-3, -4, -1], 2, 1, 2) == -1
+
+
+def test_minimum_lights_to_illuminate_a_road():
+    s = load("13-contests/3964-minimum-lights-to-illuminate-a-road.py")
+    assert s.minLights([0, 0, 0, 0]) == 2
+    assert s.minLights([0, 0, 0, 2, 0]) == 1
 
 
 def test_widest_possible_fence():
@@ -598,6 +611,12 @@ def test_longest_resilient_subarray_i():
     assert s.resilientSubarray([2, 4, 6, 3], 2) == 3
     assert s.resilientSubarray([1, 4, 7, 1], 3) == 4
     assert s.resilientSubarray([5, 5, 4, 8], 4) == 2
+
+
+def test_minimize_inversions_in_a_prefix_tree():
+    s = load("13-contests/4077-minimize-inversions-in-a-prefix-tree.py")
+    assert s.minInversions(["bad", "bag", "fig", "fed"], [3, 1, 0, 2]) == 2
+    assert s.minInversions(["ab", "ac", "ba", "bc"], [0, 3, 1, 2]) == 1
 
 
 def test_find_root_of_a_colored_tree():
