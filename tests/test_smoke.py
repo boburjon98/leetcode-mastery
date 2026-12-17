@@ -291,6 +291,12 @@ def test_count_valid_sequences():
     assert s.countValidSequences(5, 5) == 0
 
 
+def test_check_ascii_palindromic():
+    s = load("13-contests/4030-check-ascii-palindromic.py")
+    assert s.isPalindromic("ff") is True
+    assert s.isPalindromic("leet") is False
+
+
 def test_valid_k_unique_subarrays_i():
     s = load("13-contests/4033-valid-k-unique-subarrays-i.py")
     assert s.validSubarrays([1, 2, 2, 1], 2, [[0, 1], [0, 3], [1, 2]]) == [
@@ -299,6 +305,14 @@ def test_valid_k_unique_subarrays_i():
         False,
     ]
     assert s.validSubarrays([3, 3, 3], 1, [[1, 2], [0, 2]]) == [True, False]
+
+
+def test_lexicographically_largest_string_after_pair_transformations():
+    s = load(
+        "13-contests/4036-lexicographically-largest-string-after-pair-transformations.py"
+    )
+    assert s.largestString([2, 5, 7]) == ["b", "ca", "cba"]
+    assert s.largestString([3, 9, 1]) == ["ba", "da", "a"]
 
 
 def test_maximum_valid_split_positions_ii():
@@ -521,6 +535,13 @@ def test_longest_subarray_with_restricted_pair_sums():
     assert s.maxSubarray([2, 3, 5, 3, 2, 1]) == 3
     assert s.maxSubarray([3, 4, 5, 6]) == 4
     assert s.maxSubarray([3, 1, 2]) == 2
+
+
+def test_maximize_meeting_earnings_with_idle_gaps():
+    s = load("13-contests/4068-maximize-meeting-earnings-with-idle-gaps.py")
+    assert s.maxEarnings([[2, 5, 4], [6, 8, 3]]) == 8
+    assert s.maxEarnings([[3, 5, 4], [4, 7, 8], [8, 10, 3]]) == 12
+    assert s.maxEarnings([[1, 2, 2], [4, 5, 2], [7, 9, 3]]) == 11
 
 
 def test_count_subarrays_with_distant_sums():
