@@ -149,6 +149,13 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_count_fancy_numbers_in_a_range():
+    s = load("13-contests/3869-count-fancy-numbers-in-a-range.py")
+    assert s.countFancy(8, 10) == 3
+    assert s.countFancy(12340, 12341) == 1
+    assert s.countFancy(123456788, 123456788) == 0
+
+
 def test_count_good_subarrays():
     s = load("13-contests/3878-count-good-subarrays.py")
     assert s.countGoodSubarrays([4, 2, 3]) == 4
@@ -618,6 +625,13 @@ def test_minimize_max_gcd_connected_array():
     assert s.minimumMaxValue(4, 2, 8) == 10
     assert s.minimumMaxValue(2, 1, 3) == -1
     assert s.minimumMaxValue(2, 0, 3) == 6
+
+
+def test_count_valid_substrings_i():
+    s = load("13-contests/4102-count-valid-substrings-i.py")
+    assert s.countValidSubstrings("abac") == 10
+    assert s.countValidSubstrings("abc") == 5
+    assert s.countValidSubstrings("ac") == 3
 
 
 def test_repeated_string_match_ii():
