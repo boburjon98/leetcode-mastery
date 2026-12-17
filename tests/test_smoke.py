@@ -149,6 +149,13 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_maximum_total_value_of_covered_indices():
+    s = load("13-contests/3952-maximum-total-value-of-covered-indices.py")
+    assert s.maxTotal([9, 2, 6, 1], "0101") == 15
+    assert s.maxTotal([5, 1, 4], "001") == 4
+    assert s.maxTotal([9, 3, 5], "011") == 14
+
+
 def test_count_dominant_indices():
     s = load("13-contests/3833-count-dominant-indices.py")
     assert s.dominantIndices([5, 4, 3]) == 2
@@ -181,6 +188,13 @@ def test_count_sequences_to_k():
     assert s.countSequences([2, 3, 2], 6) == 2
     assert s.countSequences([4, 6, 3], 2) == 2
     assert s.countSequences([1, 5], 1) == 3
+
+
+def test_sum_of_k_digit_numbers_in_a_range():
+    s = load("13-contests/3855-sum-of-k-digit-numbers-in-a-range.py")
+    assert s.sumOfNumbers(1, 2, 2) == 66
+    assert s.sumOfNumbers(0, 1, 3) == 444
+    assert s.sumOfNumbers(5, 5, 10) == 555555520
 
 
 def test_count_good_subarrays():
