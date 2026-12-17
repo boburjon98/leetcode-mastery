@@ -38,6 +38,7 @@ Update after each LeetCode submit.
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
 | 2026-12-17 | 3833 | Count Dominant Indices | Contests | Accepted | Python3; suffix avg compare; bilingual |
+| 2026-12-17 | 3836 | Maximum Score Using Exactly K Pairs | Contests | Accepted | Python3; pair DP prefixes; bilingual |
 | 2026-12-17 | 3866 | First Unique Even Element | Contests | Accepted | Python3; Counter scan; bilingual |
 | 2026-12-17 | 3869 | Count Fancy Numbers in a Range | Contests | Accepted | Python3; digit DP fancy; bilingual |
 | 2026-12-17 | 3850 | Count Sequences to K | Contests | Accepted | Python3; MITM exponent DP; bilingual |
@@ -90,6 +91,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 4037 | Maximum Valid Split Positions II | Contests | Accepted | Python3; GCD ST + delete; bilingual |
 | 2026-12-16 | 4038 | Count Integers Appearing in a Single Block | Contests | Accepted | Python3; block counts; bilingual |
 | 2026-12-17 | 4039 | Sum of Decoded Numbers | Contests | Accepted | Python3; decode + modpow; bilingual |
+| 2026-12-17 | 4044 | Count Good Cyclic Rotations | Contests | Accepted | Python3; half-window prefix; bilingual |
 | 2026-12-16 | 4045 | Count Robot Groups | Contests | Accepted | Python3; R→L greedy; bilingual |
 | 2026-12-17 | 4050 | Minimum Days to Score Exactly N Points | Contests | Accepted | Python3; streak knapsack DP; bilingual |
 | 2026-12-16 | 4051 | Count Subarrays with Distant Sums | Contests | Accepted | Python3; prefix + BIT; bilingual |

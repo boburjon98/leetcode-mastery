@@ -156,6 +156,13 @@ def test_count_dominant_indices():
     assert s.dominantIndices([4, 3, 5, 4]) == 1
 
 
+def test_maximum_score_using_exactly_k_pairs():
+    s = load("13-contests/3836-maximum-score-using-exactly-k-pairs.py")
+    assert s.maxScore([1, 3, 2], [4, 5, 1], 2) == 22
+    assert s.maxScore([-2, 0, 5], [-3, 4, -1, 2], 2) == 26
+    assert s.maxScore([-3, -2], [1, 2], 2) == -7
+
+
 def test_first_unique_even_element():
     s = load("13-contests/3866-first-unique-even-element.py")
     assert s.firstUniqueEven([3, 4, 2, 5, 4, 6]) == 2
@@ -588,6 +595,12 @@ def test_minimum_days_to_score_exactly_n_points():
     assert s.minDays(2) == 3
     assert s.minDays(9) == 6
     assert s.minDays(12) == 7
+
+
+def test_count_good_cyclic_rotations():
+    s = load("13-contests/4044-count-good-cyclic-rotations.py")
+    assert s.countGoodRotations([1, 2, 3, 4, 5, 6]) == 3
+    assert s.countGoodRotations([1, 2, 1, 2]) == 0
 
 
 def test_count_robot_groups():
