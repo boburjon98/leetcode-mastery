@@ -177,6 +177,12 @@ def test_maximum_score_using_exactly_k_pairs():
     assert s.maxScore([-3, -2], [1, 2], 2) == -7
 
 
+def test_maximum_subarray_xor_with_bounded_range():
+    s = load("13-contests/3845-maximum-subarray-xor-with-bounded-range.py")
+    assert s.maxXor([5, 4, 5, 6], 2) == 7
+    assert s.maxXor([5, 4, 5, 6], 1) == 6
+
+
 def test_first_unique_even_element():
     s = load("13-contests/3866-first-unique-even-element.py")
     assert s.firstUniqueEven([3, 4, 2, 5, 4, 6]) == 2
@@ -898,6 +904,14 @@ def test_count_magical_substring_pairs_ii():
     assert s.countMagicalPairs("aba") == 2
     assert s.countMagicalPairs("kkk") == 4
     assert s.countMagicalPairs("abcac") == 7
+
+
+def test_maximize_sum_after_at_most_k_digit_rearrangements():
+    s = load(
+        "13-contests/4093-maximize-sum-after-at-most-k-digit-rearrangements.py"
+    )
+    assert s.maximizeSum([123, 45], 1) == 366
+    assert s.maximizeSum([102, 90, 14], 2) == 341
 
 
 def test_count_frequency_staircase_ii():
