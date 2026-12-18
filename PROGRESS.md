@@ -39,6 +39,7 @@ Update after each LeetCode submit.
 
 | 2026-12-19 | 3748 | Count Stable Subarrays | Contests | Accepted | Python3; offline Fenwick runs; bilingual |
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
+| 2026-12-19 | 3757 | Number of Effective Subsequences | Contests | Accepted | Python3; SOS + inclusion; bilingual |
 | 2026-12-18 | 3768 | Minimum Inversion Count in Subarrays of Fixed Length | Contests | Accepted | Python3; window Fenwick inv; bilingual |
 | 2026-12-19 | 3769 | Sort Integers by Binary Reflection | Contests | Accepted | Python3; reversed binary key; bilingual |
 | 2026-12-18 | 3777 | Minimum Deletions to Make Alternating Substring | Contests | Accepted | Python3; Fenwick equal flags; bilingual |
@@ -57,6 +58,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3830 | Longest Alternating Subarray After Removing At Most One Element | Contests | Accepted | Python3; alt runs + one join; bilingual |
 | 2026-12-17 | 3833 | Count Dominant Indices | Contests | Accepted | Python3; suffix avg compare; bilingual |
 | 2026-12-17 | 3836 | Maximum Score Using Exactly K Pairs | Contests | Accepted | Python3; pair DP prefixes; bilingual |
+| 2026-12-19 | 3842 | Toggle Light Bulbs | Contests | Accepted | Python3; bulb toggle scan; bilingual |
 | 2026-12-17 | 3845 | Maximum Subarray XOR with Bounded Range | Contests | Accepted | Python3; window + XOR trie; bilingual |
 | 2026-12-17 | 3866 | First Unique Even Element | Contests | Accepted | Python3; Counter scan; bilingual |
 | 2026-12-17 | 3869 | Count Fancy Numbers in a Range | Contests | Accepted | Python3; digit DP fancy; bilingual |
@@ -138,6 +140,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 4030 | Check ASCII Palindromic | Contests | Accepted | Python3; 8-bit ASCII pal; bilingual |
 | 2026-12-18 | 4031 | Find All Numbers Disappeared in an Array II | Contests | Accepted | Python3; missing range scan; bilingual |
 | 2026-12-17 | 4033 | Valid K-Unique Subarrays I | Contests | Accepted | Python3; Mo's even freqs; bilingual |
+| 2026-12-19 | 4035 | Maximum Valid Split Positions I | Contests | Accepted | Python3; gcd split + delete; bilingual |
 | 2026-12-17 | 4036 | Lexicographically Largest String After Pair Transformations | Contests | Accepted | Python3; greedy binary decomp; bilingual |
 | 2026-12-17 | 4037 | Maximum Valid Split Positions II | Contests | Accepted | Python3; GCD ST + delete; bilingual |
 | 2026-12-16 | 4038 | Count Integers Appearing in a Single Block | Contests | Accepted | Python3; block counts; bilingual |

@@ -176,6 +176,14 @@ def test_concatenate_non_zero_digits_and_multiply_by_sum_i():
     assert s.sumAndMultiply(0) == 0
 
 
+def test_number_of_effective_subsequences():
+    s = load("13-contests/3757-number-of-effective-subsequences.py")
+    assert s.countEffective([1, 2, 3]) == 3
+    assert s.countEffective([7, 4, 6]) == 4
+    assert s.countEffective([8, 8]) == 1
+    assert s.countEffective([2, 2, 1]) == 5
+
+
 def test_minimum_inversion_count_in_subarrays_of_fixed_length():
     s = load(
         "13-contests/3768-minimum-inversion-count-in-subarrays-of-fixed-length.py"
@@ -311,6 +319,12 @@ def test_maximum_score_using_exactly_k_pairs():
     assert s.maxScore([1, 3, 2], [4, 5, 1], 2) == 22
     assert s.maxScore([-2, 0, 5], [-3, 4, -1, 2], 2) == 26
     assert s.maxScore([-3, -2], [1, 2], 2) == -7
+
+
+def test_toggle_light_bulbs():
+    s = load("13-contests/3842-toggle-light-bulbs.py")
+    assert s.toggleLightBulbs([10, 30, 20, 10]) == [20, 30]
+    assert s.toggleLightBulbs([100, 100]) == []
 
 
 def test_maximum_subarray_xor_with_bounded_range():
@@ -770,6 +784,13 @@ def test_lexicographically_largest_string_after_pair_transformations():
     )
     assert s.largestString([2, 5, 7]) == ["b", "ca", "cba"]
     assert s.largestString([3, 9, 1]) == ["ba", "da", "a"]
+
+
+def test_maximum_valid_split_positions_i():
+    s = load("13-contests/4035-maximum-valid-split-positions-i.py")
+    assert s.maxValidSplits([10, 30, 15, 10]) == 2
+    assert s.maxValidSplits([2, 10, 14]) == 1
+    assert s.maxValidSplits([2, 4]) == 0
 
 
 def test_maximum_valid_split_positions_ii():
