@@ -246,6 +246,14 @@ def test_count_fancy_numbers_in_a_range():
     assert s.countFancy(123456788, 123456788) == 0
 
 
+def test_maximum_points_activated_with_one_addition():
+    s = load("13-contests/3873-maximum-points-activated-with-one-addition.py")
+    assert s.maxActivated([[1, 1], [1, 2], [2, 2]]) == 4
+    assert s.maxActivated([[2, 2], [1, 1], [3, 3]]) == 3
+    assert s.maxActivated([[2, 3], [2, 2], [1, 1], [4, 5]]) == 4
+    assert s.maxActivated([[0, 0]]) == 2
+
+
 def test_count_sequences_to_k():
     s = load("13-contests/3850-count-sequences-to-k.py")
     assert s.countSequences([2, 3, 2], 6) == 2
@@ -420,6 +428,27 @@ def test_count_k_th_roots_in_a_range():
     s = load("13-contests/3932-count-k-th-roots-in-a-range.py")
     assert s.countKthRoots(1, 9, 3) == 2
     assert s.countKthRoots(8, 30, 2) == 3
+
+
+def test_largest_local_values_in_a_matrix_ii():
+    s = load("13-contests/3933-largest-local-values-in-a-matrix-ii.py")
+    assert (
+        s.countLocalMaximums(
+            [
+                [0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 2, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0],
+            ]
+        )
+        == 1
+    )
+    assert s.countLocalMaximums([[1, 2], [3, 4]]) == 1
+    assert s.countLocalMaximums([[1, 0, 1], [0, 1, 0], [1, 0, 1]]) == 5
+    assert s.countLocalMaximums([[1, 1], [1, 1]]) == 4
 
 
 def test_minimum_operations_to_make_array_modulo_alternating_i():
@@ -1129,6 +1158,13 @@ def test_count_frequency_staircase_ii():
     assert s.countStaircase([5, 8, 8, 2, 2, 2]) == 9
     assert s.countStaircase([6, 6, 9, 9]) == 5
     assert s.countStaircase([2, 3, 4, 4, 3, 4]) == 8
+
+
+def test_minimum_value_of_merged_integers():
+    s = load("13-contests/4097-minimum-value-of-merged-integers.py")
+    assert s.minMergedInteger([23, 55, 42, 21]) == 2355
+    assert s.minMergedInteger([34, 7, 11, 11]) == 347
+    assert s.minMergedInteger([9, 20]) == 920
 
 
 def test_earliest_signal_activation_times():
