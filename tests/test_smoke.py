@@ -172,6 +172,12 @@ def test_minimum_inversion_count_in_subarrays_of_fixed_length():
     assert s.minInversionCount([2, 1], 1) == 0
 
 
+def test_sort_integers_by_binary_reflection():
+    s = load("13-contests/3769-sort-integers-by-binary-reflection.py")
+    assert s.sortByReflection([4, 5, 4]) == [4, 4, 5]
+    assert s.sortByReflection([3, 6, 5, 8]) == [8, 3, 6, 5]
+
+
 def test_minimum_deletions_to_make_alternating_substring():
     s = load(
         "13-contests/3777-minimum-deletions-to-make-alternating-substring.py"
@@ -330,6 +336,12 @@ def test_sum_of_k_digit_numbers_in_a_range():
     assert s.sumOfNumbers(1, 2, 2) == 66
     assert s.sumOfNumbers(0, 1, 3) == 444
     assert s.sumOfNumbers(5, 5, 10) == 555555520
+
+
+def test_count_subarrays_with_k_distinct_integers():
+    s = load("13-contests/3859-count-subarrays-with-k-distinct-integers.py")
+    assert s.countSubarrays([1, 2, 1, 2, 2], 2, 2) == 2
+    assert s.countSubarrays([3, 1, 2, 4], 2, 1) == 3
 
 
 def test_count_good_subarrays():
@@ -1301,6 +1313,13 @@ def test_minimum_value_of_merged_integers():
     assert s.minMergedInteger([23, 55, 42, 21]) == 2355
     assert s.minMergedInteger([34, 7, 11, 11]) == 347
     assert s.minMergedInteger([9, 20]) == 920
+
+
+def test_minimum_operations_to_sort_with_locked_indices():
+    s = load("13-contests/4099-minimum-operations-to-sort-with-locked-indices.py")
+    assert s.minOperations([2, 1, 3, 4], [0, 1, 0, 1], 1) == 2
+    assert s.minOperations([3, 1, 2], [1, 0, 1], 2) == 4
+    assert s.minOperations([2, 3, 1], [1, 0, 0], 0) == -1
 
 
 def test_earliest_signal_activation_times():
