@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
 | 2026-12-19 | 3729 | Count Distinct Subarrays Divisible by K in Sorted Array | Contests | Accepted | Python3; prefix mod + run dedup; bilingual |
 | 2026-12-19 | 3748 | Count Stable Subarrays | Contests | Accepted | Python3; offline Fenwick runs; bilingual |
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
@@ -72,6 +73,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3878 | Count Good Subarrays | Contests | Accepted | Python3; OR segment DP; bilingual |
 | 2026-12-17 | 3880 | Minimum Absolute Difference Between Two Values | Contests | Accepted | Python3; 1/2 index gaps; bilingual |
 | 2026-12-17 | 3883 | Count Non Decreasing Arrays With Given Digit Sums | Contests | Accepted | Python3; digit-sum DP prefixes; bilingual |
+| 2026-12-19 | 3891 | Minimum Increase to Maximize Special Indices | Contests | Accepted | Python3; peak cost DP; bilingual |
 | 2026-12-17 | 3892 | Minimum Operations to Achieve At Least K Peaks | Contests | Accepted | Python3; circular peak DP; bilingual |
 | 2026-12-19 | 3896 | Minimum Operations to Transform Array into Alternating Prime | Contests | Accepted | Python3; sieve next prime; bilingual |
 | 2026-12-17 | 3897 | Maximum Value of Concatenated Binary Segments | Contests | Accepted | Python3; denser-1s sort; bilingual |
@@ -149,6 +151,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 4039 | Sum of Decoded Numbers | Contests | Accepted | Python3; decode + modpow; bilingual |
 | 2026-12-18 | 4040 | Minimum Operations to Form Subset Sum I | Contests | Accepted | Python3; BFS + knapsack; bilingual |
 | 2026-12-18 | 4041 | Minimum Operations to Form Subset Sum II | Contests | Accepted | Python3; BFS + knapsack; bilingual |
+| 2026-12-19 | 4043 | Count Rotations With Exactly K Equal Adjacent Pairs | Contests | Accepted | Python3; rotate and score; bilingual |
 | 2026-12-17 | 4044 | Count Good Cyclic Rotations | Contests | Accepted | Python3; half-window prefix; bilingual |
 | 2026-12-16 | 4045 | Count Robot Groups | Contests | Accepted | Python3; R→L greedy; bilingual |
 | 2026-12-18 | 4046 | Minimum Cost Path With At Most K Turns | Contests | Accepted | Python3; Dijkstra turns; bilingual |

@@ -163,6 +163,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_count_ways_to_choose_coprime_integers_from_rows():
+    s = load("13-contests/3725-count-ways-to-choose-coprime-integers-from-rows.py")
+    assert s.countCoprime([[1, 2], [3, 4]]) == 3
+    assert s.countCoprime([[2, 2], [2, 2]]) == 0
+
+
 def test_count_distinct_subarrays_divisible_by_k_in_sorted_array():
     s = load(
         "13-contests/3729-count-distinct-subarrays-divisible-by-k-in-sorted-array.py"
@@ -417,6 +423,13 @@ def test_count_non_decreasing_arrays_with_given_digit_sums():
     assert s.countArrays([25, 1]) == 6
     assert s.countArrays([1]) == 4
     assert s.countArrays([2, 49, 23]) == 0
+
+
+def test_minimum_increase_to_maximize_special_indices():
+    s = load("13-contests/3891-minimum-increase-to-maximize-special-indices.py")
+    assert s.minIncrease([1, 2, 2]) == 1
+    assert s.minIncrease([2, 1, 1, 3]) == 2
+    assert s.minIncrease([5, 2, 1, 4, 3]) == 4
 
 
 def test_minimum_operations_to_achieve_at_least_k_peaks():
@@ -1051,6 +1064,12 @@ def test_minimum_operations_to_form_subset_sum_ii():
     assert s.minOperations([10, 2], 13) == 3
     assert s.minOperations([6, 3], 8) == 2
     assert s.minOperations([2, 2], 7) == -1
+
+
+def test_count_rotations_with_exactly_k_equal_adjacent_pairs():
+    s = load("13-contests/4043-count-rotations-with-exactly-k-equal-adjacent-pairs.py")
+    assert s.countRotations("aab", 1) == 2
+    assert s.countRotations("abca", 0) == 1
 
 
 def test_count_good_cyclic_rotations():
