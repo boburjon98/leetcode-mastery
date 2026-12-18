@@ -38,6 +38,7 @@ Update after each LeetCode submit.
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
 | 2026-12-19 | 3748 | Count Stable Subarrays | Contests | Accepted | Python3; offline Fenwick runs; bilingual |
+| 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
 | 2026-12-18 | 3768 | Minimum Inversion Count in Subarrays of Fixed Length | Contests | Accepted | Python3; window Fenwick inv; bilingual |
 | 2026-12-19 | 3769 | Sort Integers by Binary Reflection | Contests | Accepted | Python3; reversed binary key; bilingual |
 | 2026-12-18 | 3777 | Minimum Deletions to Make Alternating Substring | Contests | Accepted | Python3; Fenwick equal flags; bilingual |
@@ -52,6 +53,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
 | 2026-12-17 | 3826 | Minimum Partition Score | Contests | Accepted | Python3; partition DP DnC; bilingual |
 | 2026-12-17 | 3827 | Count Monobit Integers | Contests | Accepted | Python3; Mersenne enum; bilingual |
+| 2026-12-19 | 3830 | Longest Alternating Subarray After Removing At Most One Element | Contests | Accepted | Python3; alt runs + one join; bilingual |
 | 2026-12-17 | 3833 | Count Dominant Indices | Contests | Accepted | Python3; suffix avg compare; bilingual |
 | 2026-12-17 | 3836 | Maximum Score Using Exactly K Pairs | Contests | Accepted | Python3; pair DP prefixes; bilingual |
 | 2026-12-17 | 3845 | Maximum Subarray XOR with Bounded Range | Contests | Accepted | Python3; window + XOR trie; bilingual |
@@ -118,6 +120,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3999 | Minimum Number of String Groups Through Transformations | Contests | Accepted | Python3; even/odd least rot; bilingual |
 | 2026-12-17 | 4000 | Largest Integer With Given Digit Sum | Contests | Accepted | Python3; greedy MSB digits; bilingual |
 | 2026-12-16 | 4007 | Widest Possible Fence | Contests | Accepted | Python3; height pairs; bilingual |
+| 2026-12-19 | 4008 | Minimum Initial Strength to Defeat All Monsters | Contests | Accepted | Python3; boost diff + binary search; bilingual |
 | 2026-12-16 | 4002 | Count Valid Sequences | Contests | Accepted | Python3; stars+bars complement; bilingual |
 | 2026-12-16 | 4009 | Minimum Possible Maximum Waiting Time | Contests | Accepted | Python3; knapsack + BS DP; bilingual |
 | 2026-12-16 | 4010 | Maximize Pair Strength Using GCD | Contests | Accepted | Python3; pair + gcd; bilingual |

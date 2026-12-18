@@ -169,6 +169,13 @@ def test_count_stable_subarrays():
     assert s.countStableSubarrays([2, 2], [[0, 1], [0, 0]]) == [3, 1]
 
 
+def test_concatenate_non_zero_digits_and_multiply_by_sum_i():
+    s = load("13-contests/3754-concatenate-non-zero-digits-and-multiply-by-sum-i.py")
+    assert s.sumAndMultiply(10203004) == 12340
+    assert s.sumAndMultiply(1000) == 1
+    assert s.sumAndMultiply(0) == 0
+
+
 def test_minimum_inversion_count_in_subarrays_of_fixed_length():
     s = load(
         "13-contests/3768-minimum-inversion-count-in-subarrays-of-fixed-length.py"
@@ -273,6 +280,15 @@ def test_count_monobit_integers():
     assert s.countMonobit(1) == 2
     assert s.countMonobit(4) == 3
     assert s.countMonobit(0) == 1
+
+
+def test_longest_alternating_subarray_after_removing_at_most_one_element():
+    s = load(
+        "13-contests/3830-longest-alternating-subarray-after-removing-at-most-one-element.py"
+    )
+    assert s.longestAlternating([2, 1, 3, 2]) == 4
+    assert s.longestAlternating([3, 2, 1, 2, 3, 2, 1]) == 4
+    assert s.longestAlternating([100000, 100000]) == 1
 
 
 def test_count_dominant_indices():
@@ -857,6 +873,12 @@ def test_widest_possible_fence():
     s = load("13-contests/4007-widest-possible-fence.py")
     assert s.maximumWidth([1, 3, 2, 5, 7, 5, 4, 2, 1]) == 4
     assert s.maximumWidth([2, 3, 7]) == 1
+
+
+def test_minimum_initial_strength_to_defeat_all_monsters():
+    s = load("13-contests/4008-minimum-initial-strength-to-defeat-all-monsters.py")
+    assert s.minInitialStrength([5, 10, 15], [[1, 1, 10]]) == 30
+    assert s.minInitialStrength([5, 10, 15], [[1, 2, 10], [1, 2, 5]]) == 5
 
 
 def test_minimum_possible_maximum_waiting_time():
