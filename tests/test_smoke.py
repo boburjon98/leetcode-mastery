@@ -156,6 +156,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_vowel_consonant_score():
+    s = load("13-contests/3813-vowel-consonant-score.py")
+    assert s.vowelConsonantScore("cooear") == 2
+    assert s.vowelConsonantScore("axeyizou") == 1
+    assert s.vowelConsonantScore("au 123") == 0
+
+
 def test_find_nth_smallest_integer_with_k_one_bits():
     s = load("13-contests/3821-find-nth-smallest-integer-with-k-one-bits.py")
     assert s.nthSmallest(4, 2) == 9
