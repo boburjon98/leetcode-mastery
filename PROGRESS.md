@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-18 | 3801 | Minimum Cost to Merge Sorted Lists | Contests | Accepted | Python3; bitmask merge DP; bilingual |
 | 2026-12-18 | 3803 | Count Residue Prefixes | Contests | Accepted | Python3; distinct vs len%3; bilingual |
 | 2026-12-18 | 3813 | Vowel-Consonant Score | Contests | Accepted | Python3; vowel/cons counts; bilingual |
 | 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
@@ -62,6 +63,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3924 | Minimum Threshold Path With Limited Heavy Edges | Contests | Accepted | Python3; BS + 0-1 BFS; bilingual |
 | 2026-12-17 | 3928 | Minimum Cost to Buy Apples II | Contests | Accepted | Python3; dual Dijkstra; bilingual |
 | 2026-12-17 | 3936 | Minimum Swaps to Move Zeros to End | Contests | Accepted | Python3; count zeros in prefix; bilingual |
+| 2026-12-18 | 3932 | Count K-th Roots in a Range | Contests | Accepted | Python3; BS k-th root; bilingual |
 | 2026-12-18 | 3937 | Minimum Operations to Make Array Modulo Alternating I | Contests | Accepted | Python3; enum residues; bilingual |
 | 2026-12-16 | 3943 | Number of Pairs After Increment | Contests | Accepted | Python3; sqrt decomp; bilingual |
 | 2026-12-16 | 3950 | Exactly One Consecutive Set Bits Pair | Contests | Accepted | Python3; bit trick; bilingual |

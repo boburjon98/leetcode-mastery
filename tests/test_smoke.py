@@ -156,6 +156,14 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_minimum_cost_to_merge_sorted_lists():
+    s = load("13-contests/3801-minimum-cost-to-merge-sorted-lists.py")
+    assert s.minMergeCost([[1, 3, 5], [2, 4], [6, 7, 8]]) == 18
+    assert s.minMergeCost([[1, 1, 5], [1, 4, 7, 8]]) == 10
+    assert s.minMergeCost([[1], [3]]) == 4
+    assert s.minMergeCost([[1], [1]]) == 2
+
+
 def test_count_residue_prefixes():
     s = load("13-contests/3803-count-residue-prefixes.py")
     assert s.residuePrefixes("abc") == 2
@@ -358,6 +366,12 @@ def test_minimum_swaps_to_move_zeros_to_end():
     assert s.minimumSwaps([0, 1, 0, 3, 12]) == 2
     assert s.minimumSwaps([0, 1, 0, 2]) == 1
     assert s.minimumSwaps([1, 2, 0]) == 0
+
+
+def test_count_k_th_roots_in_a_range():
+    s = load("13-contests/3932-count-k-th-roots-in-a-range.py")
+    assert s.countKthRoots(1, 9, 3) == 2
+    assert s.countKthRoots(8, 30, 2) == 3
 
 
 def test_minimum_operations_to_make_array_modulo_alternating_i():
