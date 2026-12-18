@@ -156,6 +156,15 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_minimum_inversion_count_in_subarrays_of_fixed_length():
+    s = load(
+        "13-contests/3768-minimum-inversion-count-in-subarrays-of-fixed-length.py"
+    )
+    assert s.minInversionCount([3, 1, 2, 5, 4], 3) == 0
+    assert s.minInversionCount([5, 3, 2, 1], 4) == 6
+    assert s.minInversionCount([2, 1], 1) == 0
+
+
 def test_number_of_balanced_integers_in_a_range():
     s = load("13-contests/3791-number-of-balanced-integers-in-a-range.py")
     assert s.countBalanced(1, 100) == 9
@@ -259,6 +268,13 @@ def test_maximum_points_activated_with_one_addition():
     assert s.maxActivated([[2, 2], [1, 1], [3, 3]]) == 3
     assert s.maxActivated([[2, 3], [2, 2], [1, 1], [4, 5]]) == 4
     assert s.maxActivated([[0, 0]]) == 2
+
+
+def test_smallest_pair_with_different_frequencies():
+    s = load("13-contests/3852-smallest-pair-with-different-frequencies.py")
+    assert s.minDistinctFreqPair([1, 1, 2, 2, 3, 4]) == [1, 3]
+    assert s.minDistinctFreqPair([1, 5]) == [-1, -1]
+    assert s.minDistinctFreqPair([7]) == [-1, -1]
 
 
 def test_count_sequences_to_k():
@@ -844,6 +860,13 @@ def test_minimum_days_to_score_exactly_n_points():
     assert s.minDays(2) == 3
     assert s.minDays(9) == 6
     assert s.minDays(12) == 7
+
+
+def test_minimum_operations_to_form_subset_sum_i():
+    s = load("13-contests/4040-minimum-operations-to-form-subset-sum-i.py")
+    assert s.minOperations([5, 6, 10], 4) == 3
+    assert s.minOperations([10, 2], 13) == 3
+    assert s.minOperations([6, 3], 8) == -1
 
 
 def test_minimum_operations_to_form_subset_sum_ii():
