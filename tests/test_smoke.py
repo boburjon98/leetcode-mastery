@@ -209,6 +209,14 @@ def test_last_remaining_integer_after_alternating_deletion_operations():
     assert s.lastInteger(1) == 1
 
 
+def test_minimum_swaps_to_avoid_forbidden_values():
+    s = load("13-contests/3785-minimum-swaps-to-avoid-forbidden-values.py")
+    assert s.minSwaps([1, 2, 3], [3, 2, 1]) == 1
+    assert s.minSwaps([4, 6, 6, 5], [4, 6, 5, 5]) == 2
+    assert s.minSwaps([7, 7], [8, 7]) == -1
+    assert s.minSwaps([1, 2], [2, 1]) == 0
+
+
 def test_total_sum_of_interaction_cost_in_tree_groups():
     s = load("13-contests/3786-total-sum-of-interaction-cost-in-tree-groups.py")
     assert s.interactionCosts(3, [[0, 1], [1, 2]], [1, 1, 1]) == 4
@@ -482,6 +490,12 @@ def test_minimum_flips_to_make_binary_string_coherent():
     assert s.minFlips("1010") == 1
     assert s.minFlips("0110") == 1
     assert s.minFlips("1000") == 0
+
+
+def test_minimum_cost_to_move_between_indices():
+    s = load("13-contests/3919-minimum-cost-to-move-between-indices.py")
+    assert s.minCost([-5, -2, 3], [[0, 2], [2, 0], [1, 2]]) == [6, 2, 5]
+    assert s.minCost([0, 2, 3, 9], [[3, 0], [1, 2], [2, 0]]) == [4, 1, 3]
 
 
 def test_maximize_fixed_points_after_deletions():
