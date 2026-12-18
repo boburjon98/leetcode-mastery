@@ -235,6 +235,14 @@ def test_vowel_consonant_score():
     assert s.vowelConsonantScore("au 123") == 0
 
 
+def test_lexicographically_smallest_string_after_deleting_duplicate_characters():
+    s = load(
+        "13-contests/3816-lexicographically-smallest-string-after-deleting-duplicate-characters.py"
+    )
+    assert s.lexSmallestAfterDeletion("aaccb") == "aacb"
+    assert s.lexSmallestAfterDeletion("z") == "z"
+
+
 def test_find_nth_smallest_integer_with_k_one_bits():
     s = load("13-contests/3821-find-nth-smallest-integer-with-k-one-bits.py")
     assert s.nthSmallest(4, 2) == 9
@@ -427,6 +435,13 @@ def test_valid_elements_in_an_array():
     assert s.findValidElements([1, 2, 4, 2, 3, 2]) == [1, 2, 4, 3, 2]
     assert s.findValidElements([5, 5, 5, 5]) == [5, 5]
     assert s.findValidElements([1]) == [1]
+
+
+def test_minimum_flips_to_make_binary_string_coherent():
+    s = load("13-contests/3922-minimum-flips-to-make-binary-string-coherent.py")
+    assert s.minFlips("1010") == 1
+    assert s.minFlips("0110") == 1
+    assert s.minFlips("1000") == 0
 
 
 def test_maximize_fixed_points_after_deletions():

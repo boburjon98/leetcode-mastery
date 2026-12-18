@@ -46,6 +46,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3801 | Minimum Cost to Merge Sorted Lists | Contests | Accepted | Python3; bitmask merge DP; bilingual |
 | 2026-12-18 | 3803 | Count Residue Prefixes | Contests | Accepted | Python3; distinct vs len%3; bilingual |
 | 2026-12-18 | 3813 | Vowel-Consonant Score | Contests | Accepted | Python3; vowel/cons counts; bilingual |
+| 2026-12-18 | 3816 | Lexicographically Smallest String After Deleting Duplicate Characters | Contests | Accepted | Python3; greedy keep letters; bilingual |
 | 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
 | 2026-12-17 | 3826 | Minimum Partition Score | Contests | Accepted | Python3; partition DP DnC; bilingual |
 | 2026-12-17 | 3827 | Count Monobit Integers | Contests | Accepted | Python3; Mersenne enum; bilingual |
@@ -73,6 +74,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3915 | Maximum Sum of Alternating Subsequence With Distance ≥ K | Contests | Accepted | Python3; peak/valley segtree; bilingual |
 | 2026-12-16 | 3912 | Valid Elements in an Array | Contests | Accepted | Python3; prefix/suffix max; bilingual |
 | 2026-12-16 | 3920 | Maximize Fixed Points After Deletions | Contests | Accepted | Python3; sort + LIS; bilingual |
+| 2026-12-18 | 3922 | Minimum Flips to Make Binary String Coherent | Contests | Accepted | Python3; coherent shapes; bilingual |
 | 2026-12-17 | 3924 | Minimum Threshold Path With Limited Heavy Edges | Contests | Accepted | Python3; BS + 0-1 BFS; bilingual |
 | 2026-12-18 | 3926 | Count Valid Word Occurrences | Contests | Accepted | Python3; joiner-hyphen tokenize; bilingual |
 | 2026-12-18 | 3927 | Minimize Array Sum Using Divisible Replacements | Contests | Accepted | Python3; min present divisor; bilingual |
