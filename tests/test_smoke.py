@@ -156,6 +156,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_count_residue_prefixes():
+    s = load("13-contests/3803-count-residue-prefixes.py")
+    assert s.residuePrefixes("abc") == 2
+    assert s.residuePrefixes("dd") == 1
+    assert s.residuePrefixes("bob") == 2
+
+
 def test_vowel_consonant_score():
     s = load("13-contests/3813-vowel-consonant-score.py")
     assert s.vowelConsonantScore("cooear") == 2
@@ -679,6 +686,13 @@ def test_elevator_requests_ii():
     assert s.elevatorRequests(10, 5, [0, 2, 9]) == 22
 
 
+def test_maximum_gap_between_stations():
+    s = load("13-contests/4026-maximum-gap-between-stations.py")
+    assert s.maximumGap("aa", "aaaa") == 3
+    assert s.maximumGap("xyz", "xyzz") == 2
+    assert s.maximumGap("cbc", "cbcdbc") == 4
+
+
 def test_count_integers_single_block():
     s = load("13-contests/4038-count-integers-appearing-in-a-single-block.py")
     assert s.countSpecialIntegers([1, 2, 2, 1]) == 1
@@ -786,6 +800,13 @@ def test_max_alternating_sum_one_deletion():
     assert s.maxAlternatingSum([5, -5, 1]) == 11
     assert s.maxAlternatingSum([10, -5, -100]) == 110
     assert s.maxAlternatingSum([4, 7]) == 7
+
+
+def test_count_good_strings():
+    s = load("13-contests/4073-count-good-strings.py")
+    assert s.countGoodStrings(4) == 6
+    assert s.countGoodStrings(3) == 4
+    assert s.countGoodStrings(2) == 2
 
 
 def test_max_product_pair_with_target_sum():

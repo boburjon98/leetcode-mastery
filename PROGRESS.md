@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-18 | 3803 | Count Residue Prefixes | Contests | Accepted | Python3; distinct vs len%3; bilingual |
 | 2026-12-18 | 3813 | Vowel-Consonant Score | Contests | Accepted | Python3; vowel/cons counts; bilingual |
 | 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
 | 2026-12-17 | 3826 | Minimum Partition Score | Contests | Accepted | Python3; partition DP DnC; bilingual |
@@ -99,6 +100,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4017 | Peaks in Array II | Contests | Accepted | Python3; segtree peaks; bilingual |
 | 2026-12-16 | 4022 | K-th Digit in Infinite String | Contests | Accepted | Python3; digit math; bilingual |
 | 2026-12-16 | 4023 | Elevator Requests II | Contests | Accepted | Python3; interval DP; bilingual |
+| 2026-12-18 | 4026 | Maximum Gap Between Stations | Contests | Accepted | Python3; L/R subsequence bounds; bilingual |
 | 2026-12-17 | 4030 | Check ASCII Palindromic | Contests | Accepted | Python3; 8-bit ASCII pal; bilingual |
 | 2026-12-17 | 4033 | Valid K-Unique Subarrays I | Contests | Accepted | Python3; Mo's even freqs; bilingual |
 | 2026-12-17 | 4036 | Lexicographically Largest String After Pair Transformations | Contests | Accepted | Python3; greedy binary decomp; bilingual |
@@ -123,6 +125,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4067 | Longest Subarray With Restricted Pair Sums | Contests | Accepted | Python3; freq window; bilingual |
 | 2026-12-17 | 4068 | Maximize Meeting Earnings with Idle Gaps | Contests | Accepted | Python3; DP + bisect idle; bilingual |
 | 2026-12-16 | 4072 | Maximum Alternating Subarray Sum With One Deletion | Contests | Accepted | Python3; sign DP; bilingual |
+| 2026-12-18 | 4073 | Count Good Strings | Contests | Accepted | Python3; matrix fib; bilingual |
 | 2026-12-16 | 4074 | Maximum Product Pair With Target Sum | Contests | Accepted | Python3; pair scan; bilingual |
 | 2026-12-16 | 4075 | Longest Resilient Subarray I | Contests | Accepted | Python3; residue runs; bilingual |
 | 2026-12-17 | 4077 | Minimize Inversions in a Prefix Tree | Contests | Accepted | Python3; trie + bitmask DP; bilingual |
