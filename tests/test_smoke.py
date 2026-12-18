@@ -700,6 +700,13 @@ def test_elevator_requests_ii():
     assert s.elevatorRequests(10, 5, [0, 2, 9]) == 22
 
 
+def test_nearest_available_drone():
+    s = load("13-contests/4024-nearest-available-drone.py")
+    assert s.nearestDrone([[0, 0, 8], [2, 2, 9]], [3, 4]) == 1
+    assert s.nearestDrone([[2, 1, 5], [4, 4, 5], [6, 6, 8]], [5, 5]) == 1
+    assert s.nearestDrone([[4, 4, 5]], [8, 6]) == -1
+
+
 def test_maximum_gap_between_stations():
     s = load("13-contests/4026-maximum-gap-between-stations.py")
     assert s.maximumGap("aa", "aaaa") == 3

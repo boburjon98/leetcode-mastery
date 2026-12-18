@@ -102,6 +102,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4017 | Peaks in Array II | Contests | Accepted | Python3; segtree peaks; bilingual |
 | 2026-12-16 | 4022 | K-th Digit in Infinite String | Contests | Accepted | Python3; digit math; bilingual |
 | 2026-12-16 | 4023 | Elevator Requests II | Contests | Accepted | Python3; interval DP; bilingual |
+| 2026-12-18 | 4024 | Nearest Available Drone | Contests | Accepted | Python3; Manhattan scan; bilingual |
 | 2026-12-18 | 4026 | Maximum Gap Between Stations | Contests | Accepted | Python3; L/R subsequence bounds; bilingual |
 | 2026-12-17 | 4030 | Check ASCII Palindromic | Contests | Accepted | Python3; 8-bit ASCII pal; bilingual |
 | 2026-12-17 | 4033 | Valid K-Unique Subarrays I | Contests | Accepted | Python3; Mo's even freqs; bilingual |
