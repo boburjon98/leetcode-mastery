@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-19 | 3729 | Count Distinct Subarrays Divisible by K in Sorted Array | Contests | Accepted | Python3; prefix mod + run dedup; bilingual |
 | 2026-12-19 | 3748 | Count Stable Subarrays | Contests | Accepted | Python3; offline Fenwick runs; bilingual |
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
 | 2026-12-19 | 3757 | Number of Effective Subsequences | Contests | Accepted | Python3; SOS + inclusion; bilingual |
@@ -72,6 +73,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3880 | Minimum Absolute Difference Between Two Values | Contests | Accepted | Python3; 1/2 index gaps; bilingual |
 | 2026-12-17 | 3883 | Count Non Decreasing Arrays With Given Digit Sums | Contests | Accepted | Python3; digit-sum DP prefixes; bilingual |
 | 2026-12-17 | 3892 | Minimum Operations to Achieve At Least K Peaks | Contests | Accepted | Python3; circular peak DP; bilingual |
+| 2026-12-19 | 3896 | Minimum Operations to Transform Array into Alternating Prime | Contests | Accepted | Python3; sieve next prime; bilingual |
 | 2026-12-17 | 3897 | Maximum Value of Concatenated Binary Segments | Contests | Accepted | Python3; denser-1s sort; bilingual |
 | 2026-12-19 | 3900 | Longest Balanced Substring After One Swap | Contests | Accepted | Python3; prefix balance caps; bilingual |
 | 2026-12-17 | 3901 | Good Subsequence Queries | Contests | Accepted | Python3; GCD segtree queries; bilingual |

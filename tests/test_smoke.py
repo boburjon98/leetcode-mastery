@@ -163,6 +163,14 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_count_distinct_subarrays_divisible_by_k_in_sorted_array():
+    s = load(
+        "13-contests/3729-count-distinct-subarrays-divisible-by-k-in-sorted-array.py"
+    )
+    assert s.numGoodSubarrays([1, 2, 3], 3) == 3
+    assert s.numGoodSubarrays([2, 2, 2, 2, 2, 2], 6) == 2
+
+
 def test_count_stable_subarrays():
     s = load("13-contests/3748-count-stable-subarrays.py")
     assert s.countStableSubarrays([3, 1, 2], [[0, 1], [1, 2], [0, 2]]) == [2, 3, 4]
@@ -416,6 +424,15 @@ def test_minimum_operations_to_achieve_at_least_k_peaks():
     assert s.minOperations([2, 1, 2], 1) == 1
     assert s.minOperations([4, 5, 3, 6], 2) == 0
     assert s.minOperations([3, 7, 3], 2) == -1
+
+
+def test_minimum_operations_to_transform_array_into_alternating_prime():
+    s = load(
+        "13-contests/3896-minimum-operations-to-transform-array-into-alternating-prime.py"
+    )
+    assert s.minOperations([1, 2, 3, 4]) == 3
+    assert s.minOperations([5, 6, 7, 8]) == 0
+    assert s.minOperations([4, 4]) == 1
 
 
 def test_maximum_value_of_concatenated_binary_segments():
