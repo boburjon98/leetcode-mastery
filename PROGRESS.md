@@ -39,6 +39,7 @@ Update after each LeetCode submit.
 
 | 2026-12-18 | 3768 | Minimum Inversion Count in Subarrays of Fixed Length | Contests | Accepted | Python3; window Fenwick inv; bilingual |
 | 2026-12-18 | 3777 | Minimum Deletions to Make Alternating Substring | Contests | Accepted | Python3; Fenwick equal flags; bilingual |
+| 2026-12-18 | 3782 | Last Remaining Integer After Alternating Deletion Operations | Contests | Accepted | Python3; AP survivor scan; bilingual |
 | 2026-12-18 | 3786 | Total Sum of Interaction Cost in Tree Groups | Contests | Accepted | Python3; tree edge groups; bilingual |
 | 2026-12-18 | 3791 | Number of Balanced Integers in a Range | Contests | Accepted | Python3; digit DP odd/even; bilingual |
 | 2026-12-18 | 3798 | Largest Even Number | Contests | Accepted | Python3; prefix through last 2; bilingual |
@@ -78,6 +79,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3932 | Count K-th Roots in a Range | Contests | Accepted | Python3; BS k-th root; bilingual |
 | 2026-12-18 | 3933 | Largest Local Values in a Matrix II | Contests | Accepted | Python3; 2D sparse max; bilingual |
 | 2026-12-18 | 3937 | Minimum Operations to Make Array Modulo Alternating I | Contests | Accepted | Python3; enum residues; bilingual |
+| 2026-12-18 | 3942 | Minimum Operations to Sort a Permutation | Contests | Accepted | Python3; rotate/reverse check; bilingual |
 | 2026-12-16 | 3943 | Number of Pairs After Increment | Contests | Accepted | Python3; sqrt decomp; bilingual |
 | 2026-12-16 | 3950 | Exactly One Consecutive Set Bits Pair | Contests | Accepted | Python3; bit trick; bilingual |
 | 2026-12-18 | 3951 | Minimum Energy to Maintain Brightness | Contests | Accepted | Python3; merge + ceil/3; bilingual |

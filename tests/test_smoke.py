@@ -181,6 +181,15 @@ def test_minimum_deletions_to_make_alternating_substring():
     assert s.minDeletions("BABA", [[2, 0, 3], [1, 1], [2, 1, 3]]) == [0, 1]
 
 
+def test_last_remaining_integer_after_alternating_deletion_operations():
+    s = load(
+        "13-contests/3782-last-remaining-integer-after-alternating-deletion-operations.py"
+    )
+    assert s.lastInteger(8) == 3
+    assert s.lastInteger(5) == 1
+    assert s.lastInteger(1) == 1
+
+
 def test_total_sum_of_interaction_cost_in_tree_groups():
     s = load("13-contests/3786-total-sum-of-interaction-cost-in-tree-groups.py")
     assert s.interactionCosts(3, [[0, 1], [1, 2]], [1, 1, 1]) == 4
@@ -503,6 +512,14 @@ def test_largest_local_values_in_a_matrix_ii():
     assert s.countLocalMaximums([[1, 2], [3, 4]]) == 1
     assert s.countLocalMaximums([[1, 0, 1], [0, 1, 0], [1, 0, 1]]) == 5
     assert s.countLocalMaximums([[1, 1], [1, 1]]) == 4
+
+
+def test_minimum_operations_to_sort_a_permutation():
+    s = load("13-contests/3942-minimum-operations-to-sort-a-permutation.py")
+    assert s.minOperations([0, 2, 1]) == 2
+    assert s.minOperations([1, 0, 2]) == 2
+    assert s.minOperations([2, 0, 1, 3]) == -1
+    assert s.minOperations([0, 1, 2]) == 0
 
 
 def test_minimum_operations_to_make_array_modulo_alternating_i():
