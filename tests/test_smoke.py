@@ -246,6 +246,13 @@ def test_count_fancy_numbers_in_a_range():
     assert s.countFancy(123456788, 123456788) == 0
 
 
+def test_minimum_cost_to_partition_a_binary_string():
+    s = load("13-contests/3864-minimum-cost-to-partition-a-binary-string.py")
+    assert s.minCost("1010", 2, 1) == 6
+    assert s.minCost("1010", 3, 10) == 12
+    assert s.minCost("00", 1, 2) == 2
+
+
 def test_maximum_points_activated_with_one_addition():
     s = load("13-contests/3873-maximum-points-activated-with-one-addition.py")
     assert s.maxActivated([[1, 1], [1, 2], [2, 2]]) == 4
@@ -584,6 +591,18 @@ def test_check_ascii_palindromic():
     s = load("13-contests/4030-check-ascii-palindromic.py")
     assert s.isPalindromic("ff") is True
     assert s.isPalindromic("leet") is False
+
+
+def test_find_all_numbers_disappeared_in_an_array_ii():
+    s = load("13-contests/4031-find-all-numbers-disappeared-in-an-array-ii.py")
+    assert s.findDisappearedNumbers([3, 9, 7], 1, 12) == [
+        [1, 2],
+        [4, 6],
+        [8, 8],
+        [10, 12],
+    ]
+    assert s.findDisappearedNumbers([1, 1], 5, 7) == [[5, 7]]
+    assert s.findDisappearedNumbers([2, 3, 5], 2, 3) == []
 
 
 def test_valid_k_unique_subarrays_i():
