@@ -149,6 +149,13 @@ def test_exactly_one_consecutive_set_bits_pair():
     assert s.consecutiveSetBits(12) is True
 
 
+def test_minimum_energy_to_maintain_brightness():
+    s = load("13-contests/3951-minimum-energy-to-maintain-brightness.py")
+    assert s.minEnergy(5, 5, [[6, 12]]) == 14
+    assert s.minEnergy(2, 1, [[0, 0], [2, 2]]) == 2
+    assert s.minEnergy(4, 2, [[1, 3], [2, 4]]) == 4
+
+
 def test_maximum_total_value_of_covered_indices():
     s = load("13-contests/3952-maximum-total-value-of-covered-indices.py")
     assert s.maxTotal([9, 2, 6, 1], "0101") == 15
@@ -163,6 +170,14 @@ def test_minimum_inversion_count_in_subarrays_of_fixed_length():
     assert s.minInversionCount([3, 1, 2, 5, 4], 3) == 0
     assert s.minInversionCount([5, 3, 2, 1], 4) == 6
     assert s.minInversionCount([2, 1], 1) == 0
+
+
+def test_total_sum_of_interaction_cost_in_tree_groups():
+    s = load("13-contests/3786-total-sum-of-interaction-cost-in-tree-groups.py")
+    assert s.interactionCosts(3, [[0, 1], [1, 2]], [1, 1, 1]) == 4
+    assert s.interactionCosts(3, [[0, 1], [1, 2]], [3, 2, 3]) == 2
+    assert s.interactionCosts(4, [[0, 1], [0, 2], [0, 3]], [1, 1, 4, 4]) == 3
+    assert s.interactionCosts(2, [[0, 1]], [9, 8]) == 0
 
 
 def test_number_of_balanced_integers_in_a_range():

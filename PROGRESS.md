@@ -38,6 +38,7 @@ Update after each LeetCode submit.
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
 | 2026-12-18 | 3768 | Minimum Inversion Count in Subarrays of Fixed Length | Contests | Accepted | Python3; window Fenwick inv; bilingual |
+| 2026-12-18 | 3786 | Total Sum of Interaction Cost in Tree Groups | Contests | Accepted | Python3; tree edge groups; bilingual |
 | 2026-12-18 | 3791 | Number of Balanced Integers in a Range | Contests | Accepted | Python3; digit DP odd/even; bilingual |
 | 2026-12-18 | 3798 | Largest Even Number | Contests | Accepted | Python3; prefix through last 2; bilingual |
 | 2026-12-18 | 3801 | Minimum Cost to Merge Sorted Lists | Contests | Accepted | Python3; bitmask merge DP; bilingual |
@@ -77,6 +78,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3937 | Minimum Operations to Make Array Modulo Alternating I | Contests | Accepted | Python3; enum residues; bilingual |
 | 2026-12-16 | 3943 | Number of Pairs After Increment | Contests | Accepted | Python3; sqrt decomp; bilingual |
 | 2026-12-16 | 3950 | Exactly One Consecutive Set Bits Pair | Contests | Accepted | Python3; bit trick; bilingual |
+| 2026-12-18 | 3951 | Minimum Energy to Maintain Brightness | Contests | Accepted | Python3; merge + ceil/3; bilingual |
 | 2026-12-17 | 3952 | Maximum Total Value of Covered Indices | Contests | Accepted | Python3; token stay/move DP; bilingual |
 | 2026-12-16 | 3953 | Maximum Score with Co-Prime Element | Contests | Accepted | Python3; Möbius sieve; bilingual |
 | 2026-12-17 | 3954 | Sum of Compatible Numbers in Range I | Contests | Accepted | Python3; AND enum; bilingual |
