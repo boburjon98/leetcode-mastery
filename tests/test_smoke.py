@@ -547,6 +547,17 @@ def test_transform_binary_string_using_subsequence_sort():
     assert s.transformStr("1010", ["0011"]) == [True]
 
 
+def test_minimum_number_of_string_groups_through_transformations():
+    s = load(
+        "13-contests/3999-minimum-number-of-string-groups-through-transformations.py"
+    )
+    assert s.minimumGroups(["ntgwz", "zwntg"]) == 1
+    assert s.minimumGroups(["abc", "cab", "bac", "acb", "bca", "cba"]) == 3
+    assert s.minimumGroups(
+        ["leet", "abb", "bab", "deed", "edde", "code", "bba"]
+    ) == 5
+
+
 def test_max_sum_m_non_overlapping_subarrays_i():
     s = load("13-contests/3956-maximum-sum-of-m-non-overlapping-subarrays-i.py")
     assert s.maximumSum([4, 1, -5, 2], 2, 1, 3) == 7
@@ -717,6 +728,13 @@ def test_count_shadow_pairs_ii():
 
 def test_number_of_intersecting_interval_pairs_i():
     s = load("13-contests/4056-number-of-intersecting-interval-pairs-i.py")
+    assert s.countIntersectingIntervals([[1, 2], [2, 3], [3, 4]]) == 2
+    assert s.countIntersectingIntervals([[1, 5], [2, 4], [3, 6]]) == 3
+    assert s.countIntersectingIntervals([[1, 2], [3, 4], [5, 6]]) == 0
+
+
+def test_number_of_intersecting_interval_pairs_ii():
+    s = load("13-contests/4057-number-of-intersecting-interval-pairs-ii.py")
     assert s.countIntersectingIntervals([[1, 2], [2, 3], [3, 4]]) == 2
     assert s.countIntersectingIntervals([[1, 5], [2, 4], [3, 6]]) == 3
     assert s.countIntersectingIntervals([[1, 2], [3, 4], [5, 6]]) == 0

@@ -85,6 +85,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3988 | Create Grid With Exactly K Paths I | Contests | Accepted | Python3; construct k≤4; bilingual |
 | 2026-12-16 | 3993 | Maximum Value of an Alternating Sequence | Contests | Accepted | Python3; O(1) formula; bilingual |
 | 2026-12-16 | 3998 | Transform Binary String Using Subsequence Sort | Contests | Accepted | Python3; ones window; bilingual |
+| 2026-12-18 | 3999 | Minimum Number of String Groups Through Transformations | Contests | Accepted | Python3; even/odd least rot; bilingual |
 | 2026-12-17 | 4000 | Largest Integer With Given Digit Sum | Contests | Accepted | Python3; greedy MSB digits; bilingual |
 | 2026-12-16 | 4007 | Widest Possible Fence | Contests | Accepted | Python3; height pairs; bilingual |
 | 2026-12-16 | 4002 | Count Valid Sequences | Contests | Accepted | Python3; stars+bars complement; bilingual |
@@ -111,6 +112,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4054 | Count Shadow Pairs I | Contests | Accepted | Python3; mono stack; bilingual |
 | 2026-12-16 | 4055 | Count Shadow Pairs II | Contests | Accepted | Python3; merge + mono stack; bilingual |
 | 2026-12-17 | 4056 | Number of Intersecting Interval Pairs I | Contests | Accepted | Python3; brute pairs; bilingual |
+| 2026-12-18 | 4057 | Number of Intersecting Interval Pairs II | Contests | Accepted | Python3; sort + Fenwick; bilingual |
 | 2026-12-16 | 4058 | Maximum Pulse Value After One Subarray Rotation | Contests | Accepted | Python3; alt prefix; bilingual |
 | 2026-12-16 | 4059 | Lexicographically Largest Power Array | Contests | Accepted | Python3; bit groups; bilingual |
 | 2026-12-16 | 4061 | Minimum Queen Moves to Reach Target | Contests | Accepted | Python3; chess cases; bilingual |
