@@ -674,6 +674,12 @@ def test_minimum_lights_to_illuminate_a_road():
     assert s.minLights([0, 0, 0, 2, 0]) == 1
 
 
+def test_count_good_integers_in_a_range():
+    s = load("13-contests/3966-count-good-integers-in-a-range.py")
+    assert s.goodIntegers(10, 15, 1) == 3
+    assert s.goodIntegers(201, 204, 2) == 2
+
+
 def test_valid_subarrays_with_matching_sum_digits_i():
     s = load("13-contests/3969-valid-subarrays-with-matching-sum-digits-i.py")
     assert s.countValidSubarrays([1, 100, 1], 1) == 4
@@ -994,6 +1000,12 @@ def test_min_interval_selection_cover_targets():
         == 3
     )
     assert s.minSelection([[5, 5]], [[5, 5]]) == 1
+
+
+def test_count_subarrays_with_loose_bounds():
+    s = load("13-contests/4089-count-subarrays-with-loose-bounds.py")
+    assert s.countSubarrays([1, 4, 7, 3], 1, 5) == 4
+    assert s.countSubarrays([1, 1], 1, 1) == 3
 
 
 def test_minimize_max_gcd_connected_array():

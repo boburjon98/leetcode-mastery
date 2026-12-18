@@ -79,6 +79,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
 | 2026-12-17 | 3960 | Frequency Balance Subarray | Contests | Accepted | Python3; freq-of-freq enum; bilingual |
 | 2026-12-17 | 3964 | Minimum Lights to Illuminate a Road | Contests | Accepted | Python3; diff + gap greedy; bilingual |
+| 2026-12-18 | 3966 | Count Good Integers in a Range | Contests | Accepted | Python3; digit DP adj gap; bilingual |
 | 2026-12-17 | 3969 | Valid Subarrays With Matching Sum Digits I | Contests | Accepted | Python3; O(n²) first/last digit; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |
 | 2026-12-17 | 3974 | Maximum Total Sum of K Selected Elements | Contests | Accepted | Python3; sort + mul weights; bilingual |
@@ -144,6 +145,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 4081 | Prime Subset Selection II | Contests | Accepted | Python3; sieve + knapsack; bilingual |
 | 2026-12-17 | 4085 | Find Root of a Colored Tree | Contests | Accepted | Python3; color-cycle orient; bilingual |
 | 2026-12-16 | 4086 | Minimum Interval Selection to Cover Target Intervals | Contests | Accepted | Python3; greedy cover; bilingual |
+| 2026-12-18 | 4089 | Count Subarrays With Loose Bounds | Contests | Accepted | Python3; in-range run lengths; bilingual |
 | 2026-12-17 | 4090 | Count Magical Substring Pairs I | Contests | Accepted | Python3; distinct split freqs; bilingual |
 | 2026-12-17 | 4091 | Count Magical Substring Pairs II | Contests | Accepted | Python3; distinct split freqs; bilingual |
 | 2026-12-17 | 4093 | Maximize Sum After At Most K Digit Rearrangements | Contests | Accepted | Python3; top-k digit gains; bilingual |
