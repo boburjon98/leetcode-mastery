@@ -66,8 +66,10 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3897 | Maximum Value of Concatenated Binary Segments | Contests | Accepted | Python3; denser-1s sort; bilingual |
 | 2026-12-17 | 3901 | Good Subsequence Queries | Contests | Accepted | Python3; GCD segtree queries; bilingual |
 | 2026-12-18 | 3906 | Count Good Integers on a Grid Path | Contests | Accepted | Python3; digit DP grid path; bilingual |
+| 2026-12-18 | 3908 | Valid Digit Number | Contests | Accepted | Python3; digit presence; bilingual |
 | 2026-12-18 | 3909 | Compare Sums of Bitonic Parts | Contests | Accepted | Python3; peak + side sums; bilingual |
 | 2026-12-16 | 3911 | K-th Smallest Remaining Even Integer in Subarray Queries | Contests | Accepted | Python3; even rank BS; bilingual |
+| 2026-12-18 | 3914 | Minimum Operations to Make Array Non Decreasing | Contests | Accepted | Python3; sum adjacent drops; bilingual |
 | 2026-12-17 | 3915 | Maximum Sum of Alternating Subsequence With Distance ≥ K | Contests | Accepted | Python3; peak/valley segtree; bilingual |
 | 2026-12-16 | 3912 | Valid Elements in an Array | Contests | Accepted | Python3; prefix/suffix max; bilingual |
 | 2026-12-16 | 3920 | Maximize Fixed Points After Deletions | Contests | Accepted | Python3; sort + LIS; bilingual |
@@ -133,6 +135,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 4041 | Minimum Operations to Form Subset Sum II | Contests | Accepted | Python3; BFS + knapsack; bilingual |
 | 2026-12-17 | 4044 | Count Good Cyclic Rotations | Contests | Accepted | Python3; half-window prefix; bilingual |
 | 2026-12-16 | 4045 | Count Robot Groups | Contests | Accepted | Python3; R→L greedy; bilingual |
+| 2026-12-18 | 4046 | Minimum Cost Path With At Most K Turns | Contests | Accepted | Python3; Dijkstra turns; bilingual |
 | 2026-12-17 | 4050 | Minimum Days to Score Exactly N Points | Contests | Accepted | Python3; streak knapsack DP; bilingual |
 | 2026-12-16 | 4051 | Count Subarrays with Distant Sums | Contests | Accepted | Python3; prefix + BIT; bilingual |
 | 2026-12-16 | 4053 | Minimum Operations to Make Every Element Palindromic | Contests | Accepted | Python3; pals + bisect; bilingual |

@@ -374,6 +374,13 @@ def test_compare_sums_of_bitonic_parts():
     assert s.compareBitonicSums([1, 2, 4, 3]) == -1
 
 
+def test_valid_digit_number():
+    s = load("13-contests/3908-valid-digit-number.py")
+    assert s.validDigit(101, 0) is True
+    assert s.validDigit(232, 2) is False
+    assert s.validDigit(5, 1) is False
+
+
 def test_count_good_integers_on_a_grid_path():
     s = load("13-contests/3906-count-good-integers-on-a-grid-path.py")
     assert s.countGoodIntegersOnPath(8, 10, "DDDRRR") == 2
@@ -404,6 +411,15 @@ def test_kth_smallest_remaining_even_integer_subarray_queries():
         [2, 5, 8], [[0, 1, 2], [1, 2, 1], [0, 2, 4]]
     ) == [6, 2, 12]
     assert s.kthRemainingInteger([3, 6], [[0, 1, 1], [1, 1, 3]]) == [2, 8]
+
+
+def test_minimum_operations_to_make_array_non_decreasing():
+    s = load(
+        "13-contests/3914-minimum-operations-to-make-array-non-decreasing.py"
+    )
+    assert s.minOperations([3, 3, 2, 1]) == 2
+    assert s.minOperations([5, 1, 2, 3]) == 4
+    assert s.minOperations([1, 2, 3]) == 0
 
 
 def test_valid_elements_in_an_array():
@@ -928,6 +944,14 @@ def test_count_good_cyclic_rotations():
     s = load("13-contests/4044-count-good-cyclic-rotations.py")
     assert s.countGoodRotations([1, 2, 3, 4, 5, 6]) == 3
     assert s.countGoodRotations([1, 2, 1, 2]) == 0
+
+
+def test_minimum_cost_path_with_at_most_k_turns():
+    s = load("13-contests/4046-minimum-cost-path-with-at-most-k-turns.py")
+    assert s.minCost([[2, 7, 3], [1, 4, 5]], 1) == 12
+    assert s.minCost([[4, 1, 9], [3, 2, 5], [4, 8, 6]], 2) == 20
+    assert s.minCost([[1, 9], [3, 4]], 0) == -1
+    assert s.minCost([[7]], 0) == 7
 
 
 def test_count_robot_groups():
