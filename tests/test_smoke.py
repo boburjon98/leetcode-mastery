@@ -156,8 +156,16 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_number_of_balanced_integers_in_a_range():
+    s = load("13-contests/3791-number-of-balanced-integers-in-a-range.py")
+    assert s.countBalanced(1, 100) == 9
+    assert s.countBalanced(120, 129) == 1
+    assert s.countBalanced(1234, 1234) == 0
+
+
 def test_minimum_cost_to_merge_sorted_lists():
     s = load("13-contests/3801-minimum-cost-to-merge-sorted-lists.py")
+
     assert s.minMergeCost([[1, 3, 5], [2, 4], [6, 7, 8]]) == 18
     assert s.minMergeCost([[1, 1, 5], [1, 4, 7, 8]]) == 10
     assert s.minMergeCost([[1], [3]]) == 4
@@ -352,8 +360,18 @@ def test_minimum_threshold_path_with_limited_heavy_edges():
     )
 
 
+def test_minimize_array_sum_using_divisible_replacements():
+    s = load(
+        "13-contests/3927-minimize-array-sum-using-divisible-replacements.py"
+    )
+    assert s.minArraySum([3, 6, 2]) == 7
+    assert s.minArraySum([4, 2, 8, 3]) == 9
+    assert s.minArraySum([7, 5, 9]) == 21
+
+
 def test_minimum_cost_to_buy_apples_ii():
     s = load("13-contests/3928-minimum-cost-to-buy-apples-ii.py")
+
     assert s.minCost(2, [8, 3], [[0, 1, 1, 2]]) == [6, 3]
     assert s.minCost(3, [9, 4, 6], [[0, 1, 1, 3], [1, 2, 4, 2]]) == [8, 4, 6]
     assert s.minCost(
