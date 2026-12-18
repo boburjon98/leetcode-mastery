@@ -172,6 +172,15 @@ def test_minimum_inversion_count_in_subarrays_of_fixed_length():
     assert s.minInversionCount([2, 1], 1) == 0
 
 
+def test_minimum_deletions_to_make_alternating_substring():
+    s = load(
+        "13-contests/3777-minimum-deletions-to-make-alternating-substring.py"
+    )
+    assert s.minDeletions("ABA", [[2, 1, 2], [1, 1], [2, 0, 2]]) == [0, 2]
+    assert s.minDeletions("ABB", [[2, 0, 2], [1, 2], [2, 0, 2]]) == [1, 0]
+    assert s.minDeletions("BABA", [[2, 0, 3], [1, 1], [2, 1, 3]]) == [0, 1]
+
+
 def test_total_sum_of_interaction_cost_in_tree_groups():
     s = load("13-contests/3786-total-sum-of-interaction-cost-in-tree-groups.py")
     assert s.interactionCosts(3, [[0, 1], [1, 2]], [1, 1, 1]) == 4
@@ -347,6 +356,13 @@ def test_good_subsequence_queries():
     assert s.countGoodSubseq([4, 8, 12, 16], 2, [[0, 3], [2, 6]]) == 1
     assert s.countGoodSubseq([4, 5, 7, 8], 3, [[0, 6], [1, 9], [2, 3]]) == 2
     assert s.countGoodSubseq([5, 7, 9], 2, [[1, 4], [2, 8]]) == 0
+
+
+def test_compare_sums_of_bitonic_parts():
+    s = load("13-contests/3909-compare-sums-of-bitonic-parts.py")
+    assert s.compareBitonicSums([1, 3, 2, 1]) == 1
+    assert s.compareBitonicSums([2, 4, 5, 2]) == 0
+    assert s.compareBitonicSums([1, 2, 4, 3]) == -1
 
 
 def test_count_good_integers_on_a_grid_path():
@@ -1059,6 +1075,13 @@ def test_prime_subset_selection_i():
     out = s.maxPrimes(15, 15)
     assert len(out) == 3 and sum(out) <= 15 and out == sorted(out)
     assert s.maxPrimes(5, 1) == []
+
+
+def test_minimum_deletions_to_make_array_sharp():
+    s = load("13-contests/4083-minimum-deletions-to-make-array-sharp.py")
+    assert s.minDeletions([1, 1, 2, 2, 2, 3]) == 3
+    assert s.minDeletions([4, 4, 9, 4]) == 1
+    assert s.minDeletions([4, 9, 4]) == 0
 
 
 def test_prime_subset_selection_ii():
