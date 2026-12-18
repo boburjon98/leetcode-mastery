@@ -61,6 +61,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3924 | Minimum Threshold Path With Limited Heavy Edges | Contests | Accepted | Python3; BS + 0-1 BFS; bilingual |
 | 2026-12-17 | 3928 | Minimum Cost to Buy Apples II | Contests | Accepted | Python3; dual Dijkstra; bilingual |
 | 2026-12-17 | 3936 | Minimum Swaps to Move Zeros to End | Contests | Accepted | Python3; count zeros in prefix; bilingual |
+| 2026-12-18 | 3937 | Minimum Operations to Make Array Modulo Alternating I | Contests | Accepted | Python3; enum residues; bilingual |
 | 2026-12-16 | 3943 | Number of Pairs After Increment | Contests | Accepted | Python3; sqrt decomp; bilingual |
 | 2026-12-16 | 3950 | Exactly One Consecutive Set Bits Pair | Contests | Accepted | Python3; bit trick; bilingual |
 | 2026-12-17 | 3952 | Maximum Total Value of Covered Indices | Contests | Accepted | Python3; token stay/move DP; bilingual |
@@ -104,6 +105,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 4037 | Maximum Valid Split Positions II | Contests | Accepted | Python3; GCD ST + delete; bilingual |
 | 2026-12-16 | 4038 | Count Integers Appearing in a Single Block | Contests | Accepted | Python3; block counts; bilingual |
 | 2026-12-17 | 4039 | Sum of Decoded Numbers | Contests | Accepted | Python3; decode + modpow; bilingual |
+| 2026-12-18 | 4041 | Minimum Operations to Form Subset Sum II | Contests | Accepted | Python3; BFS + knapsack; bilingual |
 | 2026-12-17 | 4044 | Count Good Cyclic Rotations | Contests | Accepted | Python3; half-window prefix; bilingual |
 | 2026-12-16 | 4045 | Count Robot Groups | Contests | Accepted | Python3; R→L greedy; bilingual |
 | 2026-12-17 | 4050 | Minimum Days to Score Exactly N Points | Contests | Accepted | Python3; streak knapsack DP; bilingual |

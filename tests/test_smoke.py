@@ -353,6 +353,14 @@ def test_minimum_swaps_to_move_zeros_to_end():
     assert s.minimumSwaps([1, 2, 0]) == 0
 
 
+def test_minimum_operations_to_make_array_modulo_alternating_i():
+    s = load(
+        "13-contests/3937-minimum-operations-to-make-array-modulo-alternating-i.py"
+    )
+    assert s.minOperations([1, 4, 2, 8], 3) == 2
+    assert s.minOperations([1, 1, 1], 3) == 1
+
+
 def test_maximum_score_with_co_prime_element():
     s = load("13-contests/3953-maximum-score-with-co-prime-element.py")
     assert s.maxScore([3, 4, 6], 5) == 4
@@ -689,6 +697,13 @@ def test_minimum_days_to_score_exactly_n_points():
     assert s.minDays(2) == 3
     assert s.minDays(9) == 6
     assert s.minDays(12) == 7
+
+
+def test_minimum_operations_to_form_subset_sum_ii():
+    s = load("13-contests/4041-minimum-operations-to-form-subset-sum-ii.py")
+    assert s.minOperations([10, 2], 13) == 3
+    assert s.minOperations([6, 3], 8) == 2
+    assert s.minOperations([2, 2], 7) == -1
 
 
 def test_count_good_cyclic_rotations():
