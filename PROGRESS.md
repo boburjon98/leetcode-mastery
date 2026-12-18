@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-19 | 3748 | Count Stable Subarrays | Contests | Accepted | Python3; offline Fenwick runs; bilingual |
 | 2026-12-18 | 3768 | Minimum Inversion Count in Subarrays of Fixed Length | Contests | Accepted | Python3; window Fenwick inv; bilingual |
 | 2026-12-19 | 3769 | Sort Integers by Binary Reflection | Contests | Accepted | Python3; reversed binary key; bilingual |
 | 2026-12-18 | 3777 | Minimum Deletions to Make Alternating Substring | Contests | Accepted | Python3; Fenwick equal flags; bilingual |
@@ -67,6 +68,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3883 | Count Non Decreasing Arrays With Given Digit Sums | Contests | Accepted | Python3; digit-sum DP prefixes; bilingual |
 | 2026-12-17 | 3892 | Minimum Operations to Achieve At Least K Peaks | Contests | Accepted | Python3; circular peak DP; bilingual |
 | 2026-12-17 | 3897 | Maximum Value of Concatenated Binary Segments | Contests | Accepted | Python3; denser-1s sort; bilingual |
+| 2026-12-19 | 3900 | Longest Balanced Substring After One Swap | Contests | Accepted | Python3; prefix balance caps; bilingual |
 | 2026-12-17 | 3901 | Good Subsequence Queries | Contests | Accepted | Python3; GCD segtree queries; bilingual |
 | 2026-12-18 | 3906 | Count Good Integers on a Grid Path | Contests | Accepted | Python3; digit DP grid path; bilingual |
 | 2026-12-18 | 3908 | Valid Digit Number | Contests | Accepted | Python3; digit presence; bilingual |

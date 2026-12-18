@@ -163,6 +163,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_count_stable_subarrays():
+    s = load("13-contests/3748-count-stable-subarrays.py")
+    assert s.countStableSubarrays([3, 1, 2], [[0, 1], [1, 2], [0, 2]]) == [2, 3, 4]
+    assert s.countStableSubarrays([2, 2], [[0, 1], [0, 0]]) == [3, 1]
+
+
 def test_minimum_inversion_count_in_subarrays_of_fixed_length():
     s = load(
         "13-contests/3768-minimum-inversion-count-in-subarrays-of-fixed-length.py"
@@ -378,6 +384,12 @@ def test_maximum_value_of_concatenated_binary_segments():
     s = load("13-contests/3897-maximum-value-of-concatenated-binary-segments.py")
     assert s.maxValue([1, 2], [1, 0]) == 14
     assert s.maxValue([3, 1], [0, 3]) == 120
+
+
+def test_longest_balanced_substring_after_one_swap():
+    s = load("13-contests/3900-longest-balanced-substring-after-one-swap.py")
+    assert s.longestBalanced("100001") == 4
+    assert s.longestBalanced("111") == 0
 
 
 def test_good_subsequence_queries():
