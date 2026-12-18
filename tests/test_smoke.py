@@ -163,6 +163,13 @@ def test_number_of_balanced_integers_in_a_range():
     assert s.countBalanced(1234, 1234) == 0
 
 
+def test_largest_even_number():
+    s = load("13-contests/3798-largest-even-number.py")
+    assert s.largestEven("1112") == "1112"
+    assert s.largestEven("221") == "22"
+    assert s.largestEven("1") == ""
+
+
 def test_minimum_cost_to_merge_sorted_lists():
     s = load("13-contests/3801-minimum-cost-to-merge-sorted-lists.py")
 
@@ -294,6 +301,16 @@ def test_good_subsequence_queries():
     assert s.countGoodSubseq([4, 8, 12, 16], 2, [[0, 3], [2, 6]]) == 1
     assert s.countGoodSubseq([4, 5, 7, 8], 3, [[0, 6], [1, 9], [2, 3]]) == 2
     assert s.countGoodSubseq([5, 7, 9], 2, [[1, 4], [2, 8]]) == 0
+
+
+def test_count_good_integers_on_a_grid_path():
+    s = load("13-contests/3906-count-good-integers-on-a-grid-path.py")
+    assert s.countGoodIntegersOnPath(8, 10, "DDDRRR") == 2
+    assert s.countGoodIntegersOnPath(123456789, 123456790, "DDRRDR") == 1
+    assert (
+        s.countGoodIntegersOnPath(1288561398769758, 1288561398769758, "RRRDDD")
+        == 0
+    )
 
 
 def test_maximum_sum_of_alternating_subsequence_distance_k():
@@ -853,6 +870,15 @@ def test_longest_subarray_one_negation_ii():
     assert s.longestSubarray([4, 1, 2], 3) == 3
     assert s.longestSubarray([5, 3, 4], 7) == 2
     assert s.longestSubarray([2, 2, 5], 6) == 2
+
+
+def test_maximum_equal_adjacent_pairs_after_at_most_one_replacement():
+    s = load(
+        "13-contests/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement.py"
+    )
+    assert s.maxEqualAdjacentPairs([1, 2, 3, 2]) == 2
+    assert s.maxEqualAdjacentPairs([1, 2, 1, 2, 1]) == 4
+    assert s.maxEqualAdjacentPairs([1, 1, 1]) == 2
 
 
 def test_max_alternating_sum_one_deletion():
