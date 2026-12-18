@@ -163,6 +163,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_longest_balanced_subarray_ii():
+    s = load("13-contests/3721-longest-balanced-subarray-ii.py")
+    assert s.longestBalanced([2, 5, 4, 3]) == 4
+    assert s.longestBalanced([3, 2, 2, 5, 4]) == 5
+    assert s.longestBalanced([1, 2, 3, 2]) == 3
+
+
 def test_count_ways_to_choose_coprime_integers_from_rows():
     s = load("13-contests/3725-count-ways-to-choose-coprime-integers-from-rows.py")
     assert s.countCoprime([[1, 2], [3, 4]]) == 3
@@ -423,6 +430,12 @@ def test_count_non_decreasing_arrays_with_given_digit_sums():
     assert s.countArrays([25, 1]) == 6
     assert s.countArrays([1]) == 4
     assert s.countArrays([2, 49, 23]) == 0
+
+
+def test_integers_with_multiple_sum_of_two_cubes():
+    s = load("13-contests/3890-integers-with-multiple-sum-of-two-cubes.py")
+    assert s.findGoodIntegers(4104) == [1729, 4104]
+    assert s.findGoodIntegers(578) == []
 
 
 def test_minimum_increase_to_maximize_special_indices():

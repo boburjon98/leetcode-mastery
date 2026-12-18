@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
 | 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
 | 2026-12-19 | 3729 | Count Distinct Subarrays Divisible by K in Sorted Array | Contests | Accepted | Python3; prefix mod + run dedup; bilingual |
 | 2026-12-19 | 3748 | Count Stable Subarrays | Contests | Accepted | Python3; offline Fenwick runs; bilingual |
@@ -73,6 +74,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3878 | Count Good Subarrays | Contests | Accepted | Python3; OR segment DP; bilingual |
 | 2026-12-17 | 3880 | Minimum Absolute Difference Between Two Values | Contests | Accepted | Python3; 1/2 index gaps; bilingual |
 | 2026-12-17 | 3883 | Count Non Decreasing Arrays With Given Digit Sums | Contests | Accepted | Python3; digit-sum DP prefixes; bilingual |
+| 2026-12-19 | 3890 | Integers With Multiple Sum of Two Cubes | Contests | Accepted | Python3; cube pair counts; bilingual |
 | 2026-12-19 | 3891 | Minimum Increase to Maximize Special Indices | Contests | Accepted | Python3; peak cost DP; bilingual |
 | 2026-12-17 | 3892 | Minimum Operations to Achieve At Least K Peaks | Contests | Accepted | Python3; circular peak DP; bilingual |
 | 2026-12-19 | 3896 | Minimum Operations to Transform Array into Alternating Prime | Contests | Accepted | Python3; sieve next prime; bilingual |
