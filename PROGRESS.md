@@ -62,6 +62,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3912 | Valid Elements in an Array | Contests | Accepted | Python3; prefix/suffix max; bilingual |
 | 2026-12-16 | 3920 | Maximize Fixed Points After Deletions | Contests | Accepted | Python3; sort + LIS; bilingual |
 | 2026-12-17 | 3924 | Minimum Threshold Path With Limited Heavy Edges | Contests | Accepted | Python3; BS + 0-1 BFS; bilingual |
+| 2026-12-18 | 3926 | Count Valid Word Occurrences | Contests | Accepted | Python3; joiner-hyphen tokenize; bilingual |
 | 2026-12-18 | 3927 | Minimize Array Sum Using Divisible Replacements | Contests | Accepted | Python3; min present divisor; bilingual |
 | 2026-12-17 | 3928 | Minimum Cost to Buy Apples II | Contests | Accepted | Python3; dual Dijkstra; bilingual |
 | 2026-12-17 | 3936 | Minimum Swaps to Move Zeros to End | Contests | Accepted | Python3; count zeros in prefix; bilingual |
@@ -84,6 +85,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3977 | Minimum Time to Reach Target With Limited Power | Contests | Accepted | Python3; Dijkstra (node,power); bilingual |
 | 2026-12-17 | 3979 | Maximum Valid Pair Sum | Contests | Accepted | Python3; prefix max gap k; bilingual |
 | 2026-12-17 | 3980 | Minimum Operations to Transform Binary String | Contests | Accepted | Python3; 0→1 / 11→00 greedy; bilingual |
+| 2026-12-18 | 3981 | Count Distinct Ways to Form Target from Two Strings | Contests | Accepted | Python3; interleave DP prefixes; bilingual |
 | 2026-12-17 | 3983 | Subsequence After One Replacement | Contests | Accepted | Python3; L/R match gap; bilingual |
 | 2026-12-17 | 3984 | Divisible Game | Contests | Accepted | Python3; k-Kadane ±nums; bilingual |
 | 2026-12-16 | 3985 | Palindromic Subarray Sum | Contests | Accepted | Python3; Manacher + prefix; bilingual |

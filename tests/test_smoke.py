@@ -360,6 +360,19 @@ def test_minimum_threshold_path_with_limited_heavy_edges():
     )
 
 
+def test_count_valid_word_occurrences():
+    s = load("13-contests/3926-count-valid-word-occurrences.py")
+    assert s.countWordOccurrences(
+        ["hello wor", "ld hello"], ["hello", "world", "wor"]
+    ) == [2, 1, 0]
+    assert s.countWordOccurrences(
+        ["a-b a--b ", "a-", "b"], ["a-b", "a", "b"]
+    ) == [2, 1, 1]
+    assert s.countWordOccurrences(
+        ["-cat dog- mouse"], ["cat", "dog", "mouse", "cat-dog"]
+    ) == [1, 1, 1, 0]
+
+
 def test_minimize_array_sum_using_divisible_replacements():
     s = load(
         "13-contests/3927-minimize-array-sum-using-divisible-replacements.py"
@@ -472,6 +485,16 @@ def test_minimum_operations_to_transform_binary_string():
     assert s.minOperations("11", "00") == 1
     assert s.minOperations("01", "10") == 3
     assert s.minOperations("1", "0") == -1
+
+
+def test_count_distinct_ways_to_form_target_from_two_strings():
+    s = load(
+        "13-contests/3981-count-distinct-ways-to-form-target-from-two-strings.py"
+    )
+    assert s.interleaveCharacters("abc", "bac", "abc") == 5
+    assert s.interleaveCharacters("cd", "cd", "ccd") == 4
+    assert s.interleaveCharacters("xy", "xy", "xyxy") == 2
+    assert s.interleaveCharacters("ab", "cde", "ace") == 1
 
 
 def test_subsequence_after_one_replacement():
