@@ -436,6 +436,13 @@ def test_count_subarrays_with_k_distinct_integers():
     assert s.countSubarrays([3, 1, 2, 4], 2, 1) == 3
 
 
+def test_minimum_removals_to_achieve_target_xor():
+    s = load("13-contests/3877-minimum-removals-to-achieve-target-xor.py")
+    assert s.minRemovals([1, 2, 3], 2) == 1
+    assert s.minRemovals([2, 4], 1) == -1
+    assert s.minRemovals([7], 7) == 0
+
+
 def test_count_good_subarrays():
     s = load("13-contests/3878-count-good-subarrays.py")
     assert s.countGoodSubarrays([4, 2, 3]) == 4
@@ -702,6 +709,12 @@ def test_largest_local_values_in_a_matrix_ii():
     assert s.countLocalMaximums([[1, 2], [3, 4]]) == 1
     assert s.countLocalMaximums([[1, 0, 1], [0, 1, 0], [1, 0, 1]]) == 5
     assert s.countLocalMaximums([[1, 1], [1, 1]]) == 4
+
+
+def test_count_non_adjacent_subsets_in_a_rooted_tree():
+    s = load("13-contests/3939-count-non-adjacent-subsets-in-a-rooted-tree.py")
+    assert s.countValidSubsets([-1, 0, 1], [1, 2, 3], 3) == 1
+    assert s.countValidSubsets([-1, 0, 0, 0], [2, 1, 2, 1], 3) == 2
 
 
 def test_minimum_operations_to_sort_a_permutation():

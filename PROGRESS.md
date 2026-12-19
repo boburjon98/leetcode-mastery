@@ -71,6 +71,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3869 | Count Fancy Numbers in a Range | Contests | Accepted | Python3; digit DP fancy; bilingual |
 | 2026-12-18 | 3864 | Minimum Cost to Partition a Binary String | Contests | Accepted | Python3; equal-split DP; bilingual |
 | 2026-12-18 | 3873 | Maximum Points Activated with One Addition | Contests | Accepted | Python3; UF x/y components; bilingual |
+| 2026-12-19 | 3877 | Minimum Removals to Achieve Target XOR | Contests | Accepted | Python3; MITM subset xor; bilingual |
 | 2026-12-18 | 3852 | Smallest Pair With Different Frequencies | Contests | Accepted | Python3; freq pair scan; bilingual |
 | 2026-12-17 | 3850 | Count Sequences to K | Contests | Accepted | Python3; MITM exponent DP; bilingual |
 | 2026-12-17 | 3855 | Sum of K-Digit Numbers in a Range | Contests | Accepted | Python3; geo series modpow; bilingual |
@@ -107,6 +108,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3933 | Largest Local Values in a Matrix II | Contests | Accepted | Python3; 2D sparse max; bilingual |
 | 2026-12-18 | 3937 | Minimum Operations to Make Array Modulo Alternating I | Contests | Accepted | Python3; enum residues; bilingual |
 | 2026-12-19 | 3938 | Maximum Path Intersection Sum in a Grid | Contests | Accepted | Python3; row/col max subarray; bilingual |
+| 2026-12-19 | 3939 | Count Non Adjacent Subsets in a Rooted Tree | Contests | Accepted | Python3; tree residue DP; bilingual |
 | 2026-12-18 | 3942 | Minimum Operations to Sort a Permutation | Contests | Accepted | Python3; rotate/reverse check; bilingual |
 | 2026-12-16 | 3943 | Number of Pairs After Increment | Contests | Accepted | Python3; sqrt decomp; bilingual |
 | 2026-12-16 | 3950 | Exactly One Consecutive Set Bits Pair | Contests | Accepted | Python3; bit trick; bilingual |
