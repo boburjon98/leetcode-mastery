@@ -21,6 +21,13 @@ def test_two_sum():
     assert s.twoSum([2, 7, 11, 15], 9) == [0, 1]
 
 
+def test_first_missing_positive():
+    s = load("01-arrays-hashing/0041-first-missing-positive.py")
+    assert s.firstMissingPositive([1, 2, 0]) == 3
+    assert s.firstMissingPositive([3, 4, -1, 1]) == 2
+    assert s.firstMissingPositive([7, 8, 9, 11, 12]) == 1
+
+
 def test_contains_duplicate():
     s = load("01-arrays-hashing/0217-contains-duplicate.py")
     assert s.containsDuplicate([1, 2, 3, 1]) is True
@@ -35,6 +42,29 @@ def test_valid_palindrome():
 def test_max_area():
     s = load("02-two-pointers/0011-container-with-most-water.py")
     assert s.maxArea([1, 8, 6, 2, 5, 4, 8, 3, 7]) == 49
+
+
+def test_remove_duplicates_sorted_array():
+    s = load("02-two-pointers/0026-remove-duplicates-from-sorted-array.py")
+    a = [1, 1, 2]
+    assert s.removeDuplicates(a) == 2
+    assert a[:2] == [1, 2]
+    b = [0, 0, 1, 1, 1, 2, 2, 3, 3, 4]
+    assert s.removeDuplicates(b) == 5
+    assert b[:5] == [0, 1, 2, 3, 4]
+
+
+def test_merge_sorted_array():
+    s = load("02-two-pointers/0088-merge-sorted-array.py")
+    a = [1, 2, 3, 0, 0, 0]
+    s.merge(a, 3, [2, 5, 6], 3)
+    assert a == [1, 2, 2, 3, 5, 6]
+    b = [1]
+    s.merge(b, 1, [], 0)
+    assert b == [1]
+    c = [0]
+    s.merge(c, 0, [1], 1)
+    assert c == [1]
 
 
 def test_stock():
@@ -92,3 +122,1705 @@ def test_course_schedule():
 def test_kth_largest():
     s = load("08-heap-priority-queue/0215-kth-largest-element-in-an-array.py")
     assert s.findKthLargest([3, 2, 1, 5, 6, 4], 2) == 5
+
+
+# --- 13-contests (session + WC532) ---
+
+
+def test_number_of_pairs_after_increment():
+    s = load("13-contests/3943-number-of-pairs-after-increment.py")
+    assert s.numberOfPairs([1, 2], [3, 4], [[2, 5], [1, 0, 0, 2], [2, 5]]) == [
+        2,
+        1,
+    ]
+    assert s.numberOfPairs(
+        [1, 1], [2, 2, 3], [[2, 4], [1, 0, 1, 1], [2, 4]]
+    ) == [2, 6]
+    assert s.numberOfPairs(
+        [2, 5, 8, 4], [1, 3, 8], [[2, 9], [1, 1, 2, 1], [2, 10]]
+    ) == [1, 0]
+
+
+def test_lexicographically_maximum_mex_array():
+    s = load("13-contests/3948-lexicographically-maximum-mex-array.py")
+    assert s.maximumMEX([0, 1, 0]) == [2, 1]
+    assert s.maximumMEX([1, 0, 2]) == [3]
+    assert s.maximumMEX([3, 1]) == [0, 0]
+
+
+def test_exactly_one_consecutive_set_bits_pair():
+    s = load("13-contests/3950-exactly-one-consecutive-set-bits-pair.py")
+    assert s.consecutiveSetBits(6) is True
+    assert s.consecutiveSetBits(5) is False
+    assert s.consecutiveSetBits(7) is False
+    assert s.consecutiveSetBits(12) is True
+
+
+def test_minimum_energy_to_maintain_brightness():
+    s = load("13-contests/3951-minimum-energy-to-maintain-brightness.py")
+    assert s.minEnergy(5, 5, [[6, 12]]) == 14
+    assert s.minEnergy(2, 1, [[0, 0], [2, 2]]) == 2
+    assert s.minEnergy(4, 2, [[1, 3], [2, 4]]) == 4
+
+
+def test_maximum_total_value_of_covered_indices():
+    s = load("13-contests/3952-maximum-total-value-of-covered-indices.py")
+    assert s.maxTotal([9, 2, 6, 1], "0101") == 15
+    assert s.maxTotal([5, 1, 4], "001") == 4
+    assert s.maxTotal([9, 3, 5], "011") == 14
+
+
+def test_sum_of_beautiful_subsequences():
+    s = load("13-contests/3671-sum-of-beautiful-subsequences.py")
+    assert s.totalBeauty([1, 2, 3]) == 10
+    assert s.totalBeauty([4, 6]) == 12
+
+
+def test_count_binary_palindromic_numbers():
+    s = load("13-contests/3677-count-binary-palindromic-numbers.py")
+    assert s.countBinaryPalindromes(9) == 6
+    assert s.countBinaryPalindromes(0) == 1
+    assert s.countBinaryPalindromes(1) == 2
+
+
+def test_maximum_xor_of_subsequences():
+    s = load("13-contests/3681-maximum-xor-of-subsequences.py")
+    assert s.maxXorSubsequences([1, 2, 3]) == 3
+    assert s.maxXorSubsequences([5, 2]) == 7
+
+
+def test_number_of_zigzag_arrays_i():
+    s = load("13-contests/3699-number-of-zigzag-arrays-i.py")
+    assert s.zigZagArrays(3, 4, 5) == 2
+    assert s.zigZagArrays(3, 1, 3) == 10
+
+
+def test_count_no_zero_pairs_that_sum_to_n():
+    s = load("13-contests/3704-count-no-zero-pairs-that-sum-to-n.py")
+    assert s.countNoZeroPairs(2) == 1
+    assert s.countNoZeroPairs(3) == 2
+    assert s.countNoZeroPairs(11) == 8
+
+
+def test_equal_score_substrings():
+    s = load("13-contests/3707-equal-score-substrings.py")
+    assert s.scoreBalance("adcb") is True
+    assert s.scoreBalance("bace") is False
+
+
+def test_maximum_partition_factor():
+    s = load("13-contests/3710-maximum-partition-factor.py")
+    assert s.maxPartitionFactor([[0, 0], [0, 2], [2, 0], [2, 2]]) == 4
+    assert s.maxPartitionFactor([[0, 0], [0, 1], [10, 0]]) == 11
+    assert s.maxPartitionFactor([[0, 0], [1, 1]]) == 0
+
+
+def test_sum_of_perfect_square_ancestors():
+    s = load("13-contests/3715-sum-of-perfect-square-ancestors.py")
+    assert s.sumOfAncestors(3, [[0, 1], [1, 2]], [2, 8, 2]) == 3
+    assert s.sumOfAncestors(3, [[0, 1], [0, 2]], [1, 2, 4]) == 1
+    assert s.sumOfAncestors(4, [[0, 1], [0, 2], [1, 3]], [1, 2, 9, 4]) == 2
+
+
+def test_smallest_missing_multiple_of_k():
+    s = load("13-contests/3718-smallest-missing-multiple-of-k.py")
+    assert s.missingMultiple([8, 2, 3, 4, 6], 2) == 10
+    assert s.missingMultiple([1, 4, 7, 10, 15], 5) == 5
+
+
+def test_longest_balanced_subarray_ii():
+    s = load("13-contests/3721-longest-balanced-subarray-ii.py")
+    assert s.longestBalanced([2, 5, 4, 3]) == 4
+    assert s.longestBalanced([3, 2, 2, 5, 4]) == 5
+    assert s.longestBalanced([1, 2, 3, 2]) == 3
+
+
+def test_count_ways_to_choose_coprime_integers_from_rows():
+    s = load("13-contests/3725-count-ways-to-choose-coprime-integers-from-rows.py")
+    assert s.countCoprime([[1, 2], [3, 4]]) == 3
+    assert s.countCoprime([[2, 2], [2, 2]]) == 0
+
+
+def test_count_distinct_subarrays_divisible_by_k_in_sorted_array():
+    s = load(
+        "13-contests/3729-count-distinct-subarrays-divisible-by-k-in-sorted-array.py"
+    )
+    assert s.numGoodSubarrays([1, 2, 3], 3) == 3
+    assert s.numGoodSubarrays([2, 2, 2, 2, 2, 2], 6) == 2
+
+
+def test_maximize_cyclic_partition_score():
+    s = load("13-contests/3743-maximize-cyclic-partition-score.py")
+    assert s.maximumScore([1, 2, 3, 3], 2) == 3
+    assert s.maximumScore([1, 2, 3, 3], 1) == 2
+    assert s.maximumScore([1, 2, 3, 3], 4) == 3
+
+
+def test_maximize_expression_of_three_elements():
+    s = load("13-contests/3745-maximize-expression-of-three-elements.py")
+    assert s.maximizeExpressionOfThree([1, 4, 2, 5]) == 8
+    assert s.maximizeExpressionOfThree([-2, 0, 5, -2, 4]) == 11
+
+
+def test_count_stable_subarrays():
+    s = load("13-contests/3748-count-stable-subarrays.py")
+    assert s.countStableSubarrays([3, 1, 2], [[0, 1], [1, 2], [0, 2]]) == [2, 3, 4]
+    assert s.countStableSubarrays([2, 2], [[0, 1], [0, 0]]) == [3, 1]
+
+
+def test_concatenate_non_zero_digits_and_multiply_by_sum_i():
+    s = load("13-contests/3754-concatenate-non-zero-digits-and-multiply-by-sum-i.py")
+    assert s.sumAndMultiply(10203004) == 12340
+    assert s.sumAndMultiply(1000) == 1
+    assert s.sumAndMultiply(0) == 0
+
+
+def test_number_of_effective_subsequences():
+    s = load("13-contests/3757-number-of-effective-subsequences.py")
+    assert s.countEffective([1, 2, 3]) == 3
+    assert s.countEffective([7, 4, 6]) == 4
+    assert s.countEffective([8, 8]) == 1
+    assert s.countEffective([2, 2, 1]) == 5
+
+
+def test_minimum_inversion_count_in_subarrays_of_fixed_length():
+    s = load(
+        "13-contests/3768-minimum-inversion-count-in-subarrays-of-fixed-length.py"
+    )
+    assert s.minInversionCount([3, 1, 2, 5, 4], 3) == 0
+    assert s.minInversionCount([5, 3, 2, 1], 4) == 6
+    assert s.minInversionCount([2, 1], 1) == 0
+
+
+def test_sort_integers_by_binary_reflection():
+    s = load("13-contests/3769-sort-integers-by-binary-reflection.py")
+    assert s.sortByReflection([4, 5, 4]) == [4, 4, 5]
+    assert s.sortByReflection([3, 6, 5, 8]) == [8, 3, 6, 5]
+
+
+def test_minimum_deletions_to_make_alternating_substring():
+    s = load(
+        "13-contests/3777-minimum-deletions-to-make-alternating-substring.py"
+    )
+    assert s.minDeletions("ABA", [[2, 1, 2], [1, 1], [2, 0, 2]]) == [0, 2]
+    assert s.minDeletions("ABB", [[2, 0, 2], [1, 2], [2, 0, 2]]) == [1, 0]
+    assert s.minDeletions("BABA", [[2, 0, 3], [1, 1], [2, 1, 3]]) == [0, 1]
+
+
+def test_last_remaining_integer_after_alternating_deletion_operations():
+    s = load(
+        "13-contests/3782-last-remaining-integer-after-alternating-deletion-operations.py"
+    )
+    assert s.lastInteger(8) == 3
+    assert s.lastInteger(5) == 1
+    assert s.lastInteger(1) == 1
+
+
+def test_minimum_swaps_to_avoid_forbidden_values():
+    s = load("13-contests/3785-minimum-swaps-to-avoid-forbidden-values.py")
+    assert s.minSwaps([1, 2, 3], [3, 2, 1]) == 1
+    assert s.minSwaps([4, 6, 6, 5], [4, 6, 5, 5]) == 2
+    assert s.minSwaps([7, 7], [8, 7]) == -1
+    assert s.minSwaps([1, 2], [2, 1]) == 0
+
+
+def test_total_sum_of_interaction_cost_in_tree_groups():
+    s = load("13-contests/3786-total-sum-of-interaction-cost-in-tree-groups.py")
+    assert s.interactionCosts(3, [[0, 1], [1, 2]], [1, 1, 1]) == 4
+    assert s.interactionCosts(3, [[0, 1], [1, 2]], [3, 2, 3]) == 2
+    assert s.interactionCosts(4, [[0, 1], [0, 2], [0, 3]], [1, 1, 4, 4]) == 3
+    assert s.interactionCosts(2, [[0, 1]], [9, 8]) == 0
+
+
+def test_number_of_balanced_integers_in_a_range():
+    s = load("13-contests/3791-number-of-balanced-integers-in-a-range.py")
+    assert s.countBalanced(1, 100) == 9
+    assert s.countBalanced(120, 129) == 1
+    assert s.countBalanced(1234, 1234) == 0
+
+
+def test_count_routes_to_climb_a_rectangular_grid():
+    s = load("13-contests/3797-count-routes-to-climb-a-rectangular-grid.py")
+    assert s.numberOfRoutes(["..", "#."], 1) == 2
+    assert s.numberOfRoutes(["..", "#."], 2) == 4
+    assert s.numberOfRoutes(["#"], 750) == 0
+    assert s.numberOfRoutes([".."], 1) == 4
+
+
+def test_largest_even_number():
+    s = load("13-contests/3798-largest-even-number.py")
+    assert s.largestEven("1112") == "1112"
+    assert s.largestEven("221") == "22"
+    assert s.largestEven("1") == ""
+
+
+def test_minimum_cost_to_merge_sorted_lists():
+    s = load("13-contests/3801-minimum-cost-to-merge-sorted-lists.py")
+
+    assert s.minMergeCost([[1, 3, 5], [2, 4], [6, 7, 8]]) == 18
+    assert s.minMergeCost([[1, 1, 5], [1, 4, 7, 8]]) == 10
+    assert s.minMergeCost([[1], [3]]) == 4
+    assert s.minMergeCost([[1], [1]]) == 2
+
+
+def test_count_residue_prefixes():
+    s = load("13-contests/3803-count-residue-prefixes.py")
+    assert s.residuePrefixes("abc") == 2
+    assert s.residuePrefixes("dd") == 1
+    assert s.residuePrefixes("bob") == 2
+
+
+def test_vowel_consonant_score():
+    s = load("13-contests/3813-vowel-consonant-score.py")
+    assert s.vowelConsonantScore("cooear") == 2
+    assert s.vowelConsonantScore("axeyizou") == 1
+    assert s.vowelConsonantScore("au 123") == 0
+
+
+def test_lexicographically_smallest_string_after_deleting_duplicate_characters():
+    s = load(
+        "13-contests/3816-lexicographically-smallest-string-after-deleting-duplicate-characters.py"
+    )
+    assert s.lexSmallestAfterDeletion("aaccb") == "aacb"
+    assert s.lexSmallestAfterDeletion("z") == "z"
+
+
+def test_find_nth_smallest_integer_with_k_one_bits():
+    s = load("13-contests/3821-find-nth-smallest-integer-with-k-one-bits.py")
+    assert s.nthSmallest(4, 2) == 9
+    assert s.nthSmallest(3, 1) == 4
+
+
+def test_minimum_partition_score():
+    s = load("13-contests/3826-minimum-partition-score.py")
+    assert s.minPartitionScore([5, 1, 2, 1], 2) == 25
+    assert s.minPartitionScore([1, 2, 3, 4], 1) == 55
+    assert s.minPartitionScore([1, 1, 1], 3) == 3
+
+
+def test_count_monobit_integers():
+    s = load("13-contests/3827-count-monobit-integers.py")
+    assert s.countMonobit(1) == 2
+    assert s.countMonobit(4) == 3
+    assert s.countMonobit(0) == 1
+
+
+def test_longest_alternating_subarray_after_removing_at_most_one_element():
+    s = load(
+        "13-contests/3830-longest-alternating-subarray-after-removing-at-most-one-element.py"
+    )
+    assert s.longestAlternating([2, 1, 3, 2]) == 4
+    assert s.longestAlternating([3, 2, 1, 2, 3, 2, 1]) == 4
+    assert s.longestAlternating([100000, 100000]) == 1
+
+
+def test_count_dominant_indices():
+    s = load("13-contests/3833-count-dominant-indices.py")
+    assert s.dominantIndices([5, 4, 3]) == 2
+    assert s.dominantIndices([4, 1, 2]) == 1
+    assert s.dominantIndices([4, 3, 5, 4]) == 1
+
+
+def test_maximum_score_using_exactly_k_pairs():
+    s = load("13-contests/3836-maximum-score-using-exactly-k-pairs.py")
+    assert s.maxScore([1, 3, 2], [4, 5, 1], 2) == 22
+    assert s.maxScore([-2, 0, 5], [-3, 4, -1, 2], 2) == 26
+    assert s.maxScore([-3, -2], [1, 2], 2) == -7
+
+
+def test_toggle_light_bulbs():
+    s = load("13-contests/3842-toggle-light-bulbs.py")
+    assert s.toggleLightBulbs([10, 30, 20, 10]) == [20, 30]
+    assert s.toggleLightBulbs([100, 100]) == []
+
+
+def test_maximum_subarray_xor_with_bounded_range():
+    s = load("13-contests/3845-maximum-subarray-xor-with-bounded-range.py")
+    assert s.maxXor([5, 4, 5, 6], 2) == 7
+    assert s.maxXor([5, 4, 5, 6], 1) == 6
+
+
+def test_first_unique_even_element():
+    s = load("13-contests/3866-first-unique-even-element.py")
+    assert s.firstUniqueEven([3, 4, 2, 5, 4, 6]) == 2
+    assert s.firstUniqueEven([4, 4]) == -1
+
+
+def test_minimum_cost_to_equalize_arrays_using_swaps():
+    s = load("13-contests/3868-minimum-cost-to-equalize-arrays-using-swaps.py")
+    assert s.minCost([10, 20], [20, 10]) == 0
+    assert s.minCost([10, 10], [20, 20]) == 1
+    assert s.minCost([10, 20], [30, 40]) == -1
+
+
+def test_count_fancy_numbers_in_a_range():
+    s = load("13-contests/3869-count-fancy-numbers-in-a-range.py")
+    assert s.countFancy(8, 10) == 3
+    assert s.countFancy(12340, 12341) == 1
+    assert s.countFancy(123456788, 123456788) == 0
+
+
+def test_count_commas_in_range_ii():
+    s = load("13-contests/3871-count-commas-in-range-ii.py")
+    assert s.countCommas(1002) == 3
+    assert s.countCommas(998) == 0
+    assert s.countCommas(1000) == 1
+
+
+def test_longest_arithmetic_sequence_after_changing_at_most_one_element():
+    s = load("13-contests/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py")
+    assert s.longestArithmetic([9, 7, 5, 10, 1]) == 5
+    assert s.longestArithmetic([1, 2, 6, 7]) == 3
+
+
+def test_minimum_capacity_box():
+    s = load("13-contests/3861-minimum-capacity-box.py")
+    assert s.minimumIndex([1, 5, 3, 7], 3) == 2
+    assert s.minimumIndex([3, 5, 4, 3], 2) == 0
+    assert s.minimumIndex([4], 5) == -1
+
+
+def test_minimum_operations_to_sort_a_string():
+    s = load("13-contests/3863-minimum-operations-to-sort-a-string.py")
+    assert s.minOperations("dog") == 1
+    assert s.minOperations("card") == 2
+    assert s.minOperations("gf") == -1
+
+
+def test_minimum_cost_to_partition_a_binary_string():
+    s = load("13-contests/3864-minimum-cost-to-partition-a-binary-string.py")
+    assert s.minCost("1010", 2, 1) == 6
+    assert s.minCost("1010", 3, 10) == 12
+    assert s.minCost("00", 1, 2) == 2
+
+
+def test_maximum_points_activated_with_one_addition():
+    s = load("13-contests/3873-maximum-points-activated-with-one-addition.py")
+    assert s.maxActivated([[1, 1], [1, 2], [2, 2]]) == 4
+    assert s.maxActivated([[2, 2], [1, 1], [3, 3]]) == 3
+    assert s.maxActivated([[2, 3], [2, 2], [1, 1], [4, 5]]) == 4
+    assert s.maxActivated([[0, 0]]) == 2
+
+
+def test_smallest_pair_with_different_frequencies():
+    s = load("13-contests/3852-smallest-pair-with-different-frequencies.py")
+    assert s.minDistinctFreqPair([1, 1, 2, 2, 3, 4]) == [1, 3]
+    assert s.minDistinctFreqPair([1, 5]) == [-1, -1]
+    assert s.minDistinctFreqPair([7]) == [-1, -1]
+
+
+def test_count_sequences_to_k():
+    s = load("13-contests/3850-count-sequences-to-k.py")
+    assert s.countSequences([2, 3, 2], 6) == 2
+    assert s.countSequences([4, 6, 3], 2) == 2
+    assert s.countSequences([1, 5], 1) == 3
+
+
+def test_sum_of_k_digit_numbers_in_a_range():
+    s = load("13-contests/3855-sum-of-k-digit-numbers-in-a-range.py")
+    assert s.sumOfNumbers(1, 2, 2) == 66
+    assert s.sumOfNumbers(0, 1, 3) == 444
+    assert s.sumOfNumbers(5, 5, 10) == 555555520
+
+
+def test_count_subarrays_with_k_distinct_integers():
+    s = load("13-contests/3859-count-subarrays-with-k-distinct-integers.py")
+    assert s.countSubarrays([1, 2, 1, 2, 2], 2, 2) == 2
+    assert s.countSubarrays([3, 1, 2, 4], 2, 1) == 3
+
+
+def test_minimum_removals_to_achieve_target_xor():
+    s = load("13-contests/3877-minimum-removals-to-achieve-target-xor.py")
+    assert s.minRemovals([1, 2, 3], 2) == 1
+    assert s.minRemovals([2, 4], 1) == -1
+    assert s.minRemovals([7], 7) == 0
+
+
+def test_count_good_subarrays():
+    s = load("13-contests/3878-count-good-subarrays.py")
+    assert s.countGoodSubarrays([4, 2, 3]) == 4
+    assert s.countGoodSubarrays([1, 3, 1]) == 6
+
+
+def test_minimum_absolute_difference_between_two_values():
+    s = load(
+        "13-contests/3880-minimum-absolute-difference-between-two-values.py"
+    )
+    assert s.minAbsoluteDifference([1, 0, 0, 2, 0, 1]) == 2
+    assert s.minAbsoluteDifference([1, 0, 1, 0]) == -1
+
+
+def test_direction_assignments_with_exactly_k_visible_people():
+    s = load("13-contests/3881-direction-assignments-with-exactly-k-visible-people.py")
+    assert s.countVisiblePeople(3, 1, 0) == 2
+    assert s.countVisiblePeople(3, 2, 1) == 4
+    assert s.countVisiblePeople(1, 0, 0) == 2
+
+
+def test_count_non_decreasing_arrays_with_given_digit_sums():
+    s = load(
+        "13-contests/3883-count-non-decreasing-arrays-with-given-digit-sums.py"
+    )
+    assert s.countArrays([25, 1]) == 6
+    assert s.countArrays([1]) == 4
+    assert s.countArrays([2, 49, 23]) == 0
+
+
+def test_incremental_even_weighted_cycle_queries():
+    s = load("13-contests/3887-incremental-even-weighted-cycle-queries.py")
+    assert s.numberOfEdgesAdded(3, [[0, 1, 1], [1, 2, 1], [0, 2, 1]]) == 2
+    assert s.numberOfEdgesAdded(3, [[0, 1, 1], [1, 2, 1], [0, 2, 0]]) == 3
+
+
+def test_integers_with_multiple_sum_of_two_cubes():
+    s = load("13-contests/3890-integers-with-multiple-sum-of-two-cubes.py")
+    assert s.findGoodIntegers(4104) == [1729, 4104]
+    assert s.findGoodIntegers(578) == []
+
+
+def test_minimum_increase_to_maximize_special_indices():
+    s = load("13-contests/3891-minimum-increase-to-maximize-special-indices.py")
+    assert s.minIncrease([1, 2, 2]) == 1
+    assert s.minIncrease([2, 1, 1, 3]) == 2
+    assert s.minIncrease([5, 2, 1, 4, 3]) == 4
+
+
+def test_minimum_operations_to_achieve_at_least_k_peaks():
+    s = load("13-contests/3892-minimum-operations-to-achieve-at-least-k-peaks.py")
+    assert s.minOperations([2, 1, 2], 1) == 1
+    assert s.minOperations([4, 5, 3, 6], 2) == 0
+    assert s.minOperations([3, 7, 3], 2) == -1
+
+
+def test_minimum_operations_to_transform_array_into_alternating_prime():
+    s = load(
+        "13-contests/3896-minimum-operations-to-transform-array-into-alternating-prime.py"
+    )
+    assert s.minOperations([1, 2, 3, 4]) == 3
+    assert s.minOperations([5, 6, 7, 8]) == 0
+    assert s.minOperations([4, 4]) == 1
+
+
+def test_maximum_value_of_concatenated_binary_segments():
+    s = load("13-contests/3897-maximum-value-of-concatenated-binary-segments.py")
+    assert s.maxValue([1, 2], [1, 0]) == 14
+    assert s.maxValue([3, 1], [0, 3]) == 120
+
+
+def test_longest_balanced_substring_after_one_swap():
+    s = load("13-contests/3900-longest-balanced-substring-after-one-swap.py")
+    assert s.longestBalanced("100001") == 4
+    assert s.longestBalanced("111") == 0
+
+
+def test_good_subsequence_queries():
+    s = load("13-contests/3901-good-subsequence-queries.py")
+    assert s.countGoodSubseq([4, 8, 12, 16], 2, [[0, 3], [2, 6]]) == 1
+    assert s.countGoodSubseq([4, 5, 7, 8], 3, [[0, 6], [1, 9], [2, 3]]) == 2
+    assert s.countGoodSubseq([5, 7, 9], 2, [[1, 4], [2, 8]]) == 0
+
+
+def test_compare_sums_of_bitonic_parts():
+    s = load("13-contests/3909-compare-sums-of-bitonic-parts.py")
+    assert s.compareBitonicSums([1, 3, 2, 1]) == 1
+    assert s.compareBitonicSums([2, 4, 5, 2]) == 0
+    assert s.compareBitonicSums([1, 2, 4, 3]) == -1
+
+
+def test_valid_digit_number():
+    s = load("13-contests/3908-valid-digit-number.py")
+    assert s.validDigit(101, 0) is True
+    assert s.validDigit(232, 2) is False
+    assert s.validDigit(5, 1) is False
+
+
+def test_count_good_integers_on_a_grid_path():
+    s = load("13-contests/3906-count-good-integers-on-a-grid-path.py")
+    assert s.countGoodIntegersOnPath(8, 10, "DDDRRR") == 2
+    assert s.countGoodIntegersOnPath(123456789, 123456790, "DDRRDR") == 1
+    assert (
+        s.countGoodIntegersOnPath(1288561398769758, 1288561398769758, "RRRDDD")
+        == 0
+    )
+
+
+def test_maximum_sum_of_alternating_subsequence_distance_k():
+    s = load(
+        "13-contests/3915-maximum-sum-of-alternating-subsequence-with-distance-at-least-k.py"
+    )
+    assert s.maxAlternatingSum([5, 4, 2], 2) == 7
+    assert s.maxAlternatingSum([3, 5, 4, 2, 4], 1) == 14
+    assert s.maxAlternatingSum([5], 1) == 5
+
+
+def test_kth_smallest_remaining_even_integer_subarray_queries():
+    s = load(
+        "13-contests/3911-k-th-smallest-remaining-even-integer-in-subarray-queries.py"
+    )
+    assert s.kthRemainingInteger(
+        [1, 4, 7], [[0, 2, 1], [1, 1, 2], [0, 0, 3]]
+    ) == [2, 6, 6]
+    assert s.kthRemainingInteger(
+        [2, 5, 8], [[0, 1, 2], [1, 2, 1], [0, 2, 4]]
+    ) == [6, 2, 12]
+    assert s.kthRemainingInteger([3, 6], [[0, 1, 1], [1, 1, 3]]) == [2, 8]
+
+
+def test_minimum_operations_to_make_array_non_decreasing():
+    s = load(
+        "13-contests/3914-minimum-operations-to-make-array-non-decreasing.py"
+    )
+    assert s.minOperations([3, 3, 2, 1]) == 2
+    assert s.minOperations([5, 1, 2, 3]) == 4
+    assert s.minOperations([1, 2, 3]) == 0
+
+
+def test_valid_elements_in_an_array():
+    s = load("13-contests/3912-valid-elements-in-an-array.py")
+    assert s.findValidElements([1, 2, 4, 2, 3, 2]) == [1, 2, 4, 3, 2]
+    assert s.findValidElements([5, 5, 5, 5]) == [5, 5]
+    assert s.findValidElements([1]) == [1]
+
+
+def test_minimum_flips_to_make_binary_string_coherent():
+    s = load("13-contests/3922-minimum-flips-to-make-binary-string-coherent.py")
+    assert s.minFlips("1010") == 1
+    assert s.minFlips("0110") == 1
+    assert s.minFlips("1000") == 0
+
+
+def test_minimum_cost_to_move_between_indices():
+    s = load("13-contests/3919-minimum-cost-to-move-between-indices.py")
+    assert s.minCost([-5, -2, 3], [[0, 2], [2, 0], [1, 2]]) == [6, 2, 5]
+    assert s.minCost([0, 2, 3, 9], [[3, 0], [1, 2], [2, 0]]) == [4, 1, 3]
+
+
+def test_maximize_fixed_points_after_deletions():
+    s = load("13-contests/3920-maximize-fixed-points-after-deletions.py")
+    assert s.maxFixedPoints([0, 2, 1]) == 2
+    assert s.maxFixedPoints([3, 1, 2]) == 2
+    assert s.maxFixedPoints([1, 0, 1, 2]) == 3
+
+
+def test_minimum_generations_to_target_point():
+    s = load("13-contests/3923-minimum-generations-to-target-point.py")
+    assert s.minGenerations([[0, 0, 0], [6, 6, 6]], [3, 3, 3]) == 1
+    assert s.minGenerations([[0, 0, 0], [5, 5, 5]], [1, 1, 1]) == 2
+    assert s.minGenerations([[0, 0, 0], [2, 2, 2], [3, 3, 3]], [2, 2, 2]) == 0
+    assert s.minGenerations([[1, 2, 3]], [5, 5, 5]) == -1
+
+
+def test_minimum_threshold_path_with_limited_heavy_edges():
+    s = load(
+        "13-contests/3924-minimum-threshold-path-with-limited-heavy-edges.py"
+    )
+    assert (
+        s.minimumThreshold(
+            6,
+            [[0, 1, 5], [1, 2, 3], [3, 4, 4], [4, 5, 1], [1, 4, 2]],
+            0,
+            3,
+            1,
+        )
+        == 4
+    )
+    assert (
+        s.minimumThreshold(
+            6, [[0, 1, 3], [1, 2, 4], [3, 4, 5], [4, 5, 6]], 0, 4, 1
+        )
+        == -1
+    )
+    assert (
+        s.minimumThreshold(
+            4, [[0, 1, 2], [1, 2, 2], [2, 3, 2], [3, 0, 2]], 0, 0, 0
+        )
+        == 0
+    )
+
+
+def test_count_valid_word_occurrences():
+    s = load("13-contests/3926-count-valid-word-occurrences.py")
+    assert s.countWordOccurrences(
+        ["hello wor", "ld hello"], ["hello", "world", "wor"]
+    ) == [2, 1, 0]
+    assert s.countWordOccurrences(
+        ["a-b a--b ", "a-", "b"], ["a-b", "a", "b"]
+    ) == [2, 1, 1]
+    assert s.countWordOccurrences(
+        ["-cat dog- mouse"], ["cat", "dog", "mouse", "cat-dog"]
+    ) == [1, 1, 1, 0]
+
+
+def test_minimize_array_sum_using_divisible_replacements():
+    s = load(
+        "13-contests/3927-minimize-array-sum-using-divisible-replacements.py"
+    )
+    assert s.minArraySum([3, 6, 2]) == 7
+    assert s.minArraySum([4, 2, 8, 3]) == 9
+    assert s.minArraySum([7, 5, 9]) == 21
+
+
+def test_minimum_cost_to_buy_apples_ii():
+    s = load("13-contests/3928-minimum-cost-to-buy-apples-ii.py")
+
+    assert s.minCost(2, [8, 3], [[0, 1, 1, 2]]) == [6, 3]
+    assert s.minCost(3, [9, 4, 6], [[0, 1, 1, 3], [1, 2, 4, 2]]) == [8, 4, 6]
+    assert s.minCost(
+        3, [10, 11, 1], [[0, 2, 1, 3], [1, 2, 3, 4], [0, 1, 5, 2]]
+    ) == [5, 11, 1]
+
+
+def test_minimum_swaps_to_move_zeros_to_end():
+    s = load("13-contests/3936-minimum-swaps-to-move-zeros-to-end.py")
+    assert s.minimumSwaps([0, 1, 0, 3, 12]) == 2
+    assert s.minimumSwaps([0, 1, 0, 2]) == 1
+    assert s.minimumSwaps([1, 2, 0]) == 0
+
+
+def test_count_k_th_roots_in_a_range():
+    s = load("13-contests/3932-count-k-th-roots-in-a-range.py")
+    assert s.countKthRoots(1, 9, 3) == 2
+    assert s.countKthRoots(8, 30, 2) == 3
+
+
+def test_largest_local_values_in_a_matrix_ii():
+    s = load("13-contests/3933-largest-local-values-in-a-matrix-ii.py")
+    assert (
+        s.countLocalMaximums(
+            [
+                [0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 2, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0],
+                [0, 0, 0, 0, 0, 0, 0],
+            ]
+        )
+        == 1
+    )
+    assert s.countLocalMaximums([[1, 2], [3, 4]]) == 1
+    assert s.countLocalMaximums([[1, 0, 1], [0, 1, 0], [1, 0, 1]]) == 5
+    assert s.countLocalMaximums([[1, 1], [1, 1]]) == 4
+
+
+def test_count_non_adjacent_subsets_in_a_rooted_tree():
+    s = load("13-contests/3939-count-non-adjacent-subsets-in-a-rooted-tree.py")
+    assert s.countValidSubsets([-1, 0, 1], [1, 2, 3], 3) == 1
+    assert s.countValidSubsets([-1, 0, 0, 0], [2, 1, 2, 1], 3) == 2
+
+
+def test_limit_occurrences_in_sorted_array():
+    s = load("13-contests/3940-limit-occurrences-in-sorted-array.py")
+    assert s.limitOccurrences([1, 1, 1, 2, 2, 3], 2) == [1, 1, 2, 2, 3]
+    assert s.limitOccurrences([1, 2, 3], 1) == [1, 2, 3]
+
+
+def test_minimum_operations_to_sort_a_permutation():
+    s = load("13-contests/3942-minimum-operations-to-sort-a-permutation.py")
+    assert s.minOperations([0, 2, 1]) == 2
+    assert s.minOperations([1, 0, 2]) == 2
+    assert s.minOperations([2, 0, 1, 3]) == -1
+    assert s.minOperations([0, 1, 2]) == 0
+
+
+def test_minimum_operations_to_make_array_modulo_alternating_i():
+    s = load(
+        "13-contests/3937-minimum-operations-to-make-array-modulo-alternating-i.py"
+    )
+    assert s.minOperations([1, 4, 2, 8], 3) == 2
+    assert s.minOperations([1, 1, 1], 3) == 1
+
+
+def test_maximum_path_intersection_sum_in_a_grid():
+    s = load("13-contests/3938-maximum-path-intersection-sum-in-a-grid.py")
+    assert (
+        s.maxScore(
+            [
+                [1, 2, 0, -3],
+                [1, -2, 1, 0],
+                [-4, 2, -1, 3],
+                [3, -3, 3, -2],
+                [-1, -5, 0, 1],
+            ]
+        )
+        == 4
+    )
+    assert s.maxScore([[4, -2, -3], [-1, -3, -1], [-4, 2, -1]]) == 3
+
+
+def test_maximum_score_with_co_prime_element():
+    s = load("13-contests/3953-maximum-score-with-co-prime-element.py")
+    assert s.maxScore([3, 4, 6], 5) == 4
+    assert s.maxScore([1, 2, 3], 4) == 3
+    assert s.maxScore([2, 2], 1) == 1
+
+
+def test_sum_of_compatible_numbers_in_range_i():
+    s = load("13-contests/3954-sum-of-compatible-numbers-in-range-i.py")
+    assert s.sumOfGoodIntegers(2, 3) == 10
+    assert s.sumOfGoodIntegers(5, 1) == 0
+
+
+def test_maximum_total_value():
+    s = load("13-contests/3971-maximum-total-value.py")
+    assert s.maxTotalValue([6, 5, 4], [2, 1, 1], 4) == 19
+    assert s.maxTotalValue([7, 2, 2], [3, 2, 1], 2) == 11
+    assert s.maxTotalValue([4, 3], [5, 4], 5) == 7
+
+
+def test_maximum_total_sum_of_k_selected_elements():
+    s = load("13-contests/3974-maximum-total-sum-of-k-selected-elements.py")
+    assert s.maxSum([6, 1, 2, 9], 3, 2) == 26
+    assert s.maxSum([3, 7, 5, 2], 2, 4) == 43
+    assert s.maxSum([4, 4], 1, 1) == 4
+
+
+def test_filter_occupied_intervals():
+    s = load("13-contests/3975-filter-occupied-intervals.py")
+    assert s.filterOccupiedIntervals(
+        [[2, 6], [4, 8], [10, 10], [10, 12], [14, 16]], 7, 11
+    ) == [[2, 6], [12, 12], [14, 16]]
+    assert s.filterOccupiedIntervals([[1, 5], [2, 3]], 3, 8) == [[1, 2]]
+
+
+def test_unique_middle_element():
+    s = load("13-contests/3978-unique-middle-element.py")
+    assert s.isMiddleElementUnique([1, 2, 3]) is True
+    assert s.isMiddleElementUnique([1, 2, 2]) is False
+
+
+def test_maximum_valid_pair_sum():
+    s = load("13-contests/3979-maximum-valid-pair-sum.py")
+    assert s.maxValidPairSum([1, 3, 5, 2, 8], 2) == 13
+    assert s.maxValidPairSum([5, 1, 9], 1) == 14
+
+
+def test_maximum_subarray_sum_after_multiplier():
+    s = load("13-contests/3976-maximum-subarray-sum-after-multiplier.py")
+    assert s.maxSubarraySum([1, -2, 3, 4, -5], 2) == 14
+    assert s.maxSubarraySum([-5, -4, -3], 2) == -1
+
+
+def test_minimum_time_to_reach_target_with_limited_power():
+    s = load(
+        "13-contests/3977-minimum-time-to-reach-target-with-limited-power.py"
+    )
+    assert s.minTimeMaxPower(
+        5,
+        [[0, 1, 1], [1, 4, 1], [0, 2, 1], [2, 3, 1], [3, 4, 1]],
+        4,
+        [2, 3, 1, 1, 1],
+        0,
+        4,
+    ) == [3, 0]
+    assert s.minTimeMaxPower(
+        3, [[0, 1, 2], [1, 2, 2], [2, 0, 2]], 3, [1, 1, 1], 1, 1
+    ) == [0, 3]
+    assert s.minTimeMaxPower(
+        4, [[0, 1, 3], [2, 3, 4]], 3, [1, 1, 1, 1], 0, 3
+    ) == [-1, -1]
+
+
+def test_minimum_operations_to_transform_binary_string():
+    s = load("13-contests/3980-minimum-operations-to-transform-binary-string.py")
+    assert s.minOperations("11", "00") == 1
+    assert s.minOperations("01", "10") == 3
+    assert s.minOperations("1", "0") == -1
+
+
+def test_count_distinct_ways_to_form_target_from_two_strings():
+    s = load(
+        "13-contests/3981-count-distinct-ways-to-form-target-from-two-strings.py"
+    )
+    assert s.interleaveCharacters("abc", "bac", "abc") == 5
+    assert s.interleaveCharacters("cd", "cd", "ccd") == 4
+    assert s.interleaveCharacters("xy", "xy", "xyxy") == 2
+    assert s.interleaveCharacters("ab", "cde", "ace") == 1
+
+
+def test_sum_of_integers_with_maximum_digit_range():
+    s = load("13-contests/3982-sum-of-integers-with-maximum-digit-range.py")
+    assert s.maxDigitRange([5724, 111, 350]) == 6074
+    assert s.maxDigitRange([90, 900]) == 990
+
+
+def test_subsequence_after_one_replacement():
+    s = load("13-contests/3983-subsequence-after-one-replacement.py")
+    assert s.canMakeSubsequence("cat", "chat") is True
+    assert s.canMakeSubsequence("plane", "apple") is False
+    assert s.canMakeSubsequence("a", "b") is True
+
+
+def test_divisible_game():
+    s = load("13-contests/3984-divisible-game.py")
+    assert s.divisibleGame([1, 4, 6, 8]) == 36
+    assert s.divisibleGame([2, 1, 2]) == 6
+    assert s.divisibleGame([1]) == 1000000005
+
+
+def test_palindromic_subarray_sum():
+    s = load("13-contests/3985-palindromic-subarray-sum.py")
+    assert s.getSum([10, 10]) == 20
+    assert s.getSum([1, 2, 3, 2, 1, 5, 6]) == 9
+    assert s.getSum([7, 1, 2, 1, 7, 3, 4, 3, 4]) == 18
+    assert s.getSum([1, 2, 3, 4, 5]) == 5
+    assert s.getSum([1000]) == 1000
+
+
+def test_minimum_total_cost_to_process_all_elements():
+    s = load("13-contests/3987-minimum-total-cost-to-process-all-elements.py")
+    assert s.minimumCost([1, 2, 3, 4], 4) == 3
+    assert s.minimumCost([1, 1, 7, 14], 4) == 15
+    assert s.minimumCost([1, 2, 3, 4], 10) == 0
+
+
+def test_count_valid_sequences():
+    s = load("13-contests/4002-count-valid-sequences.py")
+    assert s.countValidSequences(5, 3) == 3
+    assert s.countValidSequences(3, 2) == 2
+    assert s.countValidSequences(5, 5) == 0
+
+
+def test_check_ascii_palindromic():
+    s = load("13-contests/4030-check-ascii-palindromic.py")
+    assert s.isPalindromic("ff") is True
+    assert s.isPalindromic("leet") is False
+
+
+def test_find_all_numbers_disappeared_in_an_array_ii():
+    s = load("13-contests/4031-find-all-numbers-disappeared-in-an-array-ii.py")
+    assert s.findDisappearedNumbers([3, 9, 7], 1, 12) == [
+        [1, 2],
+        [4, 6],
+        [8, 8],
+        [10, 12],
+    ]
+    assert s.findDisappearedNumbers([1, 1], 5, 7) == [[5, 7]]
+    assert s.findDisappearedNumbers([2, 3, 5], 2, 3) == []
+
+
+def test_longest_subarray_with_at_most_k_distinct_prime_factors():
+    s = load(
+        "13-contests/4032-longest-subarray-with-at-most-k-distinct-prime-factors.py"
+    )
+    assert s.longestSubarray([7, 6, 10, 12, 11], 3) == 3
+    assert s.longestSubarray([4, 6, 9, 18], 4) == 4
+    assert s.longestSubarray([6, 10, 15], 2) == 1
+
+
+def test_valid_k_unique_subarrays_i():
+    s = load("13-contests/4033-valid-k-unique-subarrays-i.py")
+    assert s.validSubarrays([1, 2, 2, 1], 2, [[0, 1], [0, 3], [1, 2]]) == [
+        False,
+        True,
+        False,
+    ]
+    assert s.validSubarrays([3, 3, 3], 1, [[1, 2], [0, 2]]) == [True, False]
+
+
+def test_lexicographically_largest_string_after_pair_transformations():
+    s = load(
+        "13-contests/4036-lexicographically-largest-string-after-pair-transformations.py"
+    )
+    assert s.largestString([2, 5, 7]) == ["b", "ca", "cba"]
+    assert s.largestString([3, 9, 1]) == ["ba", "da", "a"]
+
+
+def test_maximum_valid_split_positions_i():
+    s = load("13-contests/4035-maximum-valid-split-positions-i.py")
+    assert s.maxValidSplits([10, 30, 15, 10]) == 2
+    assert s.maxValidSplits([2, 10, 14]) == 1
+    assert s.maxValidSplits([2, 4]) == 0
+
+
+def test_maximum_valid_split_positions_ii():
+    s = load("13-contests/4037-maximum-valid-split-positions-ii.py")
+    assert s.maxValidSplits([10, 30, 15, 10]) == 2
+    assert s.maxValidSplits([2, 10, 14]) == 1
+    assert s.maxValidSplits([2, 4]) == 0
+
+
+def test_create_grid_with_exactly_k_paths_i():
+    s = load("13-contests/3988-create-grid-with-exactly-k-paths-i.py")
+
+    def count_paths(g):
+        if not g:
+            return None
+        m, n = len(g), len(g[0])
+        if g[0][0] == "#" or g[m - 1][n - 1] == "#":
+            return 0
+        dp = [[0] * n for _ in range(m)]
+        dp[0][0] = 1
+        for i in range(m):
+            for j in range(n):
+                if g[i][j] == "#" or (i == 0 and j == 0):
+                    continue
+                dp[i][j] = (dp[i - 1][j] if i else 0) + (
+                    dp[i][j - 1] if j else 0
+                )
+        return dp[m - 1][n - 1]
+
+    g1 = s.createGrid(2, 3, 2)
+    assert count_paths(g1) == 2
+    g2 = s.createGrid(3, 3, 4)
+    assert count_paths(g2) == 4
+    assert s.createGrid(1, 4, 2) == []
+
+
+def test_maximum_value_of_an_alternating_sequence():
+    s = load("13-contests/3993-maximum-value-of-an-alternating-sequence.py")
+    assert s.maximumValue(4, 3, 5) == 12
+    assert s.maximumValue(2, 4, 3) == 7
+    assert s.maximumValue(1, 9, 5) == 9
+
+
+def test_minimum_adjacent_swaps_to_partition_array():
+    s = load("13-contests/3994-minimum-adjacent-swaps-to-partition-array.py")
+    assert s.minAdjacentSwaps([1, 3, 2, 4, 5, 6], 3, 4) == 1
+    assert s.minAdjacentSwaps([9, 7, 5, 3], 4, 8) == 5
+    assert s.minAdjacentSwaps([3, 7, 5, 9], 4, 8) == 0
+
+
+def test_largest_integer_with_given_digit_sum():
+    s = load("13-contests/4000-largest-integer-with-given-digit-sum.py")
+    assert s.largestInteger(2, 9) == 90
+    assert s.largestInteger(2, 19) == -1
+    assert s.largestInteger(5, 0) == 0
+
+
+def test_transform_binary_string_using_subsequence_sort():
+    s = load("13-contests/3998-transform-binary-string-using-subsequence-sort.py")
+    assert s.transformStr("101", ["1?1", "0?1", "0?0"]) == [True, True, False]
+    assert s.transformStr("1100", ["0011", "11?1", "1?1?"]) == [
+        True,
+        False,
+        True,
+    ]
+    assert s.transformStr("1010", ["0011"]) == [True]
+
+
+def test_minimum_number_of_string_groups_through_transformations():
+    s = load(
+        "13-contests/3999-minimum-number-of-string-groups-through-transformations.py"
+    )
+    assert s.minimumGroups(["ntgwz", "zwntg"]) == 1
+    assert s.minimumGroups(["abc", "cab", "bac", "acb", "bca", "cba"]) == 3
+    assert s.minimumGroups(
+        ["leet", "abb", "bab", "deed", "edde", "code", "bba"]
+    ) == 5
+
+
+def test_max_sum_m_non_overlapping_subarrays_i():
+    s = load("13-contests/3956-maximum-sum-of-m-non-overlapping-subarrays-i.py")
+    assert s.maximumSum([4, 1, -5, 2], 2, 1, 3) == 7
+    assert s.maximumSum([1, 0, 3, 4], 2, 1, 2) == 8
+    assert s.maximumSum([-1, 7, -4], 1, 2, 3) == 6
+    assert s.maximumSum([-3, -4, -1], 2, 1, 2) == -1
+
+
+def test_max_sum_m_non_overlapping_subarrays_ii():
+    s = load("13-contests/3957-maximum-sum-of-m-non-overlapping-subarrays-ii.py")
+    assert s.maximumSum([4, 1, -5, 2], 2, 1, 3) == 7
+    assert s.maximumSum([1, 0, 3, 4], 2, 1, 2) == 8
+    assert s.maximumSum([-1, 7, -4], 1, 2, 3) == 6
+    assert s.maximumSum([-3, -4, -1], 2, 1, 2) == -1
+
+
+def test_frequency_balance_subarray():
+    s = load("13-contests/3960-frequency-balance-subarray.py")
+    assert s.getLength([1, 2, 2, 1, 2, 3, 3, 3]) == 5
+    assert s.getLength([5, 5, 5, 5]) == 4
+    assert s.getLength([1, 2, 3, 4]) == 1
+
+
+def test_maximize_sum_of_device_ratings():
+    s = load("13-contests/3961-maximize-sum-of-device-ratings.py")
+    assert s.maxRatings([[1, 3], [2, 2]]) == 4
+    assert s.maxRatings([[1, 2, 3], [4, 5, 6]]) == 6
+    assert s.maxRatings([[5, 5, 5], [1, 1, 1]]) == 6
+
+
+def test_maximum_subarray_sum_after_at_most_k_swaps():
+    s = load("13-contests/3962-maximum-subarray-sum-after-at-most-k-swaps.py")
+    assert s.maxSum([1, -1, 0, 2], 1) == 3
+    assert s.maxSum([4, 3, 2, 4], 2) == 13
+    assert s.maxSum([-1, -2], 0) == -1
+
+
+def test_minimum_lights_to_illuminate_a_road():
+    s = load("13-contests/3964-minimum-lights-to-illuminate-a-road.py")
+    assert s.minLights([0, 0, 0, 0]) == 2
+    assert s.minLights([0, 0, 0, 2, 0]) == 1
+
+
+def test_count_good_integers_in_a_range():
+    s = load("13-contests/3966-count-good-integers-in-a-range.py")
+    assert s.goodIntegers(10, 15, 1) == 3
+    assert s.goodIntegers(201, 204, 2) == 2
+
+
+def test_valid_subarrays_with_matching_sum_digits_i():
+    s = load("13-contests/3969-valid-subarrays-with-matching-sum-digits-i.py")
+    assert s.countValidSubarrays([1, 100, 1], 1) == 4
+    assert s.countValidSubarrays([1], 2) == 0
+
+
+def test_widest_possible_fence():
+    s = load("13-contests/4007-widest-possible-fence.py")
+    assert s.maximumWidth([1, 3, 2, 5, 7, 5, 4, 2, 1]) == 4
+    assert s.maximumWidth([2, 3, 7]) == 1
+
+
+def test_minimum_initial_strength_to_defeat_all_monsters():
+    s = load("13-contests/4008-minimum-initial-strength-to-defeat-all-monsters.py")
+    assert s.minInitialStrength([5, 10, 15], [[1, 1, 10]]) == 30
+    assert s.minInitialStrength([5, 10, 15], [[1, 2, 10], [1, 2, 5]]) == 5
+
+
+def test_minimum_possible_maximum_waiting_time():
+    s = load("13-contests/4009-minimum-possible-maximum-waiting-time.py")
+    assert s.minMaxWaitingTime([6, 8, 4, 6, 5], [16, 13]) == 6
+    assert s.minMaxWaitingTime([10, 15], [12, 17]) == 0
+    assert s.minMaxWaitingTime([10, 5], [8, 8]) == -1
+
+
+def test_count_of_unfinished_tasks_after_each_shift():
+    s = load("13-contests/4012-count-of-unfinished-tasks-after-each-shift.py")
+    assert s.countTasks([1, 4, 4], [9, 1, 4]) == [0, 2, 1]
+    assert s.countTasks([2, 3, 4], [20, 4, 5]) == [0, 2, 0]
+    assert s.countTasks([4, 2], [3, 6, 1]) == [2, 0, 2]
+
+
+def test_count_subarrays_with_even_odd_ratio_ii():
+    s = load("13-contests/4013-count-subarrays-with-even-odd-ratio-ii.py")
+    assert s.countRatioSubarrays([1, 2, 1, 2], 3, 2) == 7
+    assert s.countRatioSubarrays([2, 2, 1], 2, 1) == 3
+    assert s.countRatioSubarrays([2, 2, 2], 1, 1) == 0
+
+
+def test_weighted_sum_of_a_tree():
+    s = load("13-contests/4015-weighted-sum-of-a-tree.py")
+    assert s.weightedSum([-1, 0, 0, 0, 2, 2], [5, 2, 3, 1, 4, 6]) == 37
+    assert s.weightedSum([-1, 0, 1, 2], [1, 2, 3, 4]) == 20
+
+
+def test_maximize_pair_strength_using_gcd():
+    s = load("13-contests/4010-maximize-pair-strength-using-gcd.py")
+    assert s.maxPairStrength([2, 3, 5]) == 15
+    assert s.maxPairStrength([4, 6, 8]) == 12
+    assert s.maxPairStrength([3, 3]) == 1
+
+
+def test_maximum_area_two_non_overlapping_square_submatrices():
+    s = load(
+        "13-contests/4016-maximum-area-of-two-non-overlapping-square-submatrices.py"
+    )
+    assert s.maxArea([[1, 1, 1, 0], [1, 1, 1, 1], [0, 0, 1, 1]]) == 4
+    assert s.maxArea([[0, 1], [1, 0]]) == 1
+    assert s.maxArea([[0, 0], [0, 1]]) == 0
+
+
+def test_peaks_in_array_ii():
+    s = load("13-contests/4017-peaks-in-array-ii.py")
+    assert s.countOfPeaks([1, 3, 2, 4], [[1, 0, 3], [2, 1, 1], [1, 0, 3]]) == [
+        2,
+        0,
+    ]
+    assert s.countOfPeaks([9, 8, 9, 8], [[1, 1, 3], [2, 2, 1], [1, 0, 2]]) == [
+        1,
+        0,
+    ]
+    assert s.countOfPeaks(
+        [3, 6, 2, 7, 1], [[1, 1, 3], [2, 3, 0], [1, 0, 4]]
+    ) == [0, 3]
+
+
+def test_kth_digit_in_infinite_string():
+    s = load("13-contests/4022-k-th-digit-in-infinite-string.py")
+    assert s.kthDigit(4) == 4
+    assert s.kthDigit(15) == 7
+    assert s.kthDigit(11) == 9
+
+
+def test_elevator_requests_ii():
+    s = load("13-contests/4023-elevator-requests-ii.py")
+    assert s.elevatorRequests(6, 4, [1, 5]) == 6
+    assert s.elevatorRequests(8, 3, [3, 7, 1]) == 10
+    assert s.elevatorRequests(10, 5, [0, 2, 9]) == 22
+
+
+def test_elevator_requests_iii():
+    s = load("13-contests/4027-elevator-requests-iii.py")
+    assert s.elevatorRequests(9, 0, [[0, 8], [6, 5]]) == 9
+    assert s.elevatorRequests(8, 5, [[1, 7], [7, 3]]) == 7
+    assert s.elevatorRequests(7, 3, [[0, 5], [0, 1], [6, 3]]) == 8
+
+
+def test_nearest_available_drone():
+    s = load("13-contests/4024-nearest-available-drone.py")
+    assert s.nearestDrone([[0, 0, 8], [2, 2, 9]], [3, 4]) == 1
+    assert s.nearestDrone([[2, 1, 5], [4, 4, 5], [6, 6, 8]], [5, 5]) == 1
+    assert s.nearestDrone([[4, 4, 5]], [8, 6]) == -1
+
+
+def test_maximum_gap_between_stations():
+    s = load("13-contests/4026-maximum-gap-between-stations.py")
+    assert s.maximumGap("aa", "aaaa") == 3
+    assert s.maximumGap("xyz", "xyzz") == 2
+    assert s.maximumGap("cbc", "cbcdbc") == 4
+
+
+def test_count_integers_single_block():
+    s = load("13-contests/4038-count-integers-appearing-in-a-single-block.py")
+    assert s.countSpecialIntegers([1, 2, 2, 1]) == 1
+    assert s.countSpecialIntegers([3, 3, 1, 2, 2, 1]) == 2
+
+
+def test_sum_of_decoded_numbers():
+    s = load("13-contests/4039-sum-of-decoded-numbers.py")
+    assert s.sumDecoded([231]) == 8
+    assert s.sumDecoded([2522, 2101]) == 1649
+    assert s.sumDecoded([2301]) == 73741817
+
+
+def test_minimum_days_to_score_exactly_n_points():
+    s = load("13-contests/4050-minimum-days-to-score-exactly-n-points.py")
+    assert s.minDays(2) == 3
+    assert s.minDays(9) == 6
+    assert s.minDays(12) == 7
+
+
+def test_minimum_operations_to_form_subset_sum_i():
+    s = load("13-contests/4040-minimum-operations-to-form-subset-sum-i.py")
+    assert s.minOperations([5, 6, 10], 4) == 3
+    assert s.minOperations([10, 2], 13) == 3
+    assert s.minOperations([6, 3], 8) == -1
+
+
+def test_minimum_operations_to_form_subset_sum_ii():
+    s = load("13-contests/4041-minimum-operations-to-form-subset-sum-ii.py")
+    assert s.minOperations([10, 2], 13) == 3
+    assert s.minOperations([6, 3], 8) == 2
+    assert s.minOperations([2, 2], 7) == -1
+
+
+def test_count_rotations_with_exactly_k_equal_adjacent_pairs():
+    s = load("13-contests/4043-count-rotations-with-exactly-k-equal-adjacent-pairs.py")
+    assert s.countRotations("aab", 1) == 2
+    assert s.countRotations("abca", 0) == 1
+
+
+def test_count_good_cyclic_rotations():
+    s = load("13-contests/4044-count-good-cyclic-rotations.py")
+    assert s.countGoodRotations([1, 2, 3, 4, 5, 6]) == 3
+    assert s.countGoodRotations([1, 2, 1, 2]) == 0
+
+
+def test_minimum_cost_path_with_at_most_k_turns():
+    s = load("13-contests/4046-minimum-cost-path-with-at-most-k-turns.py")
+    assert s.minCost([[2, 7, 3], [1, 4, 5]], 1) == 12
+    assert s.minCost([[4, 1, 9], [3, 2, 5], [4, 8, 6]], 2) == 20
+    assert s.minCost([[1, 9], [3, 4]], 0) == -1
+    assert s.minCost([[7]], 0) == 7
+
+
+def test_count_robot_groups():
+    s = load("13-contests/4045-count-robot-groups.py")
+    assert s.countGroups([1, 5, 6, 20], [4, 3, 2, 3], 1) == 2
+    assert s.countGroups([1, 5, 9], [3, 2, 2], 2) == 2
+    assert s.countGroups([9], [8], 5) == 1
+
+
+def test_min_ops_every_element_palindromic():
+    s = load(
+        "13-contests/4053-minimum-operations-to-make-every-element-palindromic.py"
+    )
+    assert s.minOperations([10, 12, 14, 16]) == 9
+    assert s.minOperations([9, 10, 11, 10]) == 2
+    assert s.minOperations([125]) == 2
+
+
+def test_count_shadow_pairs_i():
+    s = load("13-contests/4054-count-shadow-pairs-i.py")
+    assert s.shadowPairs([3, 1, 4, 1, 5]) == 3
+    assert s.shadowPairs([6, 7, 6, 6, 7]) == 4
+    assert s.shadowPairs([1, 2, 3, 4]) == 6
+
+
+def test_count_shadow_pairs_ii():
+    s = load("13-contests/4055-count-shadow-pairs-ii.py")
+    assert s.shadowPairs([3, 1, 4, 2, 5]) == 5
+    assert s.shadowPairs([6, 7, 8, 9]) == 3
+
+
+def test_number_of_intersecting_interval_pairs_i():
+    s = load("13-contests/4056-number-of-intersecting-interval-pairs-i.py")
+    assert s.countIntersectingIntervals([[1, 2], [2, 3], [3, 4]]) == 2
+    assert s.countIntersectingIntervals([[1, 5], [2, 4], [3, 6]]) == 3
+    assert s.countIntersectingIntervals([[1, 2], [3, 4], [5, 6]]) == 0
+
+
+def test_number_of_intersecting_interval_pairs_ii():
+    s = load("13-contests/4057-number-of-intersecting-interval-pairs-ii.py")
+    assert s.countIntersectingIntervals([[1, 2], [2, 3], [3, 4]]) == 2
+    assert s.countIntersectingIntervals([[1, 5], [2, 4], [3, 6]]) == 3
+    assert s.countIntersectingIntervals([[1, 2], [3, 4], [5, 6]]) == 0
+
+
+def test_lex_largest_power_array():
+    s = load("13-contests/4059-lexicographically-largest-power-array.py")
+    assert s.largestPower([7, 5]) == [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2]
+    assert s.largestPower([3, 1, 7]) == [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3]
+
+
+def test_longest_subarray_one_negation_i():
+    s = load(
+        "13-contests/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i.py"
+    )
+    assert s.longestSubarray([4, 1, 2], 3) == 3
+    assert s.longestSubarray([5, 3, 4], 7) == 2
+    assert s.longestSubarray([2, 2, 5], 6) == 2
+
+
+def test_longest_subarray_one_negation_ii():
+    s = load(
+        "13-contests/4064-longest-subarray-divisible-by-k-with-at-most-one-negation-ii.py"
+    )
+    assert s.longestSubarray([4, 1, 2], 3) == 3
+    assert s.longestSubarray([5, 3, 4], 7) == 2
+    assert s.longestSubarray([2, 2, 5], 6) == 2
+
+
+def test_maximum_equal_adjacent_pairs_after_at_most_one_replacement():
+    s = load(
+        "13-contests/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement.py"
+    )
+    assert s.maxEqualAdjacentPairs([1, 2, 3, 2]) == 2
+    assert s.maxEqualAdjacentPairs([1, 2, 1, 2, 1]) == 4
+    assert s.maxEqualAdjacentPairs([1, 1, 1]) == 2
+
+
+def test_minimum_rotations_to_dial_a_number_ii():
+    s = load("13-contests/4071-minimum-rotations-to-dial-a-number-ii.py")
+    assert s.minRotations(4, "1502") == 9
+    assert s.minRotations(4, "2916") == 12
+    assert s.minRotations(4, "4219") == 6
+
+
+def test_max_alternating_sum_one_deletion():
+    s = load(
+        "13-contests/4072-maximum-alternating-subarray-sum-with-one-deletion.py"
+    )
+    assert s.maxAlternatingSum([5, -5, 1]) == 11
+    assert s.maxAlternatingSum([10, -5, -100]) == 110
+    assert s.maxAlternatingSum([4, 7]) == 7
+
+
+def test_count_good_strings():
+    s = load("13-contests/4073-count-good-strings.py")
+    assert s.countGoodStrings(4) == 6
+    assert s.countGoodStrings(3) == 4
+    assert s.countGoodStrings(2) == 2
+
+
+def test_max_product_pair_with_target_sum():
+    s = load("13-contests/4074-maximum-product-pair-with-target-sum.py")
+    assert s.maxProductPair([1, 2, 3, 4], 5) == [2, 1]
+    assert s.maxProductPair([-3, -1, 4, 2], 1) == [3, 1]
+    assert s.maxProductPair([3, 3, 5], 6) == [-1, -1]
+
+
+def test_longest_subarray_with_restricted_pair_sums():
+    s = load("13-contests/4067-longest-subarray-with-restricted-pair-sums.py")
+    assert s.maxSubarray([2, 3, 5, 3, 2, 1]) == 3
+    assert s.maxSubarray([3, 4, 5, 6]) == 4
+    assert s.maxSubarray([3, 1, 2]) == 2
+
+
+def test_maximize_meeting_earnings_with_idle_gaps():
+    s = load("13-contests/4068-maximize-meeting-earnings-with-idle-gaps.py")
+    assert s.maxEarnings([[2, 5, 4], [6, 8, 3]]) == 8
+    assert s.maxEarnings([[3, 5, 4], [4, 7, 8], [8, 10, 3]]) == 12
+    assert s.maxEarnings([[1, 2, 2], [4, 5, 2], [7, 9, 3]]) == 11
+
+
+def test_count_subarrays_with_distant_sums():
+    s = load("13-contests/4051-count-subarrays-with-distant-sums.py")
+    assert s.distantSubarrays([1, 2, 1], 4, 1) == 5
+    assert s.distantSubarrays([2, -1, 3], 2, 2) == 2
+    assert s.distantSubarrays([-3, 1, 2], 0, 3) == 2
+
+
+def test_minimum_queen_moves_to_reach_target():
+    s = load("13-contests/4061-minimum-queen-moves-to-reach-target.py")
+    assert s.minQueenMoves([8, 1], [1, 8]) == 1
+    assert s.minQueenMoves([4, 2], [1, 3]) == 2
+    assert s.minQueenMoves([1, 1], [1, 1]) == 0
+
+
+def test_maximum_pulse_value_after_one_subarray_rotation():
+    s = load(
+        "13-contests/4058-maximum-pulse-value-after-one-subarray-rotation.py"
+    )
+    assert s.maxValue([1, 5, 2]) == 6
+    assert s.maxValue([6, 4, 3]) == 7
+    assert s.maxValue([9, 7]) == 2
+
+
+def test_longest_resilient_subarray_i():
+    s = load("13-contests/4075-longest-resilient-subarray-i.py")
+    assert s.resilientSubarray([2, 4, 6, 3], 2) == 3
+    assert s.resilientSubarray([1, 4, 7, 1], 3) == 4
+    assert s.resilientSubarray([5, 5, 4, 8], 4) == 2
+
+
+def test_longest_resilient_subarray_ii():
+    s = load("13-contests/4076-longest-resilient-subarray-ii.py")
+    assert s.resilientSubarray([2, 4, 6, 3], 2) == 3
+    assert s.resilientSubarray([1, 4, 7, 1], 3) == 4
+    assert s.resilientSubarray([5, 5, 4, 8], 4) == 2
+
+
+def test_minimize_inversions_in_a_prefix_tree():
+    s = load("13-contests/4077-minimize-inversions-in-a-prefix-tree.py")
+    assert s.minInversions(["bad", "bag", "fig", "fed"], [3, 1, 0, 2]) == 2
+    assert s.minInversions(["ab", "ac", "ba", "bc"], [0, 3, 1, 2]) == 1
+
+
+def test_three_fibonacci_sum():
+    s = load("13-contests/4078-three-fibonacci-sum.py")
+    assert s.threeFibonacciSum(16) is True
+    assert s.threeFibonacciSum(8) is False
+    assert s.threeFibonacciSum(2) is True
+
+
+def test_prime_subset_selection_i():
+    s = load("13-contests/4079-prime-subset-selection-i.py")
+    assert s.maxPrimes(7, 20) == [2, 3, 5, 7]
+    out = s.maxPrimes(15, 15)
+    assert len(out) == 3 and sum(out) <= 15 and out == sorted(out)
+    assert s.maxPrimes(5, 1) == []
+
+
+def test_minimum_deletions_to_make_array_sharp():
+    s = load("13-contests/4083-minimum-deletions-to-make-array-sharp.py")
+    assert s.minDeletions([1, 1, 2, 2, 2, 3]) == 3
+    assert s.minDeletions([4, 4, 9, 4]) == 1
+    assert s.minDeletions([4, 9, 4]) == 0
+
+
+def test_prime_subset_selection_ii():
+    s = load("13-contests/4081-prime-subset-selection-ii.py")
+    assert s.maxPrimeSubset(7, 20) == [2, 3, 5, 7]
+    assert s.maxPrimeSubset(15, 18) == [5, 13]
+    assert s.maxPrimeSubset(5, 1) == []
+
+
+def test_find_root_of_a_colored_tree():
+    s = load("13-contests/4085-find-root-of-a-colored-tree.py")
+    assert s.findColoredRoot([[3, 1], [3, 2], [1, 4], [2, 0]], "BRRWB") == 3
+    assert s.findColoredRoot([[0, 1], [1, 2], [2, 3]], "RBRB") == -1
+
+
+def test_min_interval_selection_cover_targets():
+    s = load(
+        "13-contests/4086-minimum-interval-selection-to-cover-target-intervals.py"
+    )
+    assert (
+        s.minSelection(
+            [[1, 4], [1, 7], [3, 9], [5, 10], [10, 15]],
+            [[1, 3], [2, 5], [7, 8], [10, 13], [11, 15], [12, 13]],
+        )
+        == 3
+    )
+    assert s.minSelection([[5, 5]], [[5, 5]]) == 1
+
+
+def test_count_subarrays_with_loose_bounds():
+    s = load("13-contests/4089-count-subarrays-with-loose-bounds.py")
+    assert s.countSubarrays([1, 4, 7, 3], 1, 5) == 4
+    assert s.countSubarrays([1, 1], 1, 1) == 3
+
+
+def test_minimize_max_gcd_connected_array():
+    s = load("13-contests/4098-minimize-the-maximum-value-of-gcd-connected-array.py")
+    assert s.minimumMaxValue(4, 2, 8) == 10
+    assert s.minimumMaxValue(2, 1, 3) == -1
+    assert s.minimumMaxValue(2, 0, 3) == 6
+
+
+def test_count_valid_substrings_i():
+    s = load("13-contests/4102-count-valid-substrings-i.py")
+    assert s.countValidSubstrings("abac") == 10
+    assert s.countValidSubstrings("abc") == 5
+    assert s.countValidSubstrings("ac") == 3
+
+
+def test_count_valid_substrings_ii():
+    s = load("13-contests/4104-count-valid-substrings-ii.py")
+    assert s.countValidSubstrings("abac") == 9
+    assert s.countValidSubstrings("abc") == 5
+    assert s.countValidSubstrings("ac") == 3
+
+
+def test_repeated_string_match_ii():
+    s = load("13-contests/4105-repeated-string-match-ii.py")
+    assert s.repeatedStringMatch("ab", "abab", 2, 1) is True
+    assert s.repeatedStringMatch("abc", "bc", 2, 3) is False
+    assert s.repeatedStringMatch("abcd", "cdab", 2, 1) is True
+
+
+def test_count_valid_suffix_sorts_i():
+    s = load("13-contests/4107-count-valid-suffix-sorts-i.py")
+    assert s.countSuffix([1, 2, 3], [3, 2, 1]) == 1
+    assert s.countSuffix([1, 5, 6, 4, 6], [1, 5, 6, 6, 4]) == 2
+    assert s.countSuffix([7, 6, 8], [8, 6, 7]) == 0
+
+
+def test_count_valid_suffix_sorts_ii():
+    s = load("13-contests/4109-count-valid-suffix-sorts-ii.py")
+    assert s.countSuffix([2, 2, 3], [2, 2, 3, 2, 1, 3, 2, 2]) == [1, 1, 0, 0, 0, 1]
+    assert s.countSuffix([5, 6, 5], [5, 6, 5, 5, 6, 5]) == [2, 1, 0, 2]
+
+
+def test_game_of_divisible_sums():
+    s = load("13-contests/4113-game-of-divisible-sums.py")
+    assert s.maxDifference([3, 6, 4]) == 5
+    assert s.maxDifference([6, 1, 2, 1, 2]) == 12
+    assert s.maxDifference([3, 3, 4, 5]) == -3
+
+
+def test_min_ops_mountain_array_i():
+    s = load("13-contests/4118-minimum-operations-to-make-mountain-array-i.py")
+    assert s.minOperations([2, 2, 3]) == 2
+    assert s.minOperations([9, 4, 9]) == 6
+    assert s.minOperations([5, 7, 7, 4]) == 1
+    assert s.minOperations([1, 2]) == -1
+
+
+def test_count_consistent_subarrays_ii():
+    s = load("13-contests/4114-count-consistent-subarrays-ii.py")
+    assert s.countConsistent([5, 3, 1, 2]) == 6
+    assert s.countConsistent([1, 1, 1]) == 6
+    assert s.countConsistent([0]) == 1
+
+
+def test_assign_umbrella_on_rainy_days():
+    s = load("13-contests/4116-assign-umbrella-on-rainy-days.py")
+    assert s.assignUmbrella([1, 1, 0, 1, 1]) == [
+        "Alice",
+        "Bob",
+        "None",
+        "Alice",
+        "Bob",
+    ]
+    assert s.assignUmbrella([0, 1, 0, 1]) == ["None", "Bob", "None", "Bob"]
+
+
+def test_min_steps_to_target_cell():
+    s = load("13-contests/4135-minimum-steps-to-target-cell.py")
+    assert s.minStepsToTarget([[3, 12, 0], [0, 3, 8]], [1, 2]) == 4
+    assert s.minStepsToTarget([[6, 12], [3, 9]], [1, 1]) == -1
+    assert s.minStepsToTarget([[1]], [0, 0]) == 1
+
+
+def test_decrypt_the_message():
+    s = load("13-contests/4131-decrypt-the-message.py")
+    assert s.decryptMessage("abc#1") == "zab"
+    assert s.decryptMessage("az#2 bcd#27") == "yx abc"
+
+
+def test_min_set_bits_valid_integer():
+    s = load("13-contests/4119-minimum-set-bits-in-a-valid-integer.py")
+    assert s.minSetBits([6, 7, 3], 2) == 1
+    assert s.minSetBits([3, 5, 12], 1) == 2
+    assert s.minSetBits([2, 1], 2) == -1
+
+
+def test_k_step_array_simulation():
+    s = load("13-contests/4134-k-step-array-simulation.py")
+    assert s.simulateArray([3, 1, 2, 4, 2], 1) == [3, 0, 2, 5, 2]
+    assert s.simulateArray([1, 1, 2, 2], 2) == [-1, -1, 2, 2]
+
+
+def test_count_magical_substring_pairs_i():
+    s = load("13-contests/4090-count-magical-substring-pairs-i.py")
+    assert s.countMagicalPairs("aba") == 2
+    assert s.countMagicalPairs("kkk") == 4
+    assert s.countMagicalPairs("abcac") == 7
+
+
+def test_count_magical_substring_pairs_ii():
+    s = load("13-contests/4091-count-magical-substring-pairs-ii.py")
+    assert s.countMagicalPairs("aba") == 2
+    assert s.countMagicalPairs("kkk") == 4
+    assert s.countMagicalPairs("abcac") == 7
+
+
+def test_maximize_sum_after_at_most_k_digit_rearrangements():
+    s = load(
+        "13-contests/4093-maximize-sum-after-at-most-k-digit-rearrangements.py"
+    )
+    assert s.maximizeSum([123, 45], 1) == 366
+    assert s.maximizeSum([102, 90, 14], 2) == 341
+
+
+def test_count_frequency_staircase_ii():
+    s = load("13-contests/4095-count-frequency-staircase-subarrays-ii.py")
+    assert s.countStaircase([5, 8, 8, 2, 2, 2]) == 9
+    assert s.countStaircase([6, 6, 9, 9]) == 5
+    assert s.countStaircase([2, 3, 4, 4, 3, 4]) == 8
+
+
+def test_minimum_value_of_merged_integers():
+    s = load("13-contests/4097-minimum-value-of-merged-integers.py")
+    assert s.minMergedInteger([23, 55, 42, 21]) == 2355
+    assert s.minMergedInteger([34, 7, 11, 11]) == 347
+    assert s.minMergedInteger([9, 20]) == 920
+
+
+def test_minimum_operations_to_sort_with_locked_indices():
+    s = load("13-contests/4099-minimum-operations-to-sort-with-locked-indices.py")
+    assert s.minOperations([2, 1, 3, 4], [0, 1, 0, 1], 1) == 2
+    assert s.minOperations([3, 1, 2], [1, 0, 1], 2) == 4
+    assert s.minOperations([2, 3, 1], [1, 0, 0], 0) == -1
+
+
+def test_earliest_signal_activation_times():
+    s = load("13-contests/4122-earliest-signal-activation-times.py")
+    assert s.earliestActivationTimes(3, [[0, 1, 1], [0, 2, 1]], [1, 1, 2]) == [
+        0,
+        1,
+        -1,
+    ]
+    assert s.earliestActivationTimes(
+        4, [[0, 1, 1], [0, 2, 1], [1, 3, 2], [2, 3, 2]], [3, 1, 1, 2]
+    ) == [0, 1, 1, 3]
+    assert s.earliestActivationTimes(
+        4, [[0, 1, 2], [1, 2, 3], [0, 2, 5], [2, 3, 1]], [3, 1, 2, 1]
+    ) == [0, 2, 5, 6]
+
+
+def test_min_cost_even_xor_parity():
+    s = load("13-contests/4100-minimum-cost-path-with-even-xor-parity.py")
+    assert s.minActivationCost(
+        [[0, 1, 4], [0, 2, 6], [0, 3, 3], [3, 4, 5]], [3, 1, 7, 1, 3]
+    ) == 7
+    assert s.minActivationCost([[0, 1, 5], [1, 2, 10]], [1, 7, 3]) == 5
+    assert s.minActivationCost([[0, 1, 5], [0, 2, 7], [0, 3, 9]], [1, 3, 5, 9]) == -1
+
+
+def test_count_dominant_elements():
+    s = load("13-contests/4120-count-dominant-elements.py")
+    assert s.countDominantElements([1, 10, 2]) == 1
+    assert s.countDominantElements([6, 4, 2]) == 2
+    assert s.countDominantElements([7]) == 1
+
+
+def test_find_the_mirror_exception():
+    s = load("13-contests/4125-find-the-mirror-exception.py")
+    assert s.findMirrorException([19, 18, 18, 18, 91]) == 18
+    assert s.findMirrorException([7]) == -1
+
+
+def test_count_valid_k_distance_strings():
+    s = load("13-contests/4126-count-valid-k-distance-strings.py")
+    assert s.countValidStrings(3, 1) == 16250
+    assert s.countValidStrings(3, 2) == 16900
+
+
+def test_min_range_after_sum_ops():
+    s = load("13-contests/4117-minimum-range-after-sum-operations.py")
+    assert s.minRange(9, 2, 5) == 5
+    assert s.minRange(5, 7, 6) == 2
+    assert s.minRange(3, 3, 3) == 0
+
+
+def test_min_cost_make_equal():
+    s = load("13-contests/4121-minimum-cost-to-make-all-array-elements-equal.py")
+    assert s.minCost([1, 2, 3]) == 4
+    assert s.minCost([3, 3, 3, 6, 3, 3]) == 9
+    assert s.minCost([3, 4, 4, 5, 4, 4, 3]) == 20
+
+
+def test_min_cost_delete_array():
+    s = load("13-contests/4123-minimum-cost-to-delete-array.py")
+    assert s.minCost([2, -7, 3, -5]) == -7
+    assert s.minCost([4, 0, -5, 2]) == 1
+    assert s.minCost([7, -8, 1]) == 8
+
+
+def test_max_billboard_revenue():
+    s = load("13-contests/4127-maximum-billboard-revenue.py")
+    assert s.maxRevenue([1, 5, 9], [2, 3, 4], 4, 2) == 10
+    assert s.maxRevenue([1, 3, 5], [2, 6, 3], 2, 2) == 12
+    assert s.maxRevenue([1, 3, 5], [2, 3, 2], 2, 2) == 7
+
+
+def test_weighted_range_sum_queries():
+    s = load("13-contests/4128-weighted-range-sum-queries.py")
+    assert s.rangeWeightedSum(
+        [1, 2, 3, 4, 5], [[2, 0, 2], [1, 2, 6], [2, 1, 3], [2, 3, 4]]
+    ) == [14, 26, 14]
+    assert s.rangeWeightedSum([10, 20], [[1, 0, 5], [1, 1, 15]]) == []
+
+
+def test_time_needed_to_receive_candy():
+    s = load("13-contests/4130-time-needed-to-receive-candy.py")
+    assert s.candyDistribution(9, 15) == 5
+    assert s.candyDistribution(6, 16) == 5
+    assert s.candyDistribution(7, 3) == 0
+
+
+def test_valid_prefix_sum_rearrangement():
+    s = load("13-contests/4132-valid-prefix-sum-rearrangement.py")
+    assert s.rearrangeArray([3, 1, 4, 2], 5) == [1, 2, 3, 4]
+    assert s.rearrangeArray([1, 2, 3], 6) == []
+
+
+def test_longest_mirror_subsequence():
+    s = load("13-contests/4133-longest-mirror-subsequence.py")
+    assert s.longestMirrorSubsequence([4, -5, 9, 2, 3, -4]) == 5
+    assert s.longestMirrorSubsequence([1, 2, 1, 2]) == 4
+    assert s.longestMirrorSubsequence([1, 2, 3]) == 1
+
+
+def test_min_ops_array_palindromic():
+    s = load("13-contests/4136-minimum-operations-to-make-array-palindromic.py")
+    assert s.minOperations([1, 2, 3, 3, 1, 4]) == 2
+    assert s.minOperations([1, 2, 3, 4, 5]) == 2
+    assert s.minOperations([3, 4, 3]) == 0
+
+
+def test_sort_prefix_reversals_ii():
+    s = load("13-contests/4137-sort-array-using-prefix-reversals-ii.py")
+    assert s.sortArray([3, 2, 0, 1], [2, 3, 4], [2, 3, 7]) == 9
+    assert s.sortArray([2, 1, 0], [2, 1], [5, 8]) == -1
+    assert s.sortArray([0, 1, 3, 2], [2, 3, 4], [1, 1, 9]) == 12
+
+
+def test_prime_diff_subsequence_i():
+    s = load("13-contests/4139-longest-subsequence-with-prime-differences-i.py")
+    assert s.longestGoodSubsequence([5, 20, 11]) == 2
+    assert s.longestGoodSubsequence([12, 5, 10, 13, 15, 6]) == 3
+
+
+def test_count_pairs_digit_sum_gap():
+    s = load("13-contests/4140-count-pairs-with-equal-digit-sum-and-index-gap.py")
+    assert s.countPairs([12, 21, 30, 3], 1) == 6
+    assert s.countPairs([13, 23, 5, 31], 2) == 1
+    assert s.countPairs([5], 1) == 0
+
+
+def test_prime_diff_subsequence_ii():
+    s = load("13-contests/4141-longest-subsequence-with-prime-differences-ii.py")
+    assert s.longestGoodSubsequence([1, 4, 6, 10]) == 3
+    assert s.longestGoodSubsequence([1, 4, 10, 9, 6]) == 4
+
+
+def test_smallest_balanced_split_queries():
+    s = load("13-contests/4142-smallest-balanced-split-queries.py")
+    assert s.balancedSplits("abcba", ["ac", "aa", "bb", "yz"]) == [-1, 0, 1, 0]
+    assert s.balancedSplits("aabbc", ["ac", "ab", "cc", "dz"]) == [2, 1, -1, 0]
+    assert s.balancedSplits("ab", ["ab", "aa", "yz"]) == [0, -1, 0]
