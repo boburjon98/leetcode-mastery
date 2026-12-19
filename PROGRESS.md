@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-19 | 3621 | Number of Integers With Popcount-Depth Equal to K I | Contests | Accepted | Python3; binary digit DP depth; bilingual |
 | 2026-12-19 | 3625 | Count Number of Trapezoids II | Contests | Accepted | Python3; parallel segments - parallelograms; bilingual |
 | 2026-12-19 | 3630 | Partition Array for Maximum XOR and AND | Contests | Accepted | Python3; subset AND + XOR basis; bilingual |
 | 2026-12-19 | 3636 | Threshold Majority Queries | Contests | Accepted | Python3; Mo + freq masks; bilingual |
@@ -88,6 +89,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3836 | Maximum Score Using Exactly K Pairs | Contests | Accepted | Python3; pair DP prefixes; bilingual |
 | 2026-12-19 | 3842 | Toggle Light Bulbs | Contests | Accepted | Python3; bulb toggle scan; bilingual |
 | 2026-12-17 | 3845 | Maximum Subarray XOR with Bounded Range | Contests | Accepted | Python3; window + XOR trie; bilingual |
+| 2026-12-19 | 3848 | Check Digitorial Permutation | Contests | Accepted | Python3; digit factorial sum; bilingual |
 | 2026-12-17 | 3866 | First Unique Even Element | Contests | Accepted | Python3; Counter scan; bilingual |
 | 2026-12-19 | 3868 | Minimum Cost to Equalize Arrays Using Swaps | Contests | Accepted | Python3; half-count swaps; bilingual |
 | 2026-12-17 | 3869 | Count Fancy Numbers in a Range | Contests | Accepted | Python3; digit DP fancy; bilingual |
@@ -253,6 +255,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4105 | Repeated String Match II | Contests | Accepted | Python3; periodic check; bilingual |
 | 2026-12-16 | 4107 | Count Valid Suffix Sorts I | Contests | Accepted | Python3; LCP + descent; bilingual |
 | 2026-12-16 | 4109 | Count Valid Suffix Sorts II | Contests | Accepted | Python3; Z + window; bilingual |
+| 2026-12-19 | 4111 | Count Consistent Subarrays I | Contests | Accepted | Python3; running AND and min; bilingual |
 | 2026-12-16 | 4113 | Game of Divisible Sums | Contests | Accepted | Python3; game DP; bilingual |
 | 2026-12-16 | 4114 | Count Consistent Subarrays II | Contests | Accepted | Python3; mono stack; bilingual |
 | 2026-12-17 | 4116 | Assign Umbrella on Rainy Days | Contests | Accepted | Python3; Alice/Bob simulate; bilingual |

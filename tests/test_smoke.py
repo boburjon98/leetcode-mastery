@@ -176,6 +176,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_number_of_integers_with_popcount_depth_equal_to_k_i():
+    s = load("13-contests/3621-number-of-integers-with-popcount-depth-equal-to-k-i.py")
+    assert s.popcountDepth(4, 1) == 2
+    assert s.popcountDepth(7, 2) == 3
+
+
 def test_count_number_of_trapezoids_ii():
     s = load("13-contests/3625-count-number-of-trapezoids-ii.py")
     assert s.countTrapezoids([[-3, 2], [3, 0], [2, 3], [3, 2], [2, -3]]) == 2
@@ -530,6 +536,12 @@ def test_maximum_subarray_xor_with_bounded_range():
     s = load("13-contests/3845-maximum-subarray-xor-with-bounded-range.py")
     assert s.maxXor([5, 4, 5, 6], 2) == 7
     assert s.maxXor([5, 4, 5, 6], 1) == 6
+
+
+def test_check_digitorial_permutation():
+    s = load("13-contests/3848-check-digitorial-permutation.py")
+    assert s.isDigitorialPermutation(145) is True
+    assert s.isDigitorialPermutation(10) is False
 
 
 def test_first_unique_even_element():
@@ -1730,6 +1742,13 @@ def test_count_valid_suffix_sorts_ii():
     s = load("13-contests/4109-count-valid-suffix-sorts-ii.py")
     assert s.countSuffix([2, 2, 3], [2, 2, 3, 2, 1, 3, 2, 2]) == [1, 1, 0, 0, 0, 1]
     assert s.countSuffix([5, 6, 5], [5, 6, 5, 5, 6, 5]) == [2, 1, 0, 2]
+
+
+def test_count_consistent_subarrays_i():
+    s = load("13-contests/4111-count-consistent-subarrays-i.py")
+    assert s.countConsistent([5, 3, 1, 2]) == 6
+    assert s.countConsistent([1, 1, 1]) == 6
+    assert s.countConsistent([0]) == 1
 
 
 def test_game_of_divisible_sums():
