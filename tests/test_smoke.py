@@ -163,6 +163,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximum_xor_of_subsequences():
+    s = load("13-contests/3681-maximum-xor-of-subsequences.py")
+    assert s.maxXorSubsequences([1, 2, 3]) == 3
+    assert s.maxXorSubsequences([5, 2]) == 7
+
+
 def test_number_of_zigzag_arrays_i():
     s = load("13-contests/3699-number-of-zigzag-arrays-i.py")
     assert s.zigZagArrays(3, 4, 5) == 2
@@ -911,6 +917,15 @@ def test_find_all_numbers_disappeared_in_an_array_ii():
     ]
     assert s.findDisappearedNumbers([1, 1], 5, 7) == [[5, 7]]
     assert s.findDisappearedNumbers([2, 3, 5], 2, 3) == []
+
+
+def test_longest_subarray_with_at_most_k_distinct_prime_factors():
+    s = load(
+        "13-contests/4032-longest-subarray-with-at-most-k-distinct-prime-factors.py"
+    )
+    assert s.longestSubarray([7, 6, 10, 12, 11], 3) == 3
+    assert s.longestSubarray([4, 6, 9, 18], 4) == 4
+    assert s.longestSubarray([6, 10, 15], 2) == 1
 
 
 def test_valid_k_unique_subarrays_i():

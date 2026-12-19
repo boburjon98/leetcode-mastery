@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
 | 2026-12-19 | 3699 | Number of ZigZag Arrays I | Contests | Accepted | Python3; zigzag prefix DP; bilingual |
 | 2026-12-19 | 3704 | Count No-Zero Pairs That Sum to N | Contests | Accepted | Python3; digit DP carry ends; bilingual |
 | 2026-12-19 | 3710 | Maximum Partition Factor | Contests | Accepted | Python3; BS + bipartite; bilingual |
@@ -161,6 +162,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 4027 | Elevator Requests III | Contests | Accepted | Python3; bitmask elevator DP; bilingual |
 | 2026-12-17 | 4030 | Check ASCII Palindromic | Contests | Accepted | Python3; 8-bit ASCII pal; bilingual |
 | 2026-12-18 | 4031 | Find All Numbers Disappeared in an Array II | Contests | Accepted | Python3; missing range scan; bilingual |
+| 2026-12-19 | 4032 | Longest Subarray With at Most K Distinct Prime Factors | Contests | Accepted | Python3; prime-factor window; bilingual |
 | 2026-12-17 | 4033 | Valid K-Unique Subarrays I | Contests | Accepted | Python3; Mo's even freqs; bilingual |
 | 2026-12-19 | 4035 | Maximum Valid Split Positions I | Contests | Accepted | Python3; gcd split + delete; bilingual |
 | 2026-12-17 | 4036 | Lexicographically Largest String After Pair Transformations | Contests | Accepted | Python3; greedy binary decomp; bilingual |
