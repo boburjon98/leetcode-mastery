@@ -38,6 +38,7 @@ Update after each LeetCode submit.
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
 | 2026-12-19 | 3704 | Count No-Zero Pairs That Sum to N | Contests | Accepted | Python3; digit DP carry ends; bilingual |
+| 2026-12-19 | 3710 | Maximum Partition Factor | Contests | Accepted | Python3; BS + bipartite; bilingual |
 | 2026-12-19 | 3715 | Sum of Perfect Square Ancestors | Contests | Accepted | Python3; square-free kernel DFS; bilingual |
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
 | 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
@@ -93,6 +94,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3912 | Valid Elements in an Array | Contests | Accepted | Python3; prefix/suffix max; bilingual |
 | 2026-12-16 | 3920 | Maximize Fixed Points After Deletions | Contests | Accepted | Python3; sort + LIS; bilingual |
 | 2026-12-18 | 3922 | Minimum Flips to Make Binary String Coherent | Contests | Accepted | Python3; coherent shapes; bilingual |
+| 2026-12-19 | 3923 | Minimum Generations to Target Point | Contests | Accepted | Python3; midpoint generations; bilingual |
 | 2026-12-17 | 3924 | Minimum Threshold Path With Limited Heavy Edges | Contests | Accepted | Python3; BS + 0-1 BFS; bilingual |
 | 2026-12-18 | 3926 | Count Valid Word Occurrences | Contests | Accepted | Python3; joiner-hyphen tokenize; bilingual |
 | 2026-12-18 | 3927 | Minimize Array Sum Using Divisible Replacements | Contests | Accepted | Python3; min present divisor; bilingual |
@@ -125,6 +127,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3979 | Maximum Valid Pair Sum | Contests | Accepted | Python3; prefix max gap k; bilingual |
 | 2026-12-17 | 3980 | Minimum Operations to Transform Binary String | Contests | Accepted | Python3; 0→1 / 11→00 greedy; bilingual |
 | 2026-12-18 | 3981 | Count Distinct Ways to Form Target from Two Strings | Contests | Accepted | Python3; interleave DP prefixes; bilingual |
+| 2026-12-19 | 3982 | Sum of Integers with Maximum Digit Range | Contests | Accepted | Python3; max digit range sum; bilingual |
 | 2026-12-17 | 3983 | Subsequence After One Replacement | Contests | Accepted | Python3; L/R match gap; bilingual |
 | 2026-12-17 | 3984 | Divisible Game | Contests | Accepted | Python3; k-Kadane ±nums; bilingual |
 | 2026-12-16 | 3985 | Palindromic Subarray Sum | Contests | Accepted | Python3; Manacher + prefix; bilingual |

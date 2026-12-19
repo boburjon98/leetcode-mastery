@@ -170,6 +170,13 @@ def test_count_no_zero_pairs_that_sum_to_n():
     assert s.countNoZeroPairs(11) == 8
 
 
+def test_maximum_partition_factor():
+    s = load("13-contests/3710-maximum-partition-factor.py")
+    assert s.maxPartitionFactor([[0, 0], [0, 2], [2, 0], [2, 2]]) == 4
+    assert s.maxPartitionFactor([[0, 0], [0, 1], [10, 0]]) == 11
+    assert s.maxPartitionFactor([[0, 0], [1, 1]]) == 0
+
+
 def test_sum_of_perfect_square_ancestors():
     s = load("13-contests/3715-sum-of-perfect-square-ancestors.py")
     assert s.sumOfAncestors(3, [[0, 1], [1, 2]], [2, 8, 2]) == 3
@@ -576,6 +583,14 @@ def test_maximize_fixed_points_after_deletions():
     assert s.maxFixedPoints([1, 0, 1, 2]) == 3
 
 
+def test_minimum_generations_to_target_point():
+    s = load("13-contests/3923-minimum-generations-to-target-point.py")
+    assert s.minGenerations([[0, 0, 0], [6, 6, 6]], [3, 3, 3]) == 1
+    assert s.minGenerations([[0, 0, 0], [5, 5, 5]], [1, 1, 1]) == 2
+    assert s.minGenerations([[0, 0, 0], [2, 2, 2], [3, 3, 3]], [2, 2, 2]) == 0
+    assert s.minGenerations([[1, 2, 3]], [5, 5, 5]) == -1
+
+
 def test_minimum_threshold_path_with_limited_heavy_edges():
     s = load(
         "13-contests/3924-minimum-threshold-path-with-limited-heavy-edges.py"
@@ -791,6 +806,12 @@ def test_count_distinct_ways_to_form_target_from_two_strings():
     assert s.interleaveCharacters("cd", "cd", "ccd") == 4
     assert s.interleaveCharacters("xy", "xy", "xyxy") == 2
     assert s.interleaveCharacters("ab", "cde", "ace") == 1
+
+
+def test_sum_of_integers_with_maximum_digit_range():
+    s = load("13-contests/3982-sum-of-integers-with-maximum-digit-range.py")
+    assert s.maxDigitRange([5724, 111, 350]) == 6074
+    assert s.maxDigitRange([90, 900]) == 990
 
 
 def test_subsequence_after_one_replacement():
