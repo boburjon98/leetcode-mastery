@@ -40,6 +40,8 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
 | 2026-12-19 | 3677 | Count Binary Palindromic Numbers | Contests | Accepted | Python3; binary palindrome count; bilingual |
 | 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
+| 2026-12-19 | 3691 | Maximum Total Subarray Value II | Contests | Accepted | Python3; sparse table top-k; bilingual |
+| 2026-12-19 | 3697 | Compute Decimal Representation | Contests | Accepted | Python3; nonzero place parts; bilingual |
 | 2026-12-19 | 3699 | Number of ZigZag Arrays I | Contests | Accepted | Python3; zigzag prefix DP; bilingual |
 | 2026-12-19 | 3704 | Count No-Zero Pairs That Sum to N | Contests | Accepted | Python3; digit DP carry ends; bilingual |
 | 2026-12-19 | 3707 | Equal Score Substrings | Contests | Accepted | Python3; prefix half score; bilingual |
@@ -81,6 +83,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3871 | Count Commas in Range II | Contests | Accepted | Python3; commas by digit length; bilingual |
 | 2026-12-19 | 3872 | Longest Arithmetic Sequence After Changing At Most One Element | Contests | Accepted | Python3; arith run repair; bilingual |
 | 2026-12-19 | 3861 | Minimum Capacity Box | Contests | Accepted | Python3; min fitting box; bilingual |
+| 2026-12-19 | 3862 | Find the Smallest Balanced Index | Contests | Accepted | Python3; capped suffix product; bilingual |
 | 2026-12-19 | 3863 | Minimum Operations to Sort a String | Contests | Accepted | Python3; substring sort cases; bilingual |
 | 2026-12-18 | 3864 | Minimum Cost to Partition a Binary String | Contests | Accepted | Python3; equal-split DP; bilingual |
 | 2026-12-18 | 3873 | Maximum Points Activated with One Addition | Contests | Accepted | Python3; UF x/y components; bilingual |

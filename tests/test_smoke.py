@@ -189,6 +189,19 @@ def test_maximum_xor_of_subsequences():
     assert s.maxXorSubsequences([5, 2]) == 7
 
 
+def test_maximum_total_subarray_value_ii():
+    s = load("13-contests/3691-maximum-total-subarray-value-ii.py")
+    assert s.maxTotalValue([1, 3, 2], 2) == 4
+    assert s.maxTotalValue([4, 2, 5, 1], 3) == 12
+
+
+def test_compute_decimal_representation():
+    s = load("13-contests/3697-compute-decimal-representation.py")
+    assert s.decimalRepresentation(537) == [500, 30, 7]
+    assert s.decimalRepresentation(102) == [100, 2]
+    assert s.decimalRepresentation(6) == [6]
+
+
 def test_number_of_zigzag_arrays_i():
     s = load("13-contests/3699-number-of-zigzag-arrays-i.py")
     assert s.zigZagArrays(3, 4, 5) == 2
@@ -478,6 +491,13 @@ def test_minimum_capacity_box():
     assert s.minimumIndex([1, 5, 3, 7], 3) == 2
     assert s.minimumIndex([3, 5, 4, 3], 2) == 0
     assert s.minimumIndex([4], 5) == -1
+
+
+def test_find_the_smallest_balanced_index():
+    s = load("13-contests/3862-find-the-smallest-balanced-index.py")
+    assert s.smallestBalancedIndex([2, 1, 2]) == 1
+    assert s.smallestBalancedIndex([2, 8, 2, 2, 5]) == 2
+    assert s.smallestBalancedIndex([1]) == -1
 
 
 def test_minimum_operations_to_sort_a_string():
