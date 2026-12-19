@@ -205,6 +205,12 @@ def test_count_distinct_subarrays_divisible_by_k_in_sorted_array():
     assert s.numGoodSubarrays([2, 2, 2, 2, 2, 2], 6) == 2
 
 
+def test_maximize_expression_of_three_elements():
+    s = load("13-contests/3745-maximize-expression-of-three-elements.py")
+    assert s.maximizeExpressionOfThree([1, 4, 2, 5]) == 8
+    assert s.maximizeExpressionOfThree([-2, 0, 5, -2, 4]) == 11
+
+
 def test_count_stable_subarrays():
     s = load("13-contests/3748-count-stable-subarrays.py")
     assert s.countStableSubarrays([3, 1, 2], [[0, 1], [1, 2], [0, 2]]) == [2, 3, 4]
@@ -1109,6 +1115,13 @@ def test_elevator_requests_ii():
     assert s.elevatorRequests(10, 5, [0, 2, 9]) == 22
 
 
+def test_elevator_requests_iii():
+    s = load("13-contests/4027-elevator-requests-iii.py")
+    assert s.elevatorRequests(9, 0, [[0, 8], [6, 5]]) == 9
+    assert s.elevatorRequests(8, 5, [[1, 7], [7, 3]]) == 7
+    assert s.elevatorRequests(7, 3, [[0, 5], [0, 1], [6, 3]]) == 8
+
+
 def test_nearest_available_drone():
     s = load("13-contests/4024-nearest-available-drone.py")
     assert s.nearestDrone([[0, 0, 8], [2, 2, 9]], [3, 4]) == 1
@@ -1251,6 +1264,13 @@ def test_maximum_equal_adjacent_pairs_after_at_most_one_replacement():
     assert s.maxEqualAdjacentPairs([1, 2, 3, 2]) == 2
     assert s.maxEqualAdjacentPairs([1, 2, 1, 2, 1]) == 4
     assert s.maxEqualAdjacentPairs([1, 1, 1]) == 2
+
+
+def test_minimum_rotations_to_dial_a_number_ii():
+    s = load("13-contests/4071-minimum-rotations-to-dial-a-number-ii.py")
+    assert s.minRotations(4, "1502") == 9
+    assert s.minRotations(4, "2916") == 12
+    assert s.minRotations(4, "4219") == 6
 
 
 def test_max_alternating_sum_one_deletion():

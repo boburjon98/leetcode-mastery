@@ -43,6 +43,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
 | 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
 | 2026-12-19 | 3729 | Count Distinct Subarrays Divisible by K in Sorted Array | Contests | Accepted | Python3; prefix mod + run dedup; bilingual |
+| 2026-12-19 | 3745 | Maximize Expression of Three Elements | Contests | Accepted | Python3; two max minus min; bilingual |
 | 2026-12-19 | 3748 | Count Stable Subarrays | Contests | Accepted | Python3; offline Fenwick runs; bilingual |
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
 | 2026-12-19 | 3757 | Number of Effective Subsequences | Contests | Accepted | Python3; SOS + inclusion; bilingual |
@@ -153,6 +154,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4023 | Elevator Requests II | Contests | Accepted | Python3; interval DP; bilingual |
 | 2026-12-18 | 4024 | Nearest Available Drone | Contests | Accepted | Python3; Manhattan scan; bilingual |
 | 2026-12-18 | 4026 | Maximum Gap Between Stations | Contests | Accepted | Python3; L/R subsequence bounds; bilingual |
+| 2026-12-19 | 4027 | Elevator Requests III | Contests | Accepted | Python3; bitmask elevator DP; bilingual |
 | 2026-12-17 | 4030 | Check ASCII Palindromic | Contests | Accepted | Python3; 8-bit ASCII pal; bilingual |
 | 2026-12-18 | 4031 | Find All Numbers Disappeared in an Array II | Contests | Accepted | Python3; missing range scan; bilingual |
 | 2026-12-17 | 4033 | Valid K-Unique Subarrays I | Contests | Accepted | Python3; Mo's even freqs; bilingual |
@@ -182,6 +184,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 4066 | Maximum Equal Adjacent Pairs After at Most One Replacement | Contests | Accepted | Python3; adj pair gain; bilingual |
 | 2026-12-16 | 4067 | Longest Subarray With Restricted Pair Sums | Contests | Accepted | Python3; freq window; bilingual |
 | 2026-12-17 | 4068 | Maximize Meeting Earnings with Idle Gaps | Contests | Accepted | Python3; DP + bisect idle; bilingual |
+| 2026-12-19 | 4071 | Minimum Rotations to Dial a Number II | Contests | Accepted | Python3; suffix reverse dial; bilingual |
 | 2026-12-16 | 4072 | Maximum Alternating Subarray Sum With One Deletion | Contests | Accepted | Python3; sign DP; bilingual |
 | 2026-12-18 | 4073 | Count Good Strings | Contests | Accepted | Python3; matrix fib; bilingual |
 | 2026-12-16 | 4074 | Maximum Product Pair With Target Sum | Contests | Accepted | Python3; pair scan; bilingual |
