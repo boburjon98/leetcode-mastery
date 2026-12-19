@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-19 | 3630 | Partition Array for Maximum XOR and AND | Contests | Accepted | Python3; subset AND + XOR basis; bilingual |
 | 2026-12-19 | 3636 | Threshold Majority Queries | Contests | Accepted | Python3; Mo + freq masks; bilingual |
 | 2026-12-19 | 3646 | Next Special Palindrome Number | Contests | Accepted | Python3; precompute special pals; bilingual |
 | 2026-12-19 | 3651 | Minimum Cost Path with Teleportations | Contests | Accepted | Python3; layered teleport DP; bilingual |
@@ -96,6 +97,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3873 | Maximum Points Activated with One Addition | Contests | Accepted | Python3; UF x/y components; bilingual |
 | 2026-12-19 | 3877 | Minimum Removals to Achieve Target XOR | Contests | Accepted | Python3; MITM subset xor; bilingual |
 | 2026-12-18 | 3852 | Smallest Pair With Different Frequencies | Contests | Accepted | Python3; freq pair scan; bilingual |
+| 2026-12-19 | 3853 | Merge Close Characters | Contests | Accepted | Python3; leftmost close merge; bilingual |
 | 2026-12-19 | 3854 | Minimum Operations to Make Array Parity Alternating | Contests | Accepted | Python3; parity plans + range; bilingual |
 | 2026-12-17 | 3850 | Count Sequences to K | Contests | Accepted | Python3; MITM exponent DP; bilingual |
 | 2026-12-17 | 3855 | Sum of K-Digit Numbers in a Range | Contests | Accepted | Python3; geo series modpow; bilingual |

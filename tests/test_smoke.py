@@ -170,6 +170,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_partition_array_for_maximum_xor_and_and():
+    s = load("13-contests/3630-partition-array-for-maximum-xor-and-and.py")
+    assert s.maximizeXorAndXor([2, 3]) == 5
+    assert s.maximizeXorAndXor([1, 3, 2]) == 6
+    assert s.maximizeXorAndXor([2, 3, 6, 7]) == 15
+
+
 def test_threshold_majority_queries():
     s = load("13-contests/3636-threshold-majority-queries.py")
     assert s.subarrayMajority([1, 1, 2, 2, 1, 1], [[0, 5, 4], [0, 3, 3], [2, 3, 2]]) == [1, -1, 2]
@@ -574,6 +581,13 @@ def test_smallest_pair_with_different_frequencies():
     assert s.minDistinctFreqPair([1, 1, 2, 2, 3, 4]) == [1, 3]
     assert s.minDistinctFreqPair([1, 5]) == [-1, -1]
     assert s.minDistinctFreqPair([7]) == [-1, -1]
+
+
+def test_merge_close_characters():
+    s = load("13-contests/3853-merge-close-characters.py")
+    assert s.mergeCharacters("abca", 3) == "abc"
+    assert s.mergeCharacters("aabca", 2) == "abca"
+    assert s.mergeCharacters("yybyzybz", 2) == "ybzybz"
 
 
 def test_minimum_operations_to_make_array_parity_alternating():
