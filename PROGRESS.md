@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-19 | 3646 | Next Special Palindrome Number | Contests | Accepted | Python3; precompute special pals; bilingual |
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
 | 2026-12-19 | 3677 | Count Binary Palindromic Numbers | Contests | Accepted | Python3; binary palindrome count; bilingual |
 | 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
@@ -106,6 +107,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3897 | Maximum Value of Concatenated Binary Segments | Contests | Accepted | Python3; denser-1s sort; bilingual |
 | 2026-12-19 | 3900 | Longest Balanced Substring After One Swap | Contests | Accepted | Python3; prefix balance caps; bilingual |
 | 2026-12-17 | 3901 | Good Subsequence Queries | Contests | Accepted | Python3; GCD segtree queries; bilingual |
+| 2026-12-19 | 3905 | Multi Source Flood Fill | Contests | Accepted | Python3; multi-source BFS max color; bilingual |
 | 2026-12-18 | 3906 | Count Good Integers on a Grid Path | Contests | Accepted | Python3; digit DP grid path; bilingual |
 | 2026-12-18 | 3908 | Valid Digit Number | Contests | Accepted | Python3; digit presence; bilingual |
 | 2026-12-18 | 3909 | Compare Sums of Bitonic Parts | Contests | Accepted | Python3; peak + side sums; bilingual |

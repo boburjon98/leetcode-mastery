@@ -170,6 +170,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_next_special_palindrome_number():
+    s = load("13-contests/3646-next-special-palindrome-number.py")
+    assert s.specialPalindrome(2) == 22
+    assert s.specialPalindrome(33) == 212
+    assert s.specialPalindrome(0) == 1
+
+
 def test_sum_of_beautiful_subsequences():
     s = load("13-contests/3671-sum-of-beautiful-subsequences.py")
     assert s.totalBeauty([1, 2, 3]) == 10
@@ -651,6 +658,13 @@ def test_good_subsequence_queries():
     assert s.countGoodSubseq([4, 8, 12, 16], 2, [[0, 3], [2, 6]]) == 1
     assert s.countGoodSubseq([4, 5, 7, 8], 3, [[0, 6], [1, 9], [2, 3]]) == 2
     assert s.countGoodSubseq([5, 7, 9], 2, [[1, 4], [2, 8]]) == 0
+
+
+def test_multi_source_flood_fill():
+    s = load("13-contests/3905-multi-source-flood-fill.py")
+    assert s.colorGrid(3, 3, [[0, 0, 1], [2, 2, 2]]) == [[1, 1, 2], [1, 2, 2], [2, 2, 2]]
+    assert s.colorGrid(3, 3, [[0, 1, 3], [1, 1, 5]]) == [[3, 3, 3], [5, 5, 5], [5, 5, 5]]
+    assert s.colorGrid(2, 2, [[1, 1, 5]]) == [[5, 5], [5, 5]]
 
 
 def test_compare_sums_of_bitonic_parts():
