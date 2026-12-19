@@ -444,6 +444,13 @@ def test_minimum_absolute_difference_between_two_values():
     assert s.minAbsoluteDifference([1, 0, 1, 0]) == -1
 
 
+def test_direction_assignments_with_exactly_k_visible_people():
+    s = load("13-contests/3881-direction-assignments-with-exactly-k-visible-people.py")
+    assert s.countVisiblePeople(3, 1, 0) == 2
+    assert s.countVisiblePeople(3, 2, 1) == 4
+    assert s.countVisiblePeople(1, 0, 0) == 2
+
+
 def test_count_non_decreasing_arrays_with_given_digit_sums():
     s = load(
         "13-contests/3883-count-non-decreasing-arrays-with-given-digit-sums.py"
@@ -451,6 +458,12 @@ def test_count_non_decreasing_arrays_with_given_digit_sums():
     assert s.countArrays([25, 1]) == 6
     assert s.countArrays([1]) == 4
     assert s.countArrays([2, 49, 23]) == 0
+
+
+def test_incremental_even_weighted_cycle_queries():
+    s = load("13-contests/3887-incremental-even-weighted-cycle-queries.py")
+    assert s.numberOfEdgesAdded(3, [[0, 1, 1], [1, 2, 1], [0, 2, 1]]) == 2
+    assert s.numberOfEdgesAdded(3, [[0, 1, 1], [1, 2, 1], [0, 2, 0]]) == 3
 
 
 def test_integers_with_multiple_sum_of_two_cubes():

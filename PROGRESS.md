@@ -76,7 +76,9 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3859 | Count Subarrays With K Distinct Integers | Contests | Accepted | Python3; two-window freq; bilingual |
 | 2026-12-17 | 3878 | Count Good Subarrays | Contests | Accepted | Python3; OR segment DP; bilingual |
 | 2026-12-17 | 3880 | Minimum Absolute Difference Between Two Values | Contests | Accepted | Python3; 1/2 index gaps; bilingual |
+| 2026-12-19 | 3881 | Direction Assignments with Exactly K Visible People | Contests | Accepted | Python3; left/right combinations; bilingual |
 | 2026-12-17 | 3883 | Count Non Decreasing Arrays With Given Digit Sums | Contests | Accepted | Python3; digit-sum DP prefixes; bilingual |
+| 2026-12-19 | 3887 | Incremental Even-Weighted Cycle Queries | Contests | Accepted | Python3; parity union-find; bilingual |
 | 2026-12-19 | 3890 | Integers With Multiple Sum of Two Cubes | Contests | Accepted | Python3; cube pair counts; bilingual |
 | 2026-12-19 | 3891 | Minimum Increase to Maximize Special Indices | Contests | Accepted | Python3; peak cost DP; bilingual |
 | 2026-12-17 | 3892 | Minimum Operations to Achieve At Least K Peaks | Contests | Accepted | Python3; circular peak DP; bilingual |
