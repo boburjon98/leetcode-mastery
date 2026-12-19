@@ -333,6 +333,14 @@ def test_number_of_balanced_integers_in_a_range():
     assert s.countBalanced(1234, 1234) == 0
 
 
+def test_count_routes_to_climb_a_rectangular_grid():
+    s = load("13-contests/3797-count-routes-to-climb-a-rectangular-grid.py")
+    assert s.numberOfRoutes(["..", "#."], 1) == 2
+    assert s.numberOfRoutes(["..", "#."], 2) == 4
+    assert s.numberOfRoutes(["#"], 750) == 0
+    assert s.numberOfRoutes([".."], 1) == 4
+
+
 def test_largest_even_number():
     s = load("13-contests/3798-largest-even-number.py")
     assert s.largestEven("1112") == "1112"
@@ -789,6 +797,12 @@ def test_count_non_adjacent_subsets_in_a_rooted_tree():
     assert s.countValidSubsets([-1, 0, 0, 0], [2, 1, 2, 1], 3) == 2
 
 
+def test_limit_occurrences_in_sorted_array():
+    s = load("13-contests/3940-limit-occurrences-in-sorted-array.py")
+    assert s.limitOccurrences([1, 1, 1, 2, 2, 3], 2) == [1, 1, 2, 2, 3]
+    assert s.limitOccurrences([1, 2, 3], 1) == [1, 2, 3]
+
+
 def test_minimum_operations_to_sort_a_permutation():
     s = load("13-contests/3942-minimum-operations-to-sort-a-permutation.py")
     assert s.minOperations([0, 2, 1]) == 2
@@ -1046,6 +1060,13 @@ def test_maximum_value_of_an_alternating_sequence():
     assert s.maximumValue(4, 3, 5) == 12
     assert s.maximumValue(2, 4, 3) == 7
     assert s.maximumValue(1, 9, 5) == 9
+
+
+def test_minimum_adjacent_swaps_to_partition_array():
+    s = load("13-contests/3994-minimum-adjacent-swaps-to-partition-array.py")
+    assert s.minAdjacentSwaps([1, 3, 2, 4, 5, 6], 3, 4) == 1
+    assert s.minAdjacentSwaps([9, 7, 5, 3], 4, 8) == 5
+    assert s.minAdjacentSwaps([3, 7, 5, 9], 4, 8) == 0
 
 
 def test_largest_integer_with_given_digit_sum():

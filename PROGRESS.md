@@ -60,6 +60,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3785 | Minimum Swaps to Avoid Forbidden Values | Contests | Accepted | Python3; bad-count swap bound; bilingual |
 | 2026-12-18 | 3786 | Total Sum of Interaction Cost in Tree Groups | Contests | Accepted | Python3; tree edge groups; bilingual |
 | 2026-12-18 | 3791 | Number of Balanced Integers in a Range | Contests | Accepted | Python3; digit DP odd/even; bilingual |
+| 2026-12-19 | 3797 | Count Routes to Climb a Rectangular Grid | Contests | Accepted | Python3; grid route prefix DP; bilingual |
 | 2026-12-18 | 3798 | Largest Even Number | Contests | Accepted | Python3; prefix through last 2; bilingual |
 | 2026-12-18 | 3801 | Minimum Cost to Merge Sorted Lists | Contests | Accepted | Python3; bitmask merge DP; bilingual |
 | 2026-12-18 | 3803 | Count Residue Prefixes | Contests | Accepted | Python3; distinct vs len%3; bilingual |
@@ -119,6 +120,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3937 | Minimum Operations to Make Array Modulo Alternating I | Contests | Accepted | Python3; enum residues; bilingual |
 | 2026-12-19 | 3938 | Maximum Path Intersection Sum in a Grid | Contests | Accepted | Python3; row/col max subarray; bilingual |
 | 2026-12-19 | 3939 | Count Non Adjacent Subsets in a Rooted Tree | Contests | Accepted | Python3; tree residue DP; bilingual |
+| 2026-12-19 | 3940 | Limit Occurrences in Sorted Array | Contests | Accepted | Python3; sorted run cap; bilingual |
 | 2026-12-18 | 3942 | Minimum Operations to Sort a Permutation | Contests | Accepted | Python3; rotate/reverse check; bilingual |
 | 2026-12-16 | 3943 | Number of Pairs After Increment | Contests | Accepted | Python3; sqrt decomp; bilingual |
 | 2026-12-19 | 3948 | Lexicographically Maximum MEX Array | Contests | Accepted | Python3; suffix mex cuts; bilingual |
@@ -151,6 +153,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3987 | Minimum Total Cost to Process All Elements | Contests | Accepted | Python3; top-up triangle; bilingual |
 | 2026-12-16 | 3988 | Create Grid With Exactly K Paths I | Contests | Accepted | Python3; construct k≤4; bilingual |
 | 2026-12-16 | 3993 | Maximum Value of an Alternating Sequence | Contests | Accepted | Python3; O(1) formula; bilingual |
+| 2026-12-19 | 3994 | Minimum Adjacent Swaps to Partition Array | Contests | Accepted | Python3; class inversion count; bilingual |
 | 2026-12-16 | 3998 | Transform Binary String Using Subsequence Sort | Contests | Accepted | Python3; ones window; bilingual |
 | 2026-12-18 | 3999 | Minimum Number of String Groups Through Transformations | Contests | Accepted | Python3; even/odd least rot; bilingual |
 | 2026-12-17 | 4000 | Largest Integer With Given Digit Sum | Contests | Accepted | Python3; greedy MSB digits; bilingual |
