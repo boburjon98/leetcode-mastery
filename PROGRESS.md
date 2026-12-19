@@ -39,11 +39,13 @@ Update after each LeetCode submit.
 
 | 2026-12-19 | 3636 | Threshold Majority Queries | Contests | Accepted | Python3; Mo + freq masks; bilingual |
 | 2026-12-19 | 3646 | Next Special Palindrome Number | Contests | Accepted | Python3; precompute special pals; bilingual |
+| 2026-12-19 | 3651 | Minimum Cost Path with Teleportations | Contests | Accepted | Python3; layered teleport DP; bilingual |
 | 2026-12-19 | 3666 | Minimum Operations to Equalize Binary String | Contests | Accepted | Python3; zero-count BFS; bilingual |
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
 | 2026-12-19 | 3677 | Count Binary Palindromic Numbers | Contests | Accepted | Python3; binary palindrome count; bilingual |
 | 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
 | 2026-12-19 | 3691 | Maximum Total Subarray Value II | Contests | Accepted | Python3; sparse table top-k; bilingual |
+| 2026-12-19 | 3692 | Majority Frequency Characters | Contests | Accepted | Python3; frequency group size; bilingual |
 | 2026-12-19 | 3697 | Compute Decimal Representation | Contests | Accepted | Python3; nonzero place parts; bilingual |
 | 2026-12-19 | 3699 | Number of ZigZag Arrays I | Contests | Accepted | Python3; zigzag prefix DP; bilingual |
 | 2026-12-19 | 3704 | Count No-Zero Pairs That Sum to N | Contests | Accepted | Python3; digit DP carry ends; bilingual |
@@ -94,6 +96,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3873 | Maximum Points Activated with One Addition | Contests | Accepted | Python3; UF x/y components; bilingual |
 | 2026-12-19 | 3877 | Minimum Removals to Achieve Target XOR | Contests | Accepted | Python3; MITM subset xor; bilingual |
 | 2026-12-18 | 3852 | Smallest Pair With Different Frequencies | Contests | Accepted | Python3; freq pair scan; bilingual |
+| 2026-12-19 | 3854 | Minimum Operations to Make Array Parity Alternating | Contests | Accepted | Python3; parity plans + range; bilingual |
 | 2026-12-17 | 3850 | Count Sequences to K | Contests | Accepted | Python3; MITM exponent DP; bilingual |
 | 2026-12-17 | 3855 | Sum of K-Digit Numbers in a Range | Contests | Accepted | Python3; geo series modpow; bilingual |
 | 2026-12-19 | 3858 | Minimum Bitwise OR From Grid | Contests | Accepted | Python3; clear OR bits high to low; bilingual |

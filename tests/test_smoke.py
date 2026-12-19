@@ -183,6 +183,12 @@ def test_next_special_palindrome_number():
     assert s.specialPalindrome(0) == 1
 
 
+def test_minimum_cost_path_with_teleportations():
+    s = load("13-contests/3651-minimum-cost-path-with-teleportations.py")
+    assert s.minCost([[1, 3, 3], [2, 5, 4], [4, 3, 5]], 2) == 7
+    assert s.minCost([[1, 2], [2, 3], [3, 4]], 1) == 9
+
+
 def test_minimum_operations_to_equalize_binary_string():
     s = load("13-contests/3666-minimum-operations-to-equalize-binary-string.py")
     assert s.minOperations("110", 1) == 1
@@ -214,6 +220,13 @@ def test_maximum_total_subarray_value_ii():
     s = load("13-contests/3691-maximum-total-subarray-value-ii.py")
     assert s.maxTotalValue([1, 3, 2], 2) == 4
     assert s.maxTotalValue([4, 2, 5, 1], 3) == 12
+
+
+def test_majority_frequency_characters():
+    s = load("13-contests/3692-majority-frequency-characters.py")
+    assert sorted(s.majorityFrequencyGroup("aaabbbccdddde")) == ["a", "b"]
+    assert sorted(s.majorityFrequencyGroup("abcd")) == ["a", "b", "c", "d"]
+    assert sorted(s.majorityFrequencyGroup("pfpfgi")) == ["f", "p"]
 
 
 def test_compute_decimal_representation():
@@ -561,6 +574,13 @@ def test_smallest_pair_with_different_frequencies():
     assert s.minDistinctFreqPair([1, 1, 2, 2, 3, 4]) == [1, 3]
     assert s.minDistinctFreqPair([1, 5]) == [-1, -1]
     assert s.minDistinctFreqPair([7]) == [-1, -1]
+
+
+def test_minimum_operations_to_make_array_parity_alternating():
+    s = load("13-contests/3854-minimum-operations-to-make-array-parity-alternating.py")
+    assert s.makeParityAlternating([-2, -3, 1, 4]) == [2, 6]
+    assert s.makeParityAlternating([0, 2, -2]) == [1, 3]
+    assert s.makeParityAlternating([7]) == [0, 0]
 
 
 def test_count_sequences_to_k():
