@@ -170,6 +170,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_sum_of_beautiful_subsequences():
+    s = load("13-contests/3671-sum-of-beautiful-subsequences.py")
+    assert s.totalBeauty([1, 2, 3]) == 10
+    assert s.totalBeauty([4, 6]) == 12
+
+
 def test_count_binary_palindromic_numbers():
     s = load("13-contests/3677-count-binary-palindromic-numbers.py")
     assert s.countBinaryPalindromes(9) == 6
@@ -472,6 +478,13 @@ def test_minimum_capacity_box():
     assert s.minimumIndex([1, 5, 3, 7], 3) == 2
     assert s.minimumIndex([3, 5, 4, 3], 2) == 0
     assert s.minimumIndex([4], 5) == -1
+
+
+def test_minimum_operations_to_sort_a_string():
+    s = load("13-contests/3863-minimum-operations-to-sort-a-string.py")
+    assert s.minOperations("dog") == 1
+    assert s.minOperations("card") == 2
+    assert s.minOperations("gf") == -1
 
 
 def test_minimum_cost_to_partition_a_binary_string():
