@@ -163,6 +163,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_sum_of_perfect_square_ancestors():
+    s = load("13-contests/3715-sum-of-perfect-square-ancestors.py")
+    assert s.sumOfAncestors(3, [[0, 1], [1, 2]], [2, 8, 2]) == 3
+    assert s.sumOfAncestors(3, [[0, 1], [0, 2]], [1, 2, 4]) == 1
+    assert s.sumOfAncestors(4, [[0, 1], [0, 2], [1, 3]], [1, 2, 9, 4]) == 2
+
+
 def test_longest_balanced_subarray_ii():
     s = load("13-contests/3721-longest-balanced-subarray-ii.py")
     assert s.longestBalanced([2, 5, 4, 3]) == 4
@@ -672,6 +679,23 @@ def test_minimum_operations_to_make_array_modulo_alternating_i():
     assert s.minOperations([1, 1, 1], 3) == 1
 
 
+def test_maximum_path_intersection_sum_in_a_grid():
+    s = load("13-contests/3938-maximum-path-intersection-sum-in-a-grid.py")
+    assert (
+        s.maxScore(
+            [
+                [1, 2, 0, -3],
+                [1, -2, 1, 0],
+                [-4, 2, -1, 3],
+                [3, -3, 3, -2],
+                [-1, -5, 0, 1],
+            ]
+        )
+        == 4
+    )
+    assert s.maxScore([[4, -2, -3], [-1, -3, -1], [-4, 2, -1]]) == 3
+
+
 def test_maximum_score_with_co_prime_element():
     s = load("13-contests/3953-maximum-score-with-co-prime-element.py")
     assert s.maxScore([3, 4, 6], 5) == 4
@@ -705,6 +729,12 @@ def test_filter_occupied_intervals():
         [[2, 6], [4, 8], [10, 10], [10, 12], [14, 16]], 7, 11
     ) == [[2, 6], [12, 12], [14, 16]]
     assert s.filterOccupiedIntervals([[1, 5], [2, 3]], 3, 8) == [[1, 2]]
+
+
+def test_unique_middle_element():
+    s = load("13-contests/3978-unique-middle-element.py")
+    assert s.isMiddleElementUnique([1, 2, 3]) is True
+    assert s.isMiddleElementUnique([1, 2, 2]) is False
 
 
 def test_maximum_valid_pair_sum():
