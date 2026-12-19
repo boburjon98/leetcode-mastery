@@ -163,6 +163,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_count_binary_palindromic_numbers():
+    s = load("13-contests/3677-count-binary-palindromic-numbers.py")
+    assert s.countBinaryPalindromes(9) == 6
+    assert s.countBinaryPalindromes(0) == 1
+    assert s.countBinaryPalindromes(1) == 2
+
+
 def test_maximum_xor_of_subsequences():
     s = load("13-contests/3681-maximum-xor-of-subsequences.py")
     assert s.maxXorSubsequences([1, 2, 3]) == 3
@@ -410,6 +417,13 @@ def test_count_fancy_numbers_in_a_range():
     assert s.countFancy(8, 10) == 3
     assert s.countFancy(12340, 12341) == 1
     assert s.countFancy(123456788, 123456788) == 0
+
+
+def test_minimum_capacity_box():
+    s = load("13-contests/3861-minimum-capacity-box.py")
+    assert s.minimumIndex([1, 5, 3, 7], 3) == 2
+    assert s.minimumIndex([3, 5, 4, 3], 2) == 0
+    assert s.minimumIndex([4], 5) == -1
 
 
 def test_minimum_cost_to_partition_a_binary_string():
@@ -1375,6 +1389,13 @@ def test_maximum_pulse_value_after_one_subarray_rotation():
 
 def test_longest_resilient_subarray_i():
     s = load("13-contests/4075-longest-resilient-subarray-i.py")
+    assert s.resilientSubarray([2, 4, 6, 3], 2) == 3
+    assert s.resilientSubarray([1, 4, 7, 1], 3) == 4
+    assert s.resilientSubarray([5, 5, 4, 8], 4) == 2
+
+
+def test_longest_resilient_subarray_ii():
+    s = load("13-contests/4076-longest-resilient-subarray-ii.py")
     assert s.resilientSubarray([2, 4, 6, 3], 2) == 3
     assert s.resilientSubarray([1, 4, 7, 1], 3) == 4
     assert s.resilientSubarray([5, 5, 4, 8], 4) == 2

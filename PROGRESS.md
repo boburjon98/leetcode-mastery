@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-19 | 3677 | Count Binary Palindromic Numbers | Contests | Accepted | Python3; binary palindrome count; bilingual |
 | 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
 | 2026-12-19 | 3699 | Number of ZigZag Arrays I | Contests | Accepted | Python3; zigzag prefix DP; bilingual |
 | 2026-12-19 | 3704 | Count No-Zero Pairs That Sum to N | Contests | Accepted | Python3; digit DP carry ends; bilingual |
@@ -72,6 +73,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3845 | Maximum Subarray XOR with Bounded Range | Contests | Accepted | Python3; window + XOR trie; bilingual |
 | 2026-12-17 | 3866 | First Unique Even Element | Contests | Accepted | Python3; Counter scan; bilingual |
 | 2026-12-17 | 3869 | Count Fancy Numbers in a Range | Contests | Accepted | Python3; digit DP fancy; bilingual |
+| 2026-12-19 | 3861 | Minimum Capacity Box | Contests | Accepted | Python3; min fitting box; bilingual |
 | 2026-12-18 | 3864 | Minimum Cost to Partition a Binary String | Contests | Accepted | Python3; equal-split DP; bilingual |
 | 2026-12-18 | 3873 | Maximum Points Activated with One Addition | Contests | Accepted | Python3; UF x/y components; bilingual |
 | 2026-12-19 | 3877 | Minimum Removals to Achieve Target XOR | Contests | Accepted | Python3; MITM subset xor; bilingual |
@@ -195,6 +197,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 4073 | Count Good Strings | Contests | Accepted | Python3; matrix fib; bilingual |
 | 2026-12-16 | 4074 | Maximum Product Pair With Target Sum | Contests | Accepted | Python3; pair scan; bilingual |
 | 2026-12-16 | 4075 | Longest Resilient Subarray I | Contests | Accepted | Python3; residue runs; bilingual |
+| 2026-12-19 | 4076 | Longest Resilient Subarray II | Contests | Accepted | Python3; residue runs; bilingual |
 | 2026-12-17 | 4077 | Minimize Inversions in a Prefix Tree | Contests | Accepted | Python3; trie + bitmask DP; bilingual |
 | 2026-12-17 | 4078 | Three Fibonacci Sum | Contests | Accepted | Python3; 2×Fib membership; bilingual |
 | 2026-12-17 | 4079 | Prime Subset Selection I | Contests | Accepted | Python3; sieve + greedy; bilingual |
