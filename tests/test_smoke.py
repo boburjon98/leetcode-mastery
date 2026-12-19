@@ -296,6 +296,12 @@ def test_number_of_effective_subsequences():
     assert s.countEffective([2, 2, 1]) == 5
 
 
+def test_minimum_operations_to_equalize_subarrays():
+    s = load("13-contests/3762-minimum-operations-to-equalize-subarrays.py")
+    assert s.minOperations([1, 4, 7], 3, [[0, 1], [0, 2]]) == [1, 2]
+    assert s.minOperations([1, 2, 4], 2, [[0, 2], [0, 0], [1, 2]]) == [-1, 0, 1]
+
+
 def test_minimum_inversion_count_in_subarrays_of_fixed_length():
     s = load(
         "13-contests/3768-minimum-inversion-count-in-subarrays-of-fixed-length.py"
@@ -381,6 +387,13 @@ def test_count_residue_prefixes():
     assert s.residuePrefixes("abc") == 2
     assert s.residuePrefixes("dd") == 1
     assert s.residuePrefixes("bob") == 2
+
+
+def test_maximum_bitwise_and_after_increment_operations():
+    s = load("13-contests/3806-maximum-bitwise-and-after-increment-operations.py")
+    assert s.maximumAND([3, 1, 2], 8, 2) == 6
+    assert s.maximumAND([1, 2, 8, 4], 7, 3) == 4
+    assert s.maximumAND([1, 1], 3, 2) == 2
 
 
 def test_vowel_consonant_score():
