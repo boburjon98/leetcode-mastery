@@ -40,6 +40,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3625 | Count Number of Trapezoids II | Contests | Accepted | Python3; parallel segments - parallelograms; bilingual |
 | 2026-12-19 | 3630 | Partition Array for Maximum XOR and AND | Contests | Accepted | Python3; subset AND + XOR basis; bilingual |
 | 2026-12-19 | 3636 | Threshold Majority Queries | Contests | Accepted | Python3; Mo + freq masks; bilingual |
+| 2026-12-19 | 3640 | Trionic Array II | Contests | Accepted | Python3; prefix run extrema; bilingual |
 | 2026-12-19 | 3646 | Next Special Palindrome Number | Contests | Accepted | Python3; precompute special pals; bilingual |
 | 2026-12-19 | 3651 | Minimum Cost Path with Teleportations | Contests | Accepted | Python3; layered teleport DP; bilingual |
 | 2026-12-19 | 3666 | Minimum Operations to Equalize Binary String | Contests | Accepted | Python3; zero-count BFS; bilingual |
@@ -108,6 +109,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3878 | Count Good Subarrays | Contests | Accepted | Python3; OR segment DP; bilingual |
 | 2026-12-17 | 3880 | Minimum Absolute Difference Between Two Values | Contests | Accepted | Python3; 1/2 index gaps; bilingual |
 | 2026-12-19 | 3881 | Direction Assignments with Exactly K Visible People | Contests | Accepted | Python3; left/right combinations; bilingual |
+| 2026-12-19 | 3882 | Minimum XOR Path in a Grid | Contests | Accepted | Python3; XOR bitset DP; bilingual |
 | 2026-12-17 | 3883 | Count Non Decreasing Arrays With Given Digit Sums | Contests | Accepted | Python3; digit-sum DP prefixes; bilingual |
 | 2026-12-19 | 3887 | Incremental Even-Weighted Cycle Queries | Contests | Accepted | Python3; parity union-find; bilingual |
 | 2026-12-19 | 3890 | Integers With Multiple Sum of Two Cubes | Contests | Accepted | Python3; cube pair counts; bilingual |

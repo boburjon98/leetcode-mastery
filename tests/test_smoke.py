@@ -195,6 +195,12 @@ def test_threshold_majority_queries():
     assert s.subarrayMajority([3, 2, 3, 2, 3, 2, 3], [[0, 6, 4], [1, 5, 2], [2, 4, 1], [3, 3, 1]]) == [3, 2, 3, 2]
 
 
+def test_trionic_array_ii():
+    s = load("13-contests/3640-trionic-array-ii.py")
+    assert s.maxSumTrionic([0, -2, -1, -3, 0, 2, -1]) == -4
+    assert s.maxSumTrionic([1, 4, 2, 7]) == 14
+
+
 def test_next_special_palindrome_number():
     s = load("13-contests/3646-next-special-palindrome-number.py")
     assert s.specialPalindrome(2) == 22
@@ -669,6 +675,13 @@ def test_direction_assignments_with_exactly_k_visible_people():
     assert s.countVisiblePeople(3, 1, 0) == 2
     assert s.countVisiblePeople(3, 2, 1) == 4
     assert s.countVisiblePeople(1, 0, 0) == 2
+
+
+def test_minimum_xor_path_in_a_grid():
+    s = load("13-contests/3882-minimum-xor-path-in-a-grid.py")
+    assert s.minCost([[1, 2], [3, 4]]) == 6
+    assert s.minCost([[6, 7], [5, 8]]) == 9
+    assert s.minCost([[2, 7, 5]]) == 0
 
 
 def test_count_non_decreasing_arrays_with_given_digit_sums():
