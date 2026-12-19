@@ -73,6 +73,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3845 | Maximum Subarray XOR with Bounded Range | Contests | Accepted | Python3; window + XOR trie; bilingual |
 | 2026-12-17 | 3866 | First Unique Even Element | Contests | Accepted | Python3; Counter scan; bilingual |
 | 2026-12-17 | 3869 | Count Fancy Numbers in a Range | Contests | Accepted | Python3; digit DP fancy; bilingual |
+| 2026-12-19 | 3871 | Count Commas in Range II | Contests | Accepted | Python3; commas by digit length; bilingual |
 | 2026-12-19 | 3861 | Minimum Capacity Box | Contests | Accepted | Python3; min fitting box; bilingual |
 | 2026-12-18 | 3864 | Minimum Cost to Partition a Binary String | Contests | Accepted | Python3; equal-split DP; bilingual |
 | 2026-12-18 | 3873 | Maximum Points Activated with One Addition | Contests | Accepted | Python3; UF x/y components; bilingual |
@@ -116,6 +117,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3939 | Count Non Adjacent Subsets in a Rooted Tree | Contests | Accepted | Python3; tree residue DP; bilingual |
 | 2026-12-18 | 3942 | Minimum Operations to Sort a Permutation | Contests | Accepted | Python3; rotate/reverse check; bilingual |
 | 2026-12-16 | 3943 | Number of Pairs After Increment | Contests | Accepted | Python3; sqrt decomp; bilingual |
+| 2026-12-19 | 3948 | Lexicographically Maximum MEX Array | Contests | Accepted | Python3; suffix mex cuts; bilingual |
 | 2026-12-16 | 3950 | Exactly One Consecutive Set Bits Pair | Contests | Accepted | Python3; bit trick; bilingual |
 | 2026-12-18 | 3951 | Minimum Energy to Maintain Brightness | Contests | Accepted | Python3; merge + ceil/3; bilingual |
 | 2026-12-17 | 3952 | Maximum Total Value of Covered Indices | Contests | Accepted | Python3; token stay/move DP; bilingual |

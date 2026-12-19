@@ -141,6 +141,13 @@ def test_number_of_pairs_after_increment():
     ) == [1, 0]
 
 
+def test_lexicographically_maximum_mex_array():
+    s = load("13-contests/3948-lexicographically-maximum-mex-array.py")
+    assert s.maximumMEX([0, 1, 0]) == [2, 1]
+    assert s.maximumMEX([1, 0, 2]) == [3]
+    assert s.maximumMEX([3, 1]) == [0, 0]
+
+
 def test_exactly_one_consecutive_set_bits_pair():
     s = load("13-contests/3950-exactly-one-consecutive-set-bits-pair.py")
     assert s.consecutiveSetBits(6) is True
@@ -417,6 +424,13 @@ def test_count_fancy_numbers_in_a_range():
     assert s.countFancy(8, 10) == 3
     assert s.countFancy(12340, 12341) == 1
     assert s.countFancy(123456788, 123456788) == 0
+
+
+def test_count_commas_in_range_ii():
+    s = load("13-contests/3871-count-commas-in-range-ii.py")
+    assert s.countCommas(1002) == 3
+    assert s.countCommas(998) == 0
+    assert s.countCommas(1000) == 1
 
 
 def test_minimum_capacity_box():
