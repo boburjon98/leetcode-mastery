@@ -163,6 +163,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_count_no_zero_pairs_that_sum_to_n():
+    s = load("13-contests/3704-count-no-zero-pairs-that-sum-to-n.py")
+    assert s.countNoZeroPairs(2) == 1
+    assert s.countNoZeroPairs(3) == 2
+    assert s.countNoZeroPairs(11) == 8
+
+
 def test_sum_of_perfect_square_ancestors():
     s = load("13-contests/3715-sum-of-perfect-square-ancestors.py")
     assert s.sumOfAncestors(3, [[0, 1], [1, 2]], [2, 8, 2]) == 3
@@ -957,6 +964,13 @@ def test_frequency_balance_subarray():
     assert s.getLength([1, 2, 2, 1, 2, 3, 3, 3]) == 5
     assert s.getLength([5, 5, 5, 5]) == 4
     assert s.getLength([1, 2, 3, 4]) == 1
+
+
+def test_maximize_sum_of_device_ratings():
+    s = load("13-contests/3961-maximize-sum-of-device-ratings.py")
+    assert s.maxRatings([[1, 3], [2, 2]]) == 4
+    assert s.maxRatings([[1, 2, 3], [4, 5, 6]]) == 6
+    assert s.maxRatings([[5, 5, 5], [1, 1, 1]]) == 6
 
 
 def test_minimum_lights_to_illuminate_a_road():

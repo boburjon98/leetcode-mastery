@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-19 | 3704 | Count No-Zero Pairs That Sum to N | Contests | Accepted | Python3; digit DP carry ends; bilingual |
 | 2026-12-19 | 3715 | Sum of Perfect Square Ancestors | Contests | Accepted | Python3; square-free kernel DFS; bilingual |
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
 | 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
@@ -111,6 +112,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3956 | Maximum Sum of M Non-Overlapping Subarrays I | Contests | Accepted | Python3; DP + deque; bilingual |
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
 | 2026-12-17 | 3960 | Frequency Balance Subarray | Contests | Accepted | Python3; freq-of-freq enum; bilingual |
+| 2026-12-19 | 3961 | Maximize Sum of Device Ratings | Contests | Accepted | Python3; min/second greedy; bilingual |
 | 2026-12-17 | 3964 | Minimum Lights to Illuminate a Road | Contests | Accepted | Python3; diff + gap greedy; bilingual |
 | 2026-12-18 | 3966 | Count Good Integers in a Range | Contests | Accepted | Python3; digit DP adj gap; bilingual |
 | 2026-12-17 | 3969 | Valid Subarrays With Matching Sum Digits I | Contests | Accepted | Python3; O(n²) first/last digit; bilingual |
