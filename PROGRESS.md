@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-19 | 3636 | Threshold Majority Queries | Contests | Accepted | Python3; Mo + freq masks; bilingual |
 | 2026-12-19 | 3646 | Next Special Palindrome Number | Contests | Accepted | Python3; precompute special pals; bilingual |
 | 2026-12-19 | 3666 | Minimum Operations to Equalize Binary String | Contests | Accepted | Python3; zero-count BFS; bilingual |
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
@@ -169,6 +170,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3998 | Transform Binary String Using Subsequence Sort | Contests | Accepted | Python3; ones window; bilingual |
 | 2026-12-18 | 3999 | Minimum Number of String Groups Through Transformations | Contests | Accepted | Python3; even/odd least rot; bilingual |
 | 2026-12-17 | 4000 | Largest Integer With Given Digit Sum | Contests | Accepted | Python3; greedy MSB digits; bilingual |
+| 2026-12-19 | 4001 | Aggregate Two Time Series | Contests | Accepted | Python3; next-value merge; bilingual |
 | 2026-12-16 | 4007 | Widest Possible Fence | Contests | Accepted | Python3; height pairs; bilingual |
 | 2026-12-19 | 4008 | Minimum Initial Strength to Defeat All Monsters | Contests | Accepted | Python3; boost diff + binary search; bilingual |
 | 2026-12-16 | 4002 | Count Valid Sequences | Contests | Accepted | Python3; stars+bars complement; bilingual |

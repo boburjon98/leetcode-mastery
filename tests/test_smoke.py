@@ -170,6 +170,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_threshold_majority_queries():
+    s = load("13-contests/3636-threshold-majority-queries.py")
+    assert s.subarrayMajority([1, 1, 2, 2, 1, 1], [[0, 5, 4], [0, 3, 3], [2, 3, 2]]) == [1, -1, 2]
+    assert s.subarrayMajority([3, 2, 3, 2, 3, 2, 3], [[0, 6, 4], [1, 5, 2], [2, 4, 1], [3, 3, 1]]) == [3, 2, 3, 2]
+
+
 def test_next_special_palindrome_number():
     s = load("13-contests/3646-next-special-palindrome-number.py")
     assert s.specialPalindrome(2) == 22
@@ -1156,6 +1162,13 @@ def test_largest_integer_with_given_digit_sum():
     assert s.largestInteger(2, 9) == 90
     assert s.largestInteger(2, 19) == -1
     assert s.largestInteger(5, 0) == 0
+
+
+def test_aggregate_two_time_series():
+    s = load("13-contests/4001-aggregate-two-time-series.py")
+    assert s.aggregateTimeSeries([[1, 3], [4, 1]], [[2, 2], [5, 2]]) == [[1, 5], [2, 3], [4, 3], [5, 2]]
+    assert s.aggregateTimeSeries([[1, 5], [3, 1]], [[2, 2]]) == [[1, 7], [2, 3], [3, 1]]
+    assert s.aggregateTimeSeries([[1, 5]], [[1000000000, 2]]) == [[1, 7], [1000000000, 2]]
 
 
 def test_transform_binary_string_using_subsequence_sort():
