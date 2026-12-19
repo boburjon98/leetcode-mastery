@@ -453,6 +453,12 @@ def test_count_commas_in_range_ii():
     assert s.countCommas(1000) == 1
 
 
+def test_longest_arithmetic_sequence_after_changing_at_most_one_element():
+    s = load("13-contests/3872-longest-arithmetic-sequence-after-changing-at-most-one-element.py")
+    assert s.longestArithmetic([9, 7, 5, 10, 1]) == 5
+    assert s.longestArithmetic([1, 2, 6, 7]) == 3
+
+
 def test_minimum_capacity_box():
     s = load("13-contests/3861-minimum-capacity-box.py")
     assert s.minimumIndex([1, 5, 3, 7], 3) == 2
@@ -1099,6 +1105,13 @@ def test_maximize_sum_of_device_ratings():
     assert s.maxRatings([[1, 3], [2, 2]]) == 4
     assert s.maxRatings([[1, 2, 3], [4, 5, 6]]) == 6
     assert s.maxRatings([[5, 5, 5], [1, 1, 1]]) == 6
+
+
+def test_maximum_subarray_sum_after_at_most_k_swaps():
+    s = load("13-contests/3962-maximum-subarray-sum-after-at-most-k-swaps.py")
+    assert s.maxSum([1, -1, 0, 2], 1) == 3
+    assert s.maxSum([4, 3, 2, 4], 2) == 13
+    assert s.maxSum([-1, -2], 0) == -1
 
 
 def test_minimum_lights_to_illuminate_a_road():

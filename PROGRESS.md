@@ -77,6 +77,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3868 | Minimum Cost to Equalize Arrays Using Swaps | Contests | Accepted | Python3; half-count swaps; bilingual |
 | 2026-12-17 | 3869 | Count Fancy Numbers in a Range | Contests | Accepted | Python3; digit DP fancy; bilingual |
 | 2026-12-19 | 3871 | Count Commas in Range II | Contests | Accepted | Python3; commas by digit length; bilingual |
+| 2026-12-19 | 3872 | Longest Arithmetic Sequence After Changing At Most One Element | Contests | Accepted | Python3; arith run repair; bilingual |
 | 2026-12-19 | 3861 | Minimum Capacity Box | Contests | Accepted | Python3; min fitting box; bilingual |
 | 2026-12-18 | 3864 | Minimum Cost to Partition a Binary String | Contests | Accepted | Python3; equal-split DP; bilingual |
 | 2026-12-18 | 3873 | Maximum Points Activated with One Addition | Contests | Accepted | Python3; UF x/y components; bilingual |
@@ -130,6 +131,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
 | 2026-12-17 | 3960 | Frequency Balance Subarray | Contests | Accepted | Python3; freq-of-freq enum; bilingual |
 | 2026-12-19 | 3961 | Maximize Sum of Device Ratings | Contests | Accepted | Python3; min/second greedy; bilingual |
+| 2026-12-19 | 3962 | Maximum Subarray Sum After at Most K Swaps | Contests | Accepted | Python3; window swap heaps; bilingual |
 | 2026-12-17 | 3964 | Minimum Lights to Illuminate a Road | Contests | Accepted | Python3; diff + gap greedy; bilingual |
 | 2026-12-18 | 3966 | Count Good Integers in a Range | Contests | Accepted | Python3; digit DP adj gap; bilingual |
 | 2026-12-17 | 3969 | Valid Subarrays With Matching Sum Digits I | Contests | Accepted | Python3; O(n²) first/last digit; bilingual |
