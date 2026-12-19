@@ -177,6 +177,14 @@ def test_next_special_palindrome_number():
     assert s.specialPalindrome(0) == 1
 
 
+def test_minimum_operations_to_equalize_binary_string():
+    s = load("13-contests/3666-minimum-operations-to-equalize-binary-string.py")
+    assert s.minOperations("110", 1) == 1
+    assert s.minOperations("0101", 3) == 2
+    assert s.minOperations("101", 2) == -1
+    assert s.minOperations("111", 2) == 0
+
+
 def test_sum_of_beautiful_subsequences():
     s = load("13-contests/3671-sum-of-beautiful-subsequences.py")
     assert s.totalBeauty([1, 2, 3]) == 10
@@ -563,6 +571,13 @@ def test_sum_of_k_digit_numbers_in_a_range():
     assert s.sumOfNumbers(5, 5, 10) == 555555520
 
 
+def test_minimum_bitwise_or_from_grid():
+    s = load("13-contests/3858-minimum-bitwise-or-from-grid.py")
+    assert s.minimumOR([[1, 5], [2, 4]]) == 3
+    assert s.minimumOR([[3, 5], [6, 4]]) == 5
+    assert s.minimumOR([[7, 9, 8]]) == 7
+
+
 def test_count_subarrays_with_k_distinct_integers():
     s = load("13-contests/3859-count-subarrays-with-k-distinct-integers.py")
     assert s.countSubarrays([1, 2, 1, 2, 2], 2, 2) == 2
@@ -747,6 +762,13 @@ def test_maximize_fixed_points_after_deletions():
     assert s.maxFixedPoints([0, 2, 1]) == 2
     assert s.maxFixedPoints([3, 1, 2]) == 2
     assert s.maxFixedPoints([1, 0, 1, 2]) == 3
+
+
+def test_score_validator():
+    s = load("13-contests/3921-score-validator.py")
+    assert s.scoreValidator(["1", "4", "W", "6", "WD"]) == [12, 1]
+    assert s.scoreValidator(["WD", "NB", "0", "4", "4"]) == [10, 0]
+    assert s.scoreValidator(["W"] * 11) == [0, 10]
 
 
 def test_minimum_generations_to_target_point():
