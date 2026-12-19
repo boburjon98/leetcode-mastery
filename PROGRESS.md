@@ -41,12 +41,14 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
 | 2026-12-19 | 3699 | Number of ZigZag Arrays I | Contests | Accepted | Python3; zigzag prefix DP; bilingual |
 | 2026-12-19 | 3704 | Count No-Zero Pairs That Sum to N | Contests | Accepted | Python3; digit DP carry ends; bilingual |
+| 2026-12-19 | 3707 | Equal Score Substrings | Contests | Accepted | Python3; prefix half score; bilingual |
 | 2026-12-19 | 3710 | Maximum Partition Factor | Contests | Accepted | Python3; BS + bipartite; bilingual |
 | 2026-12-19 | 3715 | Sum of Perfect Square Ancestors | Contests | Accepted | Python3; square-free kernel DFS; bilingual |
 | 2026-12-19 | 3718 | Smallest Missing Multiple of K | Contests | Accepted | Python3; missing multiple scan; bilingual |
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
 | 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
 | 2026-12-19 | 3729 | Count Distinct Subarrays Divisible by K in Sorted Array | Contests | Accepted | Python3; prefix mod + run dedup; bilingual |
+| 2026-12-19 | 3743 | Maximize Cyclic Partition Score | Contests | Accepted | Python3; cyclic range DP; bilingual |
 | 2026-12-19 | 3745 | Maximize Expression of Three Elements | Contests | Accepted | Python3; two max minus min; bilingual |
 | 2026-12-19 | 3748 | Count Stable Subarrays | Contests | Accepted | Python3; offline Fenwick runs; bilingual |
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
@@ -72,6 +74,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3842 | Toggle Light Bulbs | Contests | Accepted | Python3; bulb toggle scan; bilingual |
 | 2026-12-17 | 3845 | Maximum Subarray XOR with Bounded Range | Contests | Accepted | Python3; window + XOR trie; bilingual |
 | 2026-12-17 | 3866 | First Unique Even Element | Contests | Accepted | Python3; Counter scan; bilingual |
+| 2026-12-19 | 3868 | Minimum Cost to Equalize Arrays Using Swaps | Contests | Accepted | Python3; half-count swaps; bilingual |
 | 2026-12-17 | 3869 | Count Fancy Numbers in a Range | Contests | Accepted | Python3; digit DP fancy; bilingual |
 | 2026-12-19 | 3871 | Count Commas in Range II | Contests | Accepted | Python3; commas by digit length; bilingual |
 | 2026-12-19 | 3861 | Minimum Capacity Box | Contests | Accepted | Python3; min fitting box; bilingual |

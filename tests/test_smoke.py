@@ -196,6 +196,12 @@ def test_count_no_zero_pairs_that_sum_to_n():
     assert s.countNoZeroPairs(11) == 8
 
 
+def test_equal_score_substrings():
+    s = load("13-contests/3707-equal-score-substrings.py")
+    assert s.scoreBalance("adcb") is True
+    assert s.scoreBalance("bace") is False
+
+
 def test_maximum_partition_factor():
     s = load("13-contests/3710-maximum-partition-factor.py")
     assert s.maxPartitionFactor([[0, 0], [0, 2], [2, 0], [2, 2]]) == 4
@@ -235,6 +241,13 @@ def test_count_distinct_subarrays_divisible_by_k_in_sorted_array():
     )
     assert s.numGoodSubarrays([1, 2, 3], 3) == 3
     assert s.numGoodSubarrays([2, 2, 2, 2, 2, 2], 6) == 2
+
+
+def test_maximize_cyclic_partition_score():
+    s = load("13-contests/3743-maximize-cyclic-partition-score.py")
+    assert s.maximumScore([1, 2, 3, 3], 2) == 3
+    assert s.maximumScore([1, 2, 3, 3], 1) == 2
+    assert s.maximumScore([1, 2, 3, 3], 4) == 3
 
 
 def test_maximize_expression_of_three_elements():
@@ -417,6 +430,13 @@ def test_first_unique_even_element():
     s = load("13-contests/3866-first-unique-even-element.py")
     assert s.firstUniqueEven([3, 4, 2, 5, 4, 6]) == 2
     assert s.firstUniqueEven([4, 4]) == -1
+
+
+def test_minimum_cost_to_equalize_arrays_using_swaps():
+    s = load("13-contests/3868-minimum-cost-to-equalize-arrays-using-swaps.py")
+    assert s.minCost([10, 20], [20, 10]) == 0
+    assert s.minCost([10, 10], [20, 20]) == 1
+    assert s.minCost([10, 20], [30, 40]) == -1
 
 
 def test_count_fancy_numbers_in_a_range():
