@@ -141,6 +141,12 @@ def test_number_of_pairs_after_increment():
     ) == [1, 0]
 
 
+def test_maximum_number_of_items_from_sale_i():
+    s = load("13-contests/3946-maximum-number-of-items-from-sale-i.py")
+    assert s.maximumSaleItems([[6, 2], [2, 6], [3, 4]], 9) == 4
+    assert s.maximumSaleItems([[2, 4], [3, 2], [4, 1], [6, 4], [12, 4]], 8) == 10
+
+
 def test_lexicographically_maximum_mex_array():
     s = load("13-contests/3948-lexicographically-maximum-mex-array.py")
     assert s.maximumMEX([0, 1, 0]) == [2, 1]
@@ -168,6 +174,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 2, 6, 1], "0101") == 15
     assert s.maxTotal([5, 1, 4], "001") == 4
     assert s.maxTotal([9, 3, 5], "011") == 14
+
+
+def test_count_number_of_trapezoids_ii():
+    s = load("13-contests/3625-count-number-of-trapezoids-ii.py")
+    assert s.countTrapezoids([[-3, 2], [3, 0], [2, 3], [3, 2], [2, -3]]) == 2
+    assert s.countTrapezoids([[0, 0], [1, 0], [0, 1], [2, 1]]) == 1
 
 
 def test_partition_array_for_maximum_xor_and_and():
@@ -301,6 +313,13 @@ def test_count_distinct_subarrays_divisible_by_k_in_sorted_array():
     )
     assert s.numGoodSubarrays([1, 2, 3], 3) == 3
     assert s.numGoodSubarrays([2, 2, 2, 2, 2, 2], 6) == 2
+
+
+def test_minimum_distance_between_three_equal_elements_i():
+    s = load("13-contests/3740-minimum-distance-between-three-equal-elements-i.py")
+    assert s.minimumDistance([1, 2, 1, 1, 3]) == 6
+    assert s.minimumDistance([1, 1, 2, 3, 2, 1, 2]) == 8
+    assert s.minimumDistance([1]) == -1
 
 
 def test_maximize_cyclic_partition_score():
