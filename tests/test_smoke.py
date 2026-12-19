@@ -163,6 +163,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_number_of_zigzag_arrays_i():
+    s = load("13-contests/3699-number-of-zigzag-arrays-i.py")
+    assert s.zigZagArrays(3, 4, 5) == 2
+    assert s.zigZagArrays(3, 1, 3) == 10
+
+
 def test_count_no_zero_pairs_that_sum_to_n():
     s = load("13-contests/3704-count-no-zero-pairs-that-sum-to-n.py")
     assert s.countNoZeroPairs(2) == 1
@@ -182,6 +188,12 @@ def test_sum_of_perfect_square_ancestors():
     assert s.sumOfAncestors(3, [[0, 1], [1, 2]], [2, 8, 2]) == 3
     assert s.sumOfAncestors(3, [[0, 1], [0, 2]], [1, 2, 4]) == 1
     assert s.sumOfAncestors(4, [[0, 1], [0, 2], [1, 3]], [1, 2, 9, 4]) == 2
+
+
+def test_smallest_missing_multiple_of_k():
+    s = load("13-contests/3718-smallest-missing-multiple-of-k.py")
+    assert s.missingMultiple([8, 2, 3, 4, 6], 2) == 10
+    assert s.missingMultiple([1, 4, 7, 10, 15], 5) == 5
 
 
 def test_longest_balanced_subarray_ii():
@@ -1424,6 +1436,13 @@ def test_minimize_max_gcd_connected_array():
 def test_count_valid_substrings_i():
     s = load("13-contests/4102-count-valid-substrings-i.py")
     assert s.countValidSubstrings("abac") == 10
+    assert s.countValidSubstrings("abc") == 5
+    assert s.countValidSubstrings("ac") == 3
+
+
+def test_count_valid_substrings_ii():
+    s = load("13-contests/4104-count-valid-substrings-ii.py")
+    assert s.countValidSubstrings("abac") == 9
     assert s.countValidSubstrings("abc") == 5
     assert s.countValidSubstrings("ac") == 3
 

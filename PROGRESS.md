@@ -37,9 +37,11 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-19 | 3699 | Number of ZigZag Arrays I | Contests | Accepted | Python3; zigzag prefix DP; bilingual |
 | 2026-12-19 | 3704 | Count No-Zero Pairs That Sum to N | Contests | Accepted | Python3; digit DP carry ends; bilingual |
 | 2026-12-19 | 3710 | Maximum Partition Factor | Contests | Accepted | Python3; BS + bipartite; bilingual |
 | 2026-12-19 | 3715 | Sum of Perfect Square Ancestors | Contests | Accepted | Python3; square-free kernel DFS; bilingual |
+| 2026-12-19 | 3718 | Smallest Missing Multiple of K | Contests | Accepted | Python3; missing multiple scan; bilingual |
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
 | 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
 | 2026-12-19 | 3729 | Count Distinct Subarrays Divisible by K in Sorted Array | Contests | Accepted | Python3; prefix mod + run dedup; bilingual |
@@ -208,6 +210,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 4099 | Minimum Operations to Sort With Locked Indices | Contests | Accepted | Python3; barriers + inv; bilingual |
 | 2026-12-16 | 4100 | Minimum Cost Path With Even XOR Parity | Contests | Accepted | Python3; tree DP; bilingual |
 | 2026-12-17 | 4102 | Count Valid Substrings I | Contests | Accepted | Python3; avoid abc substr; bilingual |
+| 2026-12-19 | 4104 | Count Valid Substrings II | Contests | Accepted | Python3; earliest abc subsequence; bilingual |
 | 2026-12-16 | 4105 | Repeated String Match II | Contests | Accepted | Python3; periodic check; bilingual |
 | 2026-12-16 | 4107 | Count Valid Suffix Sorts I | Contests | Accepted | Python3; LCP + descent; bilingual |
 | 2026-12-16 | 4109 | Count Valid Suffix Sorts II | Contests | Accepted | Python3; Z + window; bilingual |
