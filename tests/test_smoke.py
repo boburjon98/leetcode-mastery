@@ -220,6 +220,12 @@ def test_minimum_cost_path_with_teleportations():
     assert s.minCost([[1, 2], [2, 3], [3, 4]], 1) == 9
 
 
+def test_xor_after_range_multiplication_queries_ii():
+    s = load("13-contests/3655-xor-after-range-multiplication-queries-ii.py")
+    assert s.xorAfterQueries([1, 1, 1], [[0, 2, 1, 4]]) == 4
+    assert s.xorAfterQueries([2, 3, 1, 5, 4], [[1, 4, 2, 3], [0, 2, 1, 2]]) == 31
+
+
 def test_minimum_operations_to_equalize_binary_string():
     s = load("13-contests/3666-minimum-operations-to-equalize-binary-string.py")
     assert s.minOperations("110", 1) == 1
@@ -1736,6 +1742,14 @@ def test_count_valid_suffix_sorts_i():
     assert s.countSuffix([1, 2, 3], [3, 2, 1]) == 1
     assert s.countSuffix([1, 5, 6, 4, 6], [1, 5, 6, 6, 4]) == 2
     assert s.countSuffix([7, 6, 8], [8, 6, 7]) == 0
+
+
+def test_minimum_cost_to_make_red_nodes_connected():
+    s = load("13-contests/4108-minimum-cost-to-make-red-nodes-connected.py")
+    assert s.minCost(3, "RBR", [[0, 1], [1, 2]]) == 1
+    assert s.minCost(3, "RBR", [[0, 1], [0, 2]]) == 0
+    assert s.minCost(4, "BRRR", [[0, 1], [0, 2], [0, 3]]) == 2
+    assert s.minCost(3, "BBB", [[0, 1], [1, 2]]) == 0
 
 
 def test_count_valid_suffix_sorts_ii():
