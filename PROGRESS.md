@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3594 | Minimum Time to Transport All Individuals | Contests | Accepted | Python3; boat mask stage Dijkstra; bilingual |
 | 2026-12-20 | 3605 | Minimum Stability Factor of Array | Contests | Accepted | Python3; gcd sparse binary search; bilingual |
 | 2026-12-20 | 3609 | Minimum Moves to Reach Target in Grid | Contests | Accepted | Python3; reverse larger coordinate; bilingual |
 | 2026-12-20 | 3614 | Process String with Special Operations II | Contests | Accepted | Python3; reverse index walk; bilingual |
@@ -125,6 +126,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3882 | Minimum XOR Path in a Grid | Contests | Accepted | Python3; XOR bitset DP; bilingual |
 | 2026-12-17 | 3883 | Count Non Decreasing Arrays With Given Digit Sums | Contests | Accepted | Python3; digit-sum DP prefixes; bilingual |
 | 2026-12-19 | 3887 | Incremental Even-Weighted Cycle Queries | Contests | Accepted | Python3; parity union-find; bilingual |
+| 2026-12-20 | 3889 | Mirror Frequency Distance | Contests | Accepted | Python3; mirror pair frequencies; bilingual |
 | 2026-12-19 | 3890 | Integers With Multiple Sum of Two Cubes | Contests | Accepted | Python3; cube pair counts; bilingual |
 | 2026-12-19 | 3891 | Minimum Increase to Maximize Special Indices | Contests | Accepted | Python3; peak cost DP; bilingual |
 | 2026-12-17 | 3892 | Minimum Operations to Achieve At Least K Peaks | Contests | Accepted | Python3; circular peak DP; bilingual |

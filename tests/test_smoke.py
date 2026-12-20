@@ -176,6 +176,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_minimum_time_to_transport_all_individuals():
+    s = load("13-contests/3594-minimum-time-to-transport-all-individuals.py")
+    assert abs(s.minTime(1, 1, 2, [5], [1.0, 1.3]) - 5.0) < 1e-5
+    assert abs(s.minTime(3, 2, 3, [2, 5, 8], [1.0, 1.5, 0.75]) - 14.5) < 1e-5
+    assert abs(s.minTime(2, 1, 2, [10, 10], [2.0, 2.0]) - (-1.0)) < 1e-5
+
+
 def test_minimum_stability_factor_of_array():
     s = load("13-contests/3605-minimum-stability-factor-of-array.py")
     assert s.minStable([3, 5, 10], 1) == 1
@@ -788,6 +795,13 @@ def test_incremental_even_weighted_cycle_queries():
     s = load("13-contests/3887-incremental-even-weighted-cycle-queries.py")
     assert s.numberOfEdgesAdded(3, [[0, 1, 1], [1, 2, 1], [0, 2, 1]]) == 2
     assert s.numberOfEdgesAdded(3, [[0, 1, 1], [1, 2, 1], [0, 2, 0]]) == 3
+
+
+def test_mirror_frequency_distance():
+    s = load("13-contests/3889-mirror-frequency-distance.py")
+    assert s.mirrorFrequency("ab1z9") == 3
+    assert s.mirrorFrequency("4m7n") == 2
+    assert s.mirrorFrequency("byby") == 0
 
 
 def test_integers_with_multiple_sum_of_two_cubes():
