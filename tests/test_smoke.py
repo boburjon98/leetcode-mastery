@@ -187,6 +187,16 @@ def test_minimum_weighted_subgraph_with_the_required_paths_ii():
     assert s.minimumWeight([[1, 0, 8], [0, 2, 7]], [[0, 1, 2]]) == [15]
 
 
+def test_maximum_profit_from_trading_stocks_with_discounts():
+    s = load(
+        "13-contests/3562-maximum-profit-from-trading-stocks-with-discounts.py"
+    )
+    assert s.maxProfit(2, [1, 2], [4, 3], [[1, 2]], 3) == 5
+    assert s.maxProfit(2, [3, 4], [5, 8], [[1, 2]], 4) == 4
+    assert s.maxProfit(3, [4, 6, 8], [7, 9, 11], [[1, 2], [1, 3]], 10) == 10
+    assert s.maxProfit(3, [5, 2, 3], [8, 5, 6], [[1, 2], [2, 3]], 7) == 12
+
+
 def test_lexicographically_smallest_string_after_adjacent_removals():
     s = load(
         "13-contests/3563-lexicographically-smallest-string-after-adjacent-removals.py"
@@ -1684,6 +1694,14 @@ def test_peaks_in_array_ii():
     assert s.countOfPeaks(
         [3, 6, 2, 7, 1], [[1, 1, 3], [2, 3, 0], [1, 0, 4]]
     ) == [0, 3]
+
+
+def test_minimum_operations_to_make_a_rotated_palindrome_i():
+    s = load(
+        "13-contests/4021-minimum-operations-to-make-a-rotated-palindrome-i.py"
+    )
+    assert s.minOperations("abc") == 2
+    assert s.minOperations("yb") == 3
 
 
 def test_kth_digit_in_infinite_string():

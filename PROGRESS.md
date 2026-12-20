@@ -38,6 +38,7 @@ Update after each LeetCode submit.
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
 | 2026-12-20 | 3553 | Minimum Weighted Subgraph With the Required Paths II | Contests | Accepted | Python3; LCA Steiner weight; bilingual |
+| 2026-12-20 | 3562 | Maximum Profit from Trading Stocks with Discounts | Contests | Accepted | Python3; tree knapsack discount; bilingual |
 | 2026-12-20 | 3563 | Lexicographically Smallest String After Adjacent Removals | Contests | Accepted | Python3; removable span DP; bilingual |
 | 2026-12-20 | 3569 | Maximize Count of Distinct Primes After Split | Contests | Accepted | Python3; prime split coverage tree; bilingual |
 | 2026-12-20 | 3574 | Maximize Subarray GCD Score | Contests | Accepted | Python3; subarray gcd two-count; bilingual |
@@ -233,6 +234,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 4015 | Weighted Sum of a Tree | Contests | Accepted | Python3; tree depth weights; bilingual |
 | 2026-12-16 | 4016 | Maximum Area of Two Non-Overlapping Square Submatrices | Contests | Accepted | Python3; square DP + BS; bilingual |
 | 2026-12-16 | 4017 | Peaks in Array II | Contests | Accepted | Python3; segtree peaks; bilingual |
+| 2026-12-20 | 4021 | Minimum Operations to Make a Rotated Palindrome I | Contests | Accepted | Python3; rotate then pair costs; bilingual |
 | 2026-12-16 | 4022 | K-th Digit in Infinite String | Contests | Accepted | Python3; digit math; bilingual |
 | 2026-12-16 | 4023 | Elevator Requests II | Contests | Accepted | Python3; interval DP; bilingual |
 | 2026-12-18 | 4024 | Nearest Available Drone | Contests | Accepted | Python3; Manhattan scan; bilingual |
