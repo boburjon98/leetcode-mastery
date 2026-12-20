@@ -176,6 +176,15 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_find_weighted_median_node_in_tree():
+    s = load("13-contests/3585-find-weighted-median-node-in-tree.py")
+    assert s.findMedian(2, [[0, 1, 7]], [[1, 0], [0, 1]]) == [0, 1]
+    assert s.findMedian(3, [[0, 1, 2], [2, 0, 4]], [[0, 1], [2, 0], [1, 2]]) == [1, 0, 2]
+    assert s.findMedian(
+        5, [[0, 1, 2], [0, 2, 5], [1, 3, 1], [2, 4, 3]], [[3, 4], [1, 2]]
+    ) == [2, 2]
+
+
 def test_kth_smallest_path_xor_sum():
     s = load("13-contests/3590-kth-smallest-path-xor-sum.py")
     assert s.kthSmallest([-1, 0, 0], [1, 1, 1], [[0, 1], [0, 2], [0, 3]]) == [0, 1, -1]
@@ -594,6 +603,13 @@ def test_count_dominant_indices():
     assert s.dominantIndices([5, 4, 3]) == 2
     assert s.dominantIndices([4, 1, 2]) == 1
     assert s.dominantIndices([4, 3, 5, 4]) == 1
+
+
+def test_merge_adjacent_equal_elements():
+    s = load("13-contests/3834-merge-adjacent-equal-elements.py")
+    assert s.mergeAdjacent([3, 1, 1, 2]) == [3, 4]
+    assert s.mergeAdjacent([2, 2, 4]) == [8]
+    assert s.mergeAdjacent([3, 7, 5]) == [3, 7, 5]
 
 
 def test_count_subarrays_with_cost_less_than_or_equal_to_k():
