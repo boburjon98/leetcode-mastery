@@ -176,6 +176,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximum_sum_of_edge_values_in_a_graph():
+    s = load("13-contests/3547-maximum-sum-of-edge-values-in-a-graph.py")
+    assert s.maxScore(4, [[0, 1], [1, 2], [2, 3]]) == 23
+    assert s.maxScore(6, [[0, 3], [4, 5], [2, 0], [1, 3], [2, 4], [1, 5]]) == 82
+
+
 def test_equal_sum_grid_partition_ii():
     s = load("13-contests/3548-equal-sum-grid-partition-ii.py")
     assert s.canPartitionGrid([[1, 4], [2, 3]]) is True
@@ -659,6 +665,13 @@ def test_vowel_consonant_score():
     assert s.vowelConsonantScore("cooear") == 2
     assert s.vowelConsonantScore("axeyizou") == 1
     assert s.vowelConsonantScore("au 123") == 0
+
+
+def test_maximum_capacity_within_budget():
+    s = load("13-contests/3814-maximum-capacity-within-budget.py")
+    assert s.maxCapacity([4, 8, 5, 3], [1, 5, 2, 7], 8) == 8
+    assert s.maxCapacity([3, 5, 7, 4], [2, 4, 3, 6], 7) == 6
+    assert s.maxCapacity([2, 2, 2], [3, 5, 4], 5) == 9
 
 
 def test_rotate_non_negative_elements():

@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3547 | Maximum Sum of Edge Values in a Graph | Contests | Accepted | Python3; path cycle value order; bilingual |
 | 2026-12-20 | 3548 | Equal Sum Grid Partition II | Contests | Accepted | Python3; cut plus one discount; bilingual |
 | 2026-12-20 | 3553 | Minimum Weighted Subgraph With the Required Paths II | Contests | Accepted | Python3; LCA Steiner weight; bilingual |
 | 2026-12-20 | 3562 | Maximum Profit from Trading Stocks with Discounts | Contests | Accepted | Python3; tree knapsack discount; bilingual |
@@ -105,6 +106,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3803 | Count Residue Prefixes | Contests | Accepted | Python3; distinct vs len%3; bilingual |
 | 2026-12-19 | 3806 | Maximum Bitwise AND After Increment Operations | Contests | Accepted | Python3; greedy high bits; bilingual |
 | 2026-12-18 | 3813 | Vowel-Consonant Score | Contests | Accepted | Python3; vowel/cons counts; bilingual |
+| 2026-12-20 | 3814 | Maximum Capacity Within Budget | Contests | Accepted | Python3; cost prefix best pair; bilingual |
 | 2026-12-18 | 3816 | Lexicographically Smallest String After Deleting Duplicate Characters | Contests | Accepted | Python3; greedy keep letters; bilingual |
 | 2026-12-20 | 3819 | Rotate Non Negative Elements | Contests | Accepted | Python3; rotate non-negative slots; bilingual |
 | 2026-12-20 | 3820 | Pythagorean Distance Nodes in a Tree | Contests | Accepted | Python3; three BFS distances; bilingual |
