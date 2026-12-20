@@ -176,6 +176,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_minimum_moves_to_reach_target_in_grid():
+    s = load("13-contests/3609-minimum-moves-to-reach-target-in-grid.py")
+    assert s.minMoves(1, 2, 5, 4) == 2
+    assert s.minMoves(0, 1, 2, 3) == 3
+    assert s.minMoves(1, 1, 2, 2) == -1
+
+
 def test_process_string_with_special_operations_ii():
     s = load("13-contests/3614-process-string-with-special-operations-ii.py")
     assert s.processStr("a#b%*", 1) == "a"
@@ -551,6 +558,13 @@ def test_maximum_score_using_exactly_k_pairs():
     assert s.maxScore([1, 3, 2], [4, 5, 1], 2) == 22
     assert s.maxScore([-2, 0, 5], [-3, 4, -1, 2], 2) == 26
     assert s.maxScore([-3, -2], [1, 2], 2) == -7
+
+
+def test_house_robber_v():
+    s = load("13-contests/3840-house-robber-v.py")
+    assert s.rob([1, 4, 3, 5], [1, 1, 2, 2]) == 9
+    assert s.rob([3, 1, 2, 4], [2, 3, 2, 2]) == 8
+    assert s.rob([10, 1, 3, 9], [1, 1, 1, 2]) == 22
 
 
 def test_toggle_light_bulbs():
