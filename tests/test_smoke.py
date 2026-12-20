@@ -176,6 +176,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximize_count_of_distinct_primes_after_split():
+    s = load("13-contests/3569-maximize-count-of-distinct-primes-after-split.py")
+    assert s.maximumCount([2, 1, 3, 1, 2], [[1, 2], [3, 3]]) == [3, 4]
+    assert s.maximumCount([2, 1, 4], [[0, 1]]) == [0]
+
+
 def test_maximize_subarray_gcd_score():
     s = load("13-contests/3574-maximize-subarray-gcd-score.py")
     assert s.maxGCDScore([2, 4], 1) == 8
@@ -601,6 +607,15 @@ def test_find_nth_smallest_integer_with_k_one_bits():
     s = load("13-contests/3821-find-nth-smallest-integer-with-k-one-bits.py")
     assert s.nthSmallest(4, 2) == 9
     assert s.nthSmallest(3, 1) == 4
+
+
+def test_longest_strictly_increasing_subsequence_with_non_zero_bitwise_and():
+    s = load(
+        "13-contests/3825-longest-strictly-increasing-subsequence-with-non-zero-bitwise-and.py"
+    )
+    assert s.longestSubsequence([5, 4, 7]) == 2
+    assert s.longestSubsequence([2, 3, 6]) == 3
+    assert s.longestSubsequence([0, 1]) == 1
 
 
 def test_minimum_partition_score():

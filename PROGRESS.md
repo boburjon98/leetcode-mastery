@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3569 | Maximize Count of Distinct Primes After Split | Contests | Accepted | Python3; prime split coverage tree; bilingual |
 | 2026-12-20 | 3574 | Maximize Subarray GCD Score | Contests | Accepted | Python3; subarray gcd two-count; bilingual |
 | 2026-12-20 | 3575 | Maximum Good Subtree Score | Contests | Accepted | Python3; subtree digit mask DP; bilingual |
 | 2026-12-20 | 3579 | Minimum Steps to Convert String with Operations | Contests | Accepted | Python3; substring reverse swap DP; bilingual |
@@ -98,6 +99,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3813 | Vowel-Consonant Score | Contests | Accepted | Python3; vowel/cons counts; bilingual |
 | 2026-12-18 | 3816 | Lexicographically Smallest String After Deleting Duplicate Characters | Contests | Accepted | Python3; greedy keep letters; bilingual |
 | 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
+| 2026-12-20 | 3825 | Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND | Contests | Accepted | Python3; LIS per shared bit; bilingual |
 | 2026-12-17 | 3826 | Minimum Partition Score | Contests | Accepted | Python3; partition DP DnC; bilingual |
 | 2026-12-17 | 3827 | Count Monobit Integers | Contests | Accepted | Python3; Mersenne enum; bilingual |
 | 2026-12-20 | 3828 | Final Element After Subarray Deletions | Contests | Accepted | Python3; larger endpoint wins; bilingual |
