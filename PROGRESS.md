@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3605 | Minimum Stability Factor of Array | Contests | Accepted | Python3; gcd sparse binary search; bilingual |
 | 2026-12-20 | 3609 | Minimum Moves to Reach Target in Grid | Contests | Accepted | Python3; reverse larger coordinate; bilingual |
 | 2026-12-20 | 3614 | Process String with Special Operations II | Contests | Accepted | Python3; reverse index walk; bilingual |
 | 2026-12-20 | 3615 | Longest Palindromic Path in Graph | Contests | Accepted | Python3; bitmask palindrome ends; bilingual |
@@ -52,6 +53,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3666 | Minimum Operations to Equalize Binary String | Contests | Accepted | Python3; zero-count BFS; bilingual |
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
 | 2026-12-19 | 3677 | Count Binary Palindromic Numbers | Contests | Accepted | Python3; binary palindrome count; bilingual |
+| 2026-12-20 | 3678 | Smallest Absent Positive Greater Than Average | Contests | Accepted | Python3; scan above average; bilingual |
 | 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
 | 2026-12-19 | 3691 | Maximum Total Subarray Value II | Contests | Accepted | Python3; sparse table top-k; bilingual |
 | 2026-12-19 | 3692 | Majority Frequency Characters | Contests | Accepted | Python3; frequency group size; bilingual |
@@ -92,6 +94,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3830 | Longest Alternating Subarray After Removing At Most One Element | Contests | Accepted | Python3; alt runs + one join; bilingual |
 | 2026-12-17 | 3833 | Count Dominant Indices | Contests | Accepted | Python3; suffix avg compare; bilingual |
 | 2026-12-17 | 3836 | Maximum Score Using Exactly K Pairs | Contests | Accepted | Python3; pair DP prefixes; bilingual |
+| 2026-12-20 | 3839 | Number of Prefix Connected Groups | Contests | Accepted | Python3; prefix group counts; bilingual |
 | 2026-12-20 | 3840 | House Robber V | Contests | Accepted | Python3; color-aware robber DP; bilingual |
 | 2026-12-19 | 3842 | Toggle Light Bulbs | Contests | Accepted | Python3; bulb toggle scan; bilingual |
 | 2026-12-20 | 3844 | Longest Almost-Palindromic Substring | Contests | Accepted | Python3; expand then one deletion; bilingual |

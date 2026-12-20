@@ -176,6 +176,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_minimum_stability_factor_of_array():
+    s = load("13-contests/3605-minimum-stability-factor-of-array.py")
+    assert s.minStable([3, 5, 10], 1) == 1
+    assert s.minStable([2, 6, 8], 2) == 1
+    assert s.minStable([2, 4, 9, 6], 1) == 2
+
+
 def test_minimum_moves_to_reach_target_in_grid():
     s = load("13-contests/3609-minimum-moves-to-reach-target-in-grid.py")
     assert s.minMoves(1, 2, 5, 4) == 2
@@ -273,6 +280,13 @@ def test_count_binary_palindromic_numbers():
     assert s.countBinaryPalindromes(9) == 6
     assert s.countBinaryPalindromes(0) == 1
     assert s.countBinaryPalindromes(1) == 2
+
+
+def test_smallest_absent_positive_greater_than_average():
+    s = load("13-contests/3678-smallest-absent-positive-greater-than-average.py")
+    assert s.smallestAbsent([3, 5]) == 6
+    assert s.smallestAbsent([-1, 1, 2]) == 3
+    assert s.smallestAbsent([4, -1]) == 2
 
 
 def test_maximum_xor_of_subsequences():
@@ -558,6 +572,13 @@ def test_maximum_score_using_exactly_k_pairs():
     assert s.maxScore([1, 3, 2], [4, 5, 1], 2) == 22
     assert s.maxScore([-2, 0, 5], [-3, 4, -1, 2], 2) == 26
     assert s.maxScore([-3, -2], [1, 2], 2) == -7
+
+
+def test_number_of_prefix_connected_groups():
+    s = load("13-contests/3839-number-of-prefix-connected-groups.py")
+    assert s.prefixConnected(["apple", "apply", "banana", "bandit"], 2) == 2
+    assert s.prefixConnected(["car", "cat", "cartoon"], 3) == 1
+    assert s.prefixConnected(["bat", "dog", "dog", "doggy", "bat"], 3) == 2
 
 
 def test_house_robber_v():
