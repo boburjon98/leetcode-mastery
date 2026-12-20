@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3548 | Equal Sum Grid Partition II | Contests | Accepted | Python3; cut plus one discount; bilingual |
 | 2026-12-20 | 3553 | Minimum Weighted Subgraph With the Required Paths II | Contests | Accepted | Python3; LCA Steiner weight; bilingual |
 | 2026-12-20 | 3562 | Maximum Profit from Trading Stocks with Discounts | Contests | Accepted | Python3; tree knapsack discount; bilingual |
 | 2026-12-20 | 3563 | Lexicographically Smallest String After Adjacent Removals | Contests | Accepted | Python3; removable span DP; bilingual |
@@ -79,6 +80,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3718 | Smallest Missing Multiple of K | Contests | Accepted | Python3; missing multiple scan; bilingual |
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
 | 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
+| 2026-12-20 | 3726 | Remove Zeros in Decimal Representation | Contests | Accepted | Python3; drop zero digits; bilingual |
 | 2026-12-19 | 3729 | Count Distinct Subarrays Divisible by K in Sorted Array | Contests | Accepted | Python3; prefix mod + run dedup; bilingual |
 | 2026-12-20 | 3734 | Lexicographically Smallest Palindromic Permutation Greater Than Target | Contests | Accepted | Python3; palindrome prefix raise; bilingual |
 | 2026-12-19 | 3740 | Minimum Distance Between Three Equal Elements I | Contests | Accepted | Python3; consecutive equal span; bilingual |
@@ -256,6 +258,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4045 | Count Robot Groups | Contests | Accepted | Python3; R→L greedy; bilingual |
 | 2026-12-18 | 4046 | Minimum Cost Path With At Most K Turns | Contests | Accepted | Python3; Dijkstra turns; bilingual |
 | 2026-12-20 | 4048 | Count Values With Equally Spaced Occurrences I | Contests | Accepted | Python3; three-index gap check; bilingual |
+| 2026-12-20 | 4049 | Count Values With Equally Spaced Occurrences II | Contests | Accepted | Python3; constant occurrence gap; bilingual |
 | 2026-12-17 | 4050 | Minimum Days to Score Exactly N Points | Contests | Accepted | Python3; streak knapsack DP; bilingual |
 | 2026-12-16 | 4051 | Count Subarrays with Distant Sums | Contests | Accepted | Python3; prefix + BIT; bilingual |
 | 2026-12-20 | 4052 | Cyclically Shift Rows and Columns | Contests | Accepted | Python3; row then column shift; bilingual |

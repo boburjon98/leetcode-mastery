@@ -176,6 +176,14 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_equal_sum_grid_partition_ii():
+    s = load("13-contests/3548-equal-sum-grid-partition-ii.py")
+    assert s.canPartitionGrid([[1, 4], [2, 3]]) is True
+    assert s.canPartitionGrid([[1, 2], [3, 4]]) is True
+    assert s.canPartitionGrid([[1, 2, 4], [2, 3, 5]]) is False
+    assert s.canPartitionGrid([[4, 1, 8], [3, 2, 6]]) is False
+
+
 def test_minimum_weighted_subgraph_with_the_required_paths_ii():
     s = load(
         "13-contests/3553-minimum-weighted-subgraph-with-the-required-paths-ii.py"
@@ -467,6 +475,12 @@ def test_count_ways_to_choose_coprime_integers_from_rows():
     s = load("13-contests/3725-count-ways-to-choose-coprime-integers-from-rows.py")
     assert s.countCoprime([[1, 2], [3, 4]]) == 3
     assert s.countCoprime([[2, 2], [2, 2]]) == 0
+
+
+def test_remove_zeros_in_decimal_representation():
+    s = load("13-contests/3726-remove-zeros-in-decimal-representation.py")
+    assert s.removeZeros(1020030) == 123
+    assert s.removeZeros(1) == 1
 
 
 def test_count_distinct_subarrays_divisible_by_k_in_sorted_array():
@@ -1789,6 +1803,15 @@ def test_count_values_with_equally_spaced_occurrences_i():
     s = load("13-contests/4048-count-values-with-equally-spaced-occurrences-i.py")
     assert s.countSpecialIntegers([1, 8, 1, 5, 1, 5, 8, 5]) == 2
     assert s.countSpecialIntegers([8, 8, 8, 8]) == 0
+    assert s.countSpecialIntegers([8, 6, 6, 8, 8]) == 0
+
+
+def test_count_values_with_equally_spaced_occurrences_ii():
+    s = load(
+        "13-contests/4049-count-values-with-equally-spaced-occurrences-ii.py"
+    )
+    assert s.countSpecialIntegers([1, 8, 1, 5, 1, 5, 8, 5]) == 2
+    assert s.countSpecialIntegers([8, 8, 8, 8]) == 1
     assert s.countSpecialIntegers([8, 6, 6, 8, 8]) == 0
 
 
