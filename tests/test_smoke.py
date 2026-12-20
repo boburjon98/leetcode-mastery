@@ -176,6 +176,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximize_subarray_gcd_score():
+    s = load("13-contests/3574-maximize-subarray-gcd-score.py")
+    assert s.maxGCDScore([2, 4], 1) == 8
+    assert s.maxGCDScore([3, 5, 7], 2) == 14
+    assert s.maxGCDScore([5, 5, 5], 1) == 15
+
+
 def test_maximum_good_subtree_score():
     s = load("13-contests/3575-maximum-good-subtree-score.py")
     assert s.goodSubtreeSum([2, 3], [-1, 0]) == 8
@@ -608,6 +615,12 @@ def test_count_monobit_integers():
     assert s.countMonobit(1) == 2
     assert s.countMonobit(4) == 3
     assert s.countMonobit(0) == 1
+
+
+def test_final_element_after_subarray_deletions():
+    s = load("13-contests/3828-final-element-after-subarray-deletions.py")
+    assert s.finalElement([1, 5, 2]) == 2
+    assert s.finalElement([3, 7]) == 7
 
 
 def test_longest_alternating_subarray_after_removing_at_most_one_element():
@@ -1799,6 +1812,14 @@ def test_count_subarrays_with_distant_sums():
     assert s.distantSubarrays([1, 2, 1], 4, 1) == 5
     assert s.distantSubarrays([2, -1, 3], 2, 2) == 2
     assert s.distantSubarrays([-3, 1, 2], 0, 3) == 2
+
+
+def test_cyclically_shift_rows_and_columns():
+    s = load("13-contests/4052-cyclically-shift-rows-and-columns.py")
+    assert s.cyclicShift(2, [[1, 2], [3, 4]], [1, 0], [0, 1]) == [[2, 4], [3, 1]]
+    assert s.cyclicShift(
+        3, [[1, 2, 3], [4, 5, 6], [7, 8, 9]], [1, 2, 0], [2, 2, 1]
+    ) == [[7, 8, 5], [2, 3, 9], [6, 4, 1]]
 
 
 def test_minimum_queen_moves_to_reach_target():

@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3574 | Maximize Subarray GCD Score | Contests | Accepted | Python3; subarray gcd two-count; bilingual |
 | 2026-12-20 | 3575 | Maximum Good Subtree Score | Contests | Accepted | Python3; subtree digit mask DP; bilingual |
 | 2026-12-20 | 3579 | Minimum Steps to Convert String with Operations | Contests | Accepted | Python3; substring reverse swap DP; bilingual |
 | 2026-12-20 | 3585 | Find Weighted Median Node in Tree | Contests | Accepted | Python3; path median binary lift; bilingual |
@@ -99,6 +100,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
 | 2026-12-17 | 3826 | Minimum Partition Score | Contests | Accepted | Python3; partition DP DnC; bilingual |
 | 2026-12-17 | 3827 | Count Monobit Integers | Contests | Accepted | Python3; Mersenne enum; bilingual |
+| 2026-12-20 | 3828 | Final Element After Subarray Deletions | Contests | Accepted | Python3; larger endpoint wins; bilingual |
 | 2026-12-19 | 3830 | Longest Alternating Subarray After Removing At Most One Element | Contests | Accepted | Python3; alt runs + one join; bilingual |
 | 2026-12-17 | 3833 | Count Dominant Indices | Contests | Accepted | Python3; suffix avg compare; bilingual |
 | 2026-12-20 | 3834 | Merge Adjacent Equal Elements | Contests | Accepted | Python3; adjacent equal stack; bilingual |
@@ -240,6 +242,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 4048 | Count Values With Equally Spaced Occurrences I | Contests | Accepted | Python3; three-index gap check; bilingual |
 | 2026-12-17 | 4050 | Minimum Days to Score Exactly N Points | Contests | Accepted | Python3; streak knapsack DP; bilingual |
 | 2026-12-16 | 4051 | Count Subarrays with Distant Sums | Contests | Accepted | Python3; prefix + BIT; bilingual |
+| 2026-12-20 | 4052 | Cyclically Shift Rows and Columns | Contests | Accepted | Python3; row then column shift; bilingual |
 | 2026-12-16 | 4053 | Minimum Operations to Make Every Element Palindromic | Contests | Accepted | Python3; pals + bisect; bilingual |
 | 2026-12-16 | 4054 | Count Shadow Pairs I | Contests | Accepted | Python3; mono stack; bilingual |
 | 2026-12-16 | 4055 | Count Shadow Pairs II | Contests | Accepted | Python3; merge + mono stack; bilingual |
