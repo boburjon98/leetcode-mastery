@@ -620,6 +620,13 @@ def test_vowel_consonant_score():
     assert s.vowelConsonantScore("au 123") == 0
 
 
+def test_pythagorean_distance_nodes_in_a_tree():
+    s = load("13-contests/3820-pythagorean-distance-nodes-in-a-tree.py")
+    assert s.specialNodes(4, [[0, 1], [0, 2], [0, 3]], 1, 2, 3) == 3
+    assert s.specialNodes(4, [[0, 1], [1, 2], [2, 3]], 0, 3, 2) == 0
+    assert s.specialNodes(4, [[0, 1], [1, 2], [1, 3]], 1, 3, 0) == 1
+
+
 def test_lexicographically_smallest_string_after_deleting_duplicate_characters():
     s = load(
         "13-contests/3816-lexicographically-smallest-string-after-deleting-duplicate-characters.py"
@@ -904,6 +911,13 @@ def test_count_non_decreasing_arrays_with_given_digit_sums():
     assert s.countArrays([25, 1]) == 6
     assert s.countArrays([1]) == 4
     assert s.countArrays([2, 49, 23]) == 0
+
+
+def test_sum_of_sortable_integers():
+    s = load("13-contests/3886-sum-of-sortable-integers.py")
+    assert s.sortableIntegers([3, 1, 2]) == 3
+    assert s.sortableIntegers([7, 6, 5]) == 0
+    assert s.sortableIntegers([5, 8]) == 3
 
 
 def test_incremental_even_weighted_cycle_queries():
@@ -1814,6 +1828,12 @@ def test_maximum_equal_adjacent_pairs_after_at_most_one_replacement():
     assert s.maxEqualAdjacentPairs([1, 2, 3, 2]) == 2
     assert s.maxEqualAdjacentPairs([1, 2, 1, 2, 1]) == 4
     assert s.maxEqualAdjacentPairs([1, 1, 1]) == 2
+
+
+def test_minimum_rotations_to_dial_a_number_i():
+    s = load("13-contests/4070-minimum-rotations-to-dial-a-number-i.py")
+    assert s.minRotations("0192837465") == 25
+    assert s.minRotations("1200210200") == 12
 
 
 def test_minimum_rotations_to_dial_a_number_ii():

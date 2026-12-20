@@ -101,6 +101,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3806 | Maximum Bitwise AND After Increment Operations | Contests | Accepted | Python3; greedy high bits; bilingual |
 | 2026-12-18 | 3813 | Vowel-Consonant Score | Contests | Accepted | Python3; vowel/cons counts; bilingual |
 | 2026-12-18 | 3816 | Lexicographically Smallest String After Deleting Duplicate Characters | Contests | Accepted | Python3; greedy keep letters; bilingual |
+| 2026-12-20 | 3820 | Pythagorean Distance Nodes in a Tree | Contests | Accepted | Python3; three BFS distances; bilingual |
 | 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
 | 2026-12-20 | 3824 | Minimum K to Reduce Array Within Limit | Contests | Accepted | Python3; binary search step k; bilingual |
 | 2026-12-20 | 3825 | Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND | Contests | Accepted | Python3; LIS per shared bit; bilingual |
@@ -141,6 +142,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3881 | Direction Assignments with Exactly K Visible People | Contests | Accepted | Python3; left/right combinations; bilingual |
 | 2026-12-19 | 3882 | Minimum XOR Path in a Grid | Contests | Accepted | Python3; XOR bitset DP; bilingual |
 | 2026-12-17 | 3883 | Count Non Decreasing Arrays With Given Digit Sums | Contests | Accepted | Python3; digit-sum DP prefixes; bilingual |
+| 2026-12-20 | 3886 | Sum of Sortable Integers | Contests | Accepted | Python3; block rotation onto sorted; bilingual |
 | 2026-12-19 | 3887 | Incremental Even-Weighted Cycle Queries | Contests | Accepted | Python3; parity union-find; bilingual |
 | 2026-12-20 | 3889 | Mirror Frequency Distance | Contests | Accepted | Python3; mirror pair frequencies; bilingual |
 | 2026-12-19 | 3890 | Integers With Multiple Sum of Two Cubes | Contests | Accepted | Python3; cube pair counts; bilingual |
@@ -265,6 +267,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 4066 | Maximum Equal Adjacent Pairs After at Most One Replacement | Contests | Accepted | Python3; adj pair gain; bilingual |
 | 2026-12-16 | 4067 | Longest Subarray With Restricted Pair Sums | Contests | Accepted | Python3; freq window; bilingual |
 | 2026-12-17 | 4068 | Maximize Meeting Earnings with Idle Gaps | Contests | Accepted | Python3; DP + bisect idle; bilingual |
+| 2026-12-20 | 4070 | Minimum Rotations to Dial a Number I | Contests | Accepted | Python3; circular digit steps; bilingual |
 | 2026-12-19 | 4071 | Minimum Rotations to Dial a Number II | Contests | Accepted | Python3; suffix reverse dial; bilingual |
 | 2026-12-16 | 4072 | Maximum Alternating Subarray Sum With One Deletion | Contests | Accepted | Python3; sign DP; bilingual |
 | 2026-12-18 | 4073 | Count Good Strings | Contests | Accepted | Python3; matrix fib; bilingual |
