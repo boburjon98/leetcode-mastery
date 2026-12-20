@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3575 | Maximum Good Subtree Score | Contests | Accepted | Python3; subtree digit mask DP; bilingual |
 | 2026-12-20 | 3579 | Minimum Steps to Convert String with Operations | Contests | Accepted | Python3; substring reverse swap DP; bilingual |
 | 2026-12-20 | 3585 | Find Weighted Median Node in Tree | Contests | Accepted | Python3; path median binary lift; bilingual |
 | 2026-12-20 | 3590 | Kth Smallest Path XOR Sum | Contests | Accepted | Python3; subtree xor small-to-large; bilingual |
@@ -210,6 +211,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4002 | Count Valid Sequences | Contests | Accepted | Python3; stars+bars complement; bilingual |
 | 2026-12-16 | 4009 | Minimum Possible Maximum Waiting Time | Contests | Accepted | Python3; knapsack + BS DP; bilingual |
 | 2026-12-16 | 4010 | Maximize Pair Strength Using GCD | Contests | Accepted | Python3; pair + gcd; bilingual |
+| 2026-12-20 | 4011 | Count Subarrays With Even Odd Ratio I | Contests | Accepted | Python3; even odd ratio scan; bilingual |
 | 2026-12-17 | 4012 | Count of Unfinished Tasks After Each Shift | Contests | Accepted | Python3; pref + bisect; bilingual |
 | 2026-12-17 | 4013 | Count Subarrays With Even Odd Ratio II | Contests | Accepted | Python3; prefix + Fenwick; bilingual |
 | 2026-12-17 | 4015 | Weighted Sum of a Tree | Contests | Accepted | Python3; tree depth weights; bilingual |

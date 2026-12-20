@@ -176,6 +176,14 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximum_good_subtree_score():
+    s = load("13-contests/3575-maximum-good-subtree-score.py")
+    assert s.goodSubtreeSum([2, 3], [-1, 0]) == 8
+    assert s.goodSubtreeSum([1, 5, 2], [-1, 0, 0]) == 15
+    assert s.goodSubtreeSum([34, 1, 2], [-1, 0, 1]) == 42
+    assert s.goodSubtreeSum([3, 22, 5], [-1, 0, 1]) == 18
+
+
 def test_minimum_steps_to_convert_string_with_operations():
     s = load("13-contests/3579-minimum-steps-to-convert-string-with-operations.py")
     assert s.minOperations("abcdf", "dacbe") == 4
@@ -1504,6 +1512,13 @@ def test_count_of_unfinished_tasks_after_each_shift():
     assert s.countTasks([1, 4, 4], [9, 1, 4]) == [0, 2, 1]
     assert s.countTasks([2, 3, 4], [20, 4, 5]) == [0, 2, 0]
     assert s.countTasks([4, 2], [3, 6, 1]) == [2, 0, 2]
+
+
+def test_count_subarrays_with_even_odd_ratio_i():
+    s = load("13-contests/4011-count-subarrays-with-even-odd-ratio-i.py")
+    assert s.countRatioSubarrays([1, 2, 1, 2], 3, 2) == 7
+    assert s.countRatioSubarrays([2, 2, 1], 2, 1) == 3
+    assert s.countRatioSubarrays([2, 2, 2], 1, 1) == 0
 
 
 def test_count_subarrays_with_even_odd_ratio_ii():
