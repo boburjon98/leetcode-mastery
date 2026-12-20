@@ -45,6 +45,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3646 | Next Special Palindrome Number | Contests | Accepted | Python3; precompute special pals; bilingual |
 | 2026-12-19 | 3651 | Minimum Cost Path with Teleportations | Contests | Accepted | Python3; layered teleport DP; bilingual |
 | 2026-12-19 | 3655 | XOR After Range Multiplication Queries II | Contests | Accepted | Python3; sqrt step chains; bilingual |
+| 2026-12-20 | 3661 | Maximum Walls Destroyed by Robots | Contests | Accepted | Python3; robot shot DP; bilingual |
 | 2026-12-19 | 3666 | Minimum Operations to Equalize Binary String | Contests | Accepted | Python3; zero-count BFS; bilingual |
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
 | 2026-12-19 | 3677 | Count Binary Palindromic Numbers | Contests | Accepted | Python3; binary palindrome count; bilingual |
@@ -180,6 +181,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3988 | Create Grid With Exactly K Paths I | Contests | Accepted | Python3; construct k≤4; bilingual |
 | 2026-12-16 | 3993 | Maximum Value of an Alternating Sequence | Contests | Accepted | Python3; O(1) formula; bilingual |
 | 2026-12-19 | 3994 | Minimum Adjacent Swaps to Partition Array | Contests | Accepted | Python3; class inversion count; bilingual |
+| 2026-12-20 | 3996 | Even Number of Knight Moves | Contests | Accepted | Python3; knight color parity; bilingual |
 | 2026-12-16 | 3998 | Transform Binary String Using Subsequence Sort | Contests | Accepted | Python3; ones window; bilingual |
 | 2026-12-18 | 3999 | Minimum Number of String Groups Through Transformations | Contests | Accepted | Python3; even/odd least rot; bilingual |
 | 2026-12-17 | 4000 | Largest Integer With Given Digit Sum | Contests | Accepted | Python3; greedy MSB digits; bilingual |
@@ -246,6 +248,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 4090 | Count Magical Substring Pairs I | Contests | Accepted | Python3; distinct split freqs; bilingual |
 | 2026-12-17 | 4091 | Count Magical Substring Pairs II | Contests | Accepted | Python3; distinct split freqs; bilingual |
 | 2026-12-17 | 4093 | Maximize Sum After At Most K Digit Rearrangements | Contests | Accepted | Python3; top-k digit gains; bilingual |
+| 2026-12-20 | 4094 | Count Frequency Staircase Subarrays I | Contests | Accepted | Python3; first-occurrence ranks; bilingual |
 | 2026-12-16 | 4095 | Count Frequency Staircase Subarrays II | Contests | Accepted | Python3; bilingual writeup |
 | 2026-12-18 | 4097 | Minimum Value of Merged Integers | Contests | Accepted | Python3; pairwise concat min; bilingual |
 | 2026-12-16 | 4098 | Minimize the Maximum Value of GCD-Connected Array | Contests | Accepted | Python3; SPF math; bilingual |

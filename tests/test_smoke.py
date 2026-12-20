@@ -226,6 +226,13 @@ def test_xor_after_range_multiplication_queries_ii():
     assert s.xorAfterQueries([2, 3, 1, 5, 4], [[1, 4, 2, 3], [0, 2, 1, 2]]) == 31
 
 
+def test_maximum_walls_destroyed_by_robots():
+    s = load("13-contests/3661-maximum-walls-destroyed-by-robots.py")
+    assert s.maxWalls([4], [3], [1, 10]) == 1
+    assert s.maxWalls([10, 2], [5, 1], [5, 2, 7]) == 3
+    assert s.maxWalls([1, 2], [100, 1], [10]) == 0
+
+
 def test_minimum_operations_to_equalize_binary_string():
     s = load("13-contests/3666-minimum-operations-to-equalize-binary-string.py")
     assert s.minOperations("110", 1) == 1
@@ -1255,6 +1262,12 @@ def test_aggregate_two_time_series():
     assert s.aggregateTimeSeries([[1, 5]], [[1000000000, 2]]) == [[1, 7], [1000000000, 2]]
 
 
+def test_even_number_of_knight_moves():
+    s = load("13-contests/3996-even-number-of-knight-moves.py")
+    assert s.canReach([1, 1], [2, 2]) is True
+    assert s.canReach([4, 5], [6, 6]) is False
+
+
 def test_transform_binary_string_using_subsequence_sort():
     s = load("13-contests/3998-transform-binary-string-using-subsequence-sort.py")
     assert s.transformStr("101", ["1?1", "0?1", "0?0"]) == [True, True, False]
@@ -1845,6 +1858,13 @@ def test_maximize_sum_after_at_most_k_digit_rearrangements():
     )
     assert s.maximizeSum([123, 45], 1) == 366
     assert s.maximizeSum([102, 90, 14], 2) == 341
+
+
+def test_count_frequency_staircase_subarrays_i():
+    s = load("13-contests/4094-count-frequency-staircase-subarrays-i.py")
+    assert s.countStaircase([5, 8, 8, 2, 2, 2]) == 9
+    assert s.countStaircase([6, 6, 9, 9]) == 5
+    assert s.countStaircase([2, 3, 4, 4, 3, 4]) == 8
 
 
 def test_count_frequency_staircase_ii():
