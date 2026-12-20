@@ -176,6 +176,15 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_lexicographically_smallest_string_after_adjacent_removals():
+    s = load(
+        "13-contests/3563-lexicographically-smallest-string-after-adjacent-removals.py"
+    )
+    assert s.lexicographicallySmallestString("abc") == "a"
+    assert s.lexicographicallySmallestString("bcda") == ""
+    assert s.lexicographicallySmallestString("zdce") == "zdce"
+
+
 def test_maximize_count_of_distinct_primes_after_split():
     s = load("13-contests/3569-maximize-count-of-distinct-primes-after-split.py")
     assert s.maximumCount([2, 1, 3, 1, 2], [[1, 2], [3, 3]]) == [3, 4]
@@ -319,6 +328,12 @@ def test_maximum_walls_destroyed_by_robots():
     assert s.maxWalls([4], [3], [1, 10]) == 1
     assert s.maxWalls([10, 2], [5, 1], [5, 2, 7]) == 3
     assert s.maxWalls([1, 2], [100, 1], [10]) == 0
+
+
+def test_find_the_least_frequent_digit():
+    s = load("13-contests/3663-find-the-least-frequent-digit.py")
+    assert s.getLeastFrequentDigit(1553322) == 1
+    assert s.getLeastFrequentDigit(723344511) == 2
 
 
 def test_minimum_operations_to_equalize_binary_string():
@@ -607,6 +622,12 @@ def test_find_nth_smallest_integer_with_k_one_bits():
     s = load("13-contests/3821-find-nth-smallest-integer-with-k-one-bits.py")
     assert s.nthSmallest(4, 2) == 9
     assert s.nthSmallest(3, 1) == 4
+
+
+def test_minimum_k_to_reduce_array_within_limit():
+    s = load("13-contests/3824-minimum-k-to-reduce-array-within-limit.py")
+    assert s.minimumK([3, 7, 5]) == 3
+    assert s.minimumK([1]) == 1
 
 
 def test_longest_strictly_increasing_subsequence_with_non_zero_bitwise_and():

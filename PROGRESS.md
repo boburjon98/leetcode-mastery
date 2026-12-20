@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3563 | Lexicographically Smallest String After Adjacent Removals | Contests | Accepted | Python3; removable span DP; bilingual |
 | 2026-12-20 | 3569 | Maximize Count of Distinct Primes After Split | Contests | Accepted | Python3; prime split coverage tree; bilingual |
 | 2026-12-20 | 3574 | Maximize Subarray GCD Score | Contests | Accepted | Python3; subarray gcd two-count; bilingual |
 | 2026-12-20 | 3575 | Maximum Good Subtree Score | Contests | Accepted | Python3; subtree digit mask DP; bilingual |
@@ -58,6 +59,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3651 | Minimum Cost Path with Teleportations | Contests | Accepted | Python3; layered teleport DP; bilingual |
 | 2026-12-19 | 3655 | XOR After Range Multiplication Queries II | Contests | Accepted | Python3; sqrt step chains; bilingual |
 | 2026-12-20 | 3661 | Maximum Walls Destroyed by Robots | Contests | Accepted | Python3; robot shot DP; bilingual |
+| 2026-12-20 | 3663 | Find The Least Frequent Digit | Contests | Accepted | Python3; rarest smallest digit; bilingual |
 | 2026-12-19 | 3666 | Minimum Operations to Equalize Binary String | Contests | Accepted | Python3; zero-count BFS; bilingual |
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
 | 2026-12-20 | 3674 | Minimum Operations to Equalize Array | Contests | Accepted | Python3; equal or one AND; bilingual |
@@ -99,6 +101,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3813 | Vowel-Consonant Score | Contests | Accepted | Python3; vowel/cons counts; bilingual |
 | 2026-12-18 | 3816 | Lexicographically Smallest String After Deleting Duplicate Characters | Contests | Accepted | Python3; greedy keep letters; bilingual |
 | 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
+| 2026-12-20 | 3824 | Minimum K to Reduce Array Within Limit | Contests | Accepted | Python3; binary search step k; bilingual |
 | 2026-12-20 | 3825 | Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND | Contests | Accepted | Python3; LIS per shared bit; bilingual |
 | 2026-12-17 | 3826 | Minimum Partition Score | Contests | Accepted | Python3; partition DP DnC; bilingual |
 | 2026-12-17 | 3827 | Count Monobit Integers | Contests | Accepted | Python3; Mersenne enum; bilingual |
