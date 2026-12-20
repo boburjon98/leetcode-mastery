@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3553 | Minimum Weighted Subgraph With the Required Paths II | Contests | Accepted | Python3; LCA Steiner weight; bilingual |
 | 2026-12-20 | 3563 | Lexicographically Smallest String After Adjacent Removals | Contests | Accepted | Python3; removable span DP; bilingual |
 | 2026-12-20 | 3569 | Maximize Count of Distinct Primes After Split | Contests | Accepted | Python3; prime split coverage tree; bilingual |
 | 2026-12-20 | 3574 | Maximize Subarray GCD Score | Contests | Accepted | Python3; subarray gcd two-count; bilingual |
@@ -83,6 +84,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3743 | Maximize Cyclic Partition Score | Contests | Accepted | Python3; cyclic range DP; bilingual |
 | 2026-12-19 | 3745 | Maximize Expression of Three Elements | Contests | Accepted | Python3; two max minus min; bilingual |
 | 2026-12-19 | 3748 | Count Stable Subarrays | Contests | Accepted | Python3; offline Fenwick runs; bilingual |
+| 2026-12-20 | 3750 | Minimum Number of Flips to Reverse Binary String | Contests | Accepted | Python3; binary reverse flips; bilingual |
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
 | 2026-12-19 | 3757 | Number of Effective Subsequences | Contests | Accepted | Python3; SOS + inclusion; bilingual |
 | 2026-12-19 | 3762 | Minimum Operations to Equalize Subarrays | Contests | Accepted | Python3; residue sparse + median; bilingual |
@@ -151,6 +153,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3892 | Minimum Operations to Achieve At Least K Peaks | Contests | Accepted | Python3; circular peak DP; bilingual |
 | 2026-12-19 | 3896 | Minimum Operations to Transform Array into Alternating Prime | Contests | Accepted | Python3; sieve next prime; bilingual |
 | 2026-12-17 | 3897 | Maximum Value of Concatenated Binary Segments | Contests | Accepted | Python3; denser-1s sort; bilingual |
+| 2026-12-20 | 3899 | Angles of a Triangle | Contests | Accepted | Python3; law of cosines; bilingual |
 | 2026-12-19 | 3900 | Longest Balanced Substring After One Swap | Contests | Accepted | Python3; prefix balance caps; bilingual |
 | 2026-12-17 | 3901 | Good Subsequence Queries | Contests | Accepted | Python3; GCD segtree queries; bilingual |
 | 2026-12-19 | 3905 | Multi Source Flood Fill | Contests | Accepted | Python3; multi-source BFS max color; bilingual |

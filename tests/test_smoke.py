@@ -176,6 +176,17 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_minimum_weighted_subgraph_with_the_required_paths_ii():
+    s = load(
+        "13-contests/3553-minimum-weighted-subgraph-with-the-required-paths-ii.py"
+    )
+    assert s.minimumWeight(
+        [[0, 1, 2], [1, 2, 3], [1, 3, 5], [1, 4, 4], [2, 5, 6]],
+        [[2, 3, 4], [0, 2, 5]],
+    ) == [12, 11]
+    assert s.minimumWeight([[1, 0, 8], [0, 2, 7]], [[0, 1, 2]]) == [15]
+
+
 def test_lexicographically_smallest_string_after_adjacent_removals():
     s = load(
         "13-contests/3563-lexicographically-smallest-string-after-adjacent-removals.py"
@@ -490,6 +501,12 @@ def test_count_stable_subarrays():
     s = load("13-contests/3748-count-stable-subarrays.py")
     assert s.countStableSubarrays([3, 1, 2], [[0, 1], [1, 2], [0, 2]]) == [2, 3, 4]
     assert s.countStableSubarrays([2, 2], [[0, 1], [0, 0]]) == [3, 1]
+
+
+def test_minimum_number_of_flips_to_reverse_binary_string():
+    s = load("13-contests/3750-minimum-number-of-flips-to-reverse-binary-string.py")
+    assert s.minimumFlips(7) == 0
+    assert s.minimumFlips(10) == 4
 
 
 def test_concatenate_non_zero_digits_and_multiply_by_sum_i():
@@ -973,6 +990,15 @@ def test_maximum_value_of_concatenated_binary_segments():
     s = load("13-contests/3897-maximum-value-of-concatenated-binary-segments.py")
     assert s.maxValue([1, 2], [1, 0]) == 14
     assert s.maxValue([3, 1], [0, 3]) == 120
+
+
+def test_angles_of_a_triangle():
+    s = load("13-contests/3899-angles-of-a-triangle.py")
+    got = s.internalAngles([3, 4, 5])
+    exp = [36.86990, 53.13010, 90.00000]
+    assert len(got) == 3
+    assert all(abs(a - b) < 1e-5 for a, b in zip(got, exp))
+    assert s.internalAngles([2, 4, 2]) == []
 
 
 def test_longest_balanced_substring_after_one_swap():
