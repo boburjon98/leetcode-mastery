@@ -176,6 +176,17 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_subtree_inversion_sum():
+    s = load("13-contests/3544-subtree-inversion-sum.py")
+    assert s.subtreeInversionSum(
+        [[0, 1], [0, 2], [1, 3], [1, 4], [2, 5], [2, 6]],
+        [4, -8, -6, 3, 7, -2, 5],
+        2,
+    ) == 27
+    assert s.subtreeInversionSum([[0, 1], [1, 2], [2, 3], [3, 4]], [-1, 3, -2, 4, -5], 2) == 9
+    assert s.subtreeInversionSum([[0, 1], [0, 2]], [0, -1, -2], 3) == 3
+
+
 def test_maximum_sum_of_edge_values_in_a_graph():
     s = load("13-contests/3547-maximum-sum-of-edge-values-in-a-graph.py")
     assert s.maxScore(4, [[0, 1], [1, 2], [2, 3]]) == 23
@@ -331,6 +342,12 @@ def test_threshold_majority_queries():
     s = load("13-contests/3636-threshold-majority-queries.py")
     assert s.subarrayMajority([1, 1, 2, 2, 1, 1], [[0, 5, 4], [0, 3, 3], [2, 3, 2]]) == [1, -1, 2]
     assert s.subarrayMajority([3, 2, 3, 2, 3, 2, 3], [[0, 6, 4], [1, 5, 2], [2, 4, 1], [3, 3, 1]]) == [3, 2, 3, 2]
+
+
+def test_trionic_array_i():
+    s = load("13-contests/3637-trionic-array-i.py")
+    assert s.isTrionic([1, 3, 5, 4, 2, 6]) is True
+    assert s.isTrionic([2, 1, 3]) is False
 
 
 def test_trionic_array_ii():
@@ -658,6 +675,13 @@ def test_maximum_bitwise_and_after_increment_operations():
     assert s.maximumAND([3, 1, 2], 8, 2) == 6
     assert s.maximumAND([1, 2, 8, 4], 7, 3) == 4
     assert s.maximumAND([1, 1], 3, 2) == 2
+
+
+def test_number_of_alternating_xor_partitions():
+    s = load("13-contests/3811-number-of-alternating-xor-partitions.py")
+    assert s.alternatingXOR([2, 3, 1, 4], 1, 5) == 1
+    assert s.alternatingXOR([1, 0, 0], 1, 0) == 3
+    assert s.alternatingXOR([7], 1, 7) == 0
 
 
 def test_vowel_consonant_score():
