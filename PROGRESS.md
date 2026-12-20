@@ -297,6 +297,8 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4140 | Count Pairs With Equal Digit Sum and Index Gap | Contests | Accepted | WC532 Virtual |
 | 2026-12-16 | 4141 | Longest Subsequence With Prime Differences II | Contests | Accepted | WC532 Virtual |
 | 2026-12-16 | 4142 | Smallest Balanced Split Queries | Contests | Accepted | WC532 Virtual |
+| 2026-12-20 | 4150 | Count Good Arrays | Contests | Accepted | Python3; adjacent value DP; bilingual |
+| 2026-12-20 | 4151 | Sum of Subarray Extremum Ratios IV | Contests | Accepted | Python3; min spans + Fenwick; bilingual |
 
 ## Contests / rating notes
 

@@ -2094,3 +2094,17 @@ def test_smallest_balanced_split_queries():
     assert s.balancedSplits("abcba", ["ac", "aa", "bb", "yz"]) == [-1, 0, 1, 0]
     assert s.balancedSplits("aabbc", ["ac", "ab", "cc", "dz"]) == [2, 1, -1, 0]
     assert s.balancedSplits("ab", ["ab", "aa", "yz"]) == [0, -1, 0]
+
+
+def test_count_good_arrays():
+    s = load("13-contests/4150-count-good-arrays.py")
+    assert s.countGoodArrays([1, 100, 3]) == 5
+    assert s.countGoodArrays([100, 1, 2]) == 4
+    assert s.countGoodArrays([2, 100, 2]) == 9
+
+
+def test_sum_of_subarray_extremum_ratios_iv():
+    s = load("13-contests/4151-sum-of-subarray-extremum-ratios-iv.py")
+    assert s.extremumRatioSum([2, 5, 3]) == 8
+    assert s.extremumRatioSum([2, 10]) == 7
+    assert s.extremumRatioSum([1]) == 1
