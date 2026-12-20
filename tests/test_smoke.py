@@ -556,6 +556,13 @@ def test_minimum_number_of_flips_to_reverse_binary_string():
     assert s.minimumFlips(10) == 4
 
 
+def test_total_waviness_of_numbers_in_range_ii():
+    s = load("13-contests/3753-total-waviness-of-numbers-in-range-ii.py")
+    assert s.totalWaviness(120, 130) == 3
+    assert s.totalWaviness(198, 202) == 3
+    assert s.totalWaviness(4848, 4848) == 2
+
+
 def test_concatenate_non_zero_digits_and_multiply_by_sum_i():
     s = load("13-contests/3754-concatenate-non-zero-digits-and-multiply-by-sum-i.py")
     assert s.sumAndMultiply(10203004) == 12340
@@ -675,6 +682,13 @@ def test_maximum_bitwise_and_after_increment_operations():
     assert s.maximumAND([3, 1, 2], 8, 2) == 6
     assert s.maximumAND([1, 2, 8, 4], 7, 3) == 4
     assert s.maximumAND([1, 1], 3, 2) == 2
+
+
+def test_minimum_operations_to_reach_target_array():
+    s = load("13-contests/3810-minimum-operations-to-reach-target-array.py")
+    assert s.minOperations([1, 2, 3], [2, 1, 3]) == 2
+    assert s.minOperations([4, 1, 4], [5, 1, 4]) == 1
+    assert s.minOperations([7, 3, 7], [5, 5, 9]) == 2
 
 
 def test_number_of_alternating_xor_partitions():

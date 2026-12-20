@@ -91,6 +91,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3745 | Maximize Expression of Three Elements | Contests | Accepted | Python3; two max minus min; bilingual |
 | 2026-12-19 | 3748 | Count Stable Subarrays | Contests | Accepted | Python3; offline Fenwick runs; bilingual |
 | 2026-12-20 | 3750 | Minimum Number of Flips to Reverse Binary String | Contests | Accepted | Python3; binary reverse flips; bilingual |
+| 2026-12-20 | 3753 | Total Waviness of Numbers in Range II | Contests | Accepted | Python3; digit DP waviness; bilingual |
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
 | 2026-12-19 | 3757 | Number of Effective Subsequences | Contests | Accepted | Python3; SOS + inclusion; bilingual |
 | 2026-12-19 | 3762 | Minimum Operations to Equalize Subarrays | Contests | Accepted | Python3; residue sparse + median; bilingual |
@@ -107,6 +108,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3801 | Minimum Cost to Merge Sorted Lists | Contests | Accepted | Python3; bitmask merge DP; bilingual |
 | 2026-12-18 | 3803 | Count Residue Prefixes | Contests | Accepted | Python3; distinct vs len%3; bilingual |
 | 2026-12-19 | 3806 | Maximum Bitwise AND After Increment Operations | Contests | Accepted | Python3; greedy high bits; bilingual |
+| 2026-12-20 | 3810 | Minimum Operations to Reach Target Array | Contests | Accepted | Python3; distinct mismatched values; bilingual |
 | 2026-12-20 | 3811 | Number of Alternating XOR Partitions | Contests | Accepted | Python3; prefix xor alternating ways; bilingual |
 | 2026-12-18 | 3813 | Vowel-Consonant Score | Contests | Accepted | Python3; vowel/cons counts; bilingual |
 | 2026-12-20 | 3814 | Maximum Capacity Within Budget | Contests | Accepted | Python3; cost prefix best pair; bilingual |
