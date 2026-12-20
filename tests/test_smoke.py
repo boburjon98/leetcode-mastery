@@ -620,6 +620,13 @@ def test_vowel_consonant_score():
     assert s.vowelConsonantScore("au 123") == 0
 
 
+def test_rotate_non_negative_elements():
+    s = load("13-contests/3819-rotate-non-negative-elements.py")
+    assert s.rotateElements([1, -2, 3, -4], 3) == [3, -2, 1, -4]
+    assert s.rotateElements([-3, -2, 7], 1) == [-3, -2, 7]
+    assert s.rotateElements([5, 4, -9, 6], 2) == [6, 5, -9, 4]
+
+
 def test_pythagorean_distance_nodes_in_a_tree():
     s = load("13-contests/3820-pythagorean-distance-nodes-in-a-tree.py")
     assert s.specialNodes(4, [[0, 1], [0, 2], [0, 3]], 1, 2, 3) == 3
@@ -1462,6 +1469,14 @@ def test_minimum_adjacent_swaps_to_partition_array():
     assert s.minAdjacentSwaps([1, 3, 2, 4, 5, 6], 3, 4) == 1
     assert s.minAdjacentSwaps([9, 7, 5, 3], 4, 8) == 5
     assert s.minAdjacentSwaps([3, 7, 5, 9], 4, 8) == 0
+
+
+def test_minimum_cost_to_convert_string_iii():
+    s = load("13-contests/3995-minimum-cost-to-convert-string-iii.py")
+    assert s.minCost("hello", "world", [["he", "wo"], ["llo", "rld"]], [3, 4]) == 7
+    assert s.minCost("cat", "dog", [["c*t", "dog"]], [2]) == 3
+    assert s.minCost("test", "next", [["*e*t", "next"]], [4]) == 6
+    assert s.minCost("ab", "bc", [["a*", "bd"]], [9]) == -1
 
 
 def test_largest_integer_with_given_digit_sum():

@@ -101,6 +101,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3806 | Maximum Bitwise AND After Increment Operations | Contests | Accepted | Python3; greedy high bits; bilingual |
 | 2026-12-18 | 3813 | Vowel-Consonant Score | Contests | Accepted | Python3; vowel/cons counts; bilingual |
 | 2026-12-18 | 3816 | Lexicographically Smallest String After Deleting Duplicate Characters | Contests | Accepted | Python3; greedy keep letters; bilingual |
+| 2026-12-20 | 3819 | Rotate Non Negative Elements | Contests | Accepted | Python3; rotate non-negative slots; bilingual |
 | 2026-12-20 | 3820 | Pythagorean Distance Nodes in a Tree | Contests | Accepted | Python3; three BFS distances; bilingual |
 | 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
 | 2026-12-20 | 3824 | Minimum K to Reduce Array Within Limit | Contests | Accepted | Python3; binary search step k; bilingual |
@@ -212,6 +213,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3988 | Create Grid With Exactly K Paths I | Contests | Accepted | Python3; construct k≤4; bilingual |
 | 2026-12-16 | 3993 | Maximum Value of an Alternating Sequence | Contests | Accepted | Python3; O(1) formula; bilingual |
 | 2026-12-19 | 3994 | Minimum Adjacent Swaps to Partition Array | Contests | Accepted | Python3; class inversion count; bilingual |
+| 2026-12-20 | 3995 | Minimum Cost to Convert String III | Contests | Accepted | Python3; unused-range rule DP; bilingual |
 | 2026-12-20 | 3996 | Even Number of Knight Moves | Contests | Accepted | Python3; knight color parity; bilingual |
 | 2026-12-16 | 3998 | Transform Binary String Using Subsequence Sort | Contests | Accepted | Python3; ones window; bilingual |
 | 2026-12-18 | 3999 | Minimum Number of String Groups Through Transformations | Contests | Accepted | Python3; even/odd least rot; bilingual |
