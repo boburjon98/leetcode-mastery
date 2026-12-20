@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3615 | Longest Palindromic Path in Graph | Contests | Accepted | Python3; bitmask palindrome ends; bilingual |
 | 2026-12-19 | 3621 | Number of Integers With Popcount-Depth Equal to K I | Contests | Accepted | Python3; binary digit DP depth; bilingual |
 | 2026-12-19 | 3625 | Count Number of Trapezoids II | Contests | Accepted | Python3; parallel segments - parallelograms; bilingual |
 | 2026-12-19 | 3630 | Partition Array for Maximum XOR and AND | Contests | Accepted | Python3; subset AND + XOR basis; bilingual |
@@ -90,6 +91,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3833 | Count Dominant Indices | Contests | Accepted | Python3; suffix avg compare; bilingual |
 | 2026-12-17 | 3836 | Maximum Score Using Exactly K Pairs | Contests | Accepted | Python3; pair DP prefixes; bilingual |
 | 2026-12-19 | 3842 | Toggle Light Bulbs | Contests | Accepted | Python3; bulb toggle scan; bilingual |
+| 2026-12-20 | 3844 | Longest Almost-Palindromic Substring | Contests | Accepted | Python3; expand then one deletion; bilingual |
 | 2026-12-17 | 3845 | Maximum Subarray XOR with Bounded Range | Contests | Accepted | Python3; window + XOR trie; bilingual |
 | 2026-12-19 | 3848 | Check Digitorial Permutation | Contests | Accepted | Python3; digit factorial sum; bilingual |
 | 2026-12-17 | 3866 | First Unique Even Element | Contests | Accepted | Python3; Counter scan; bilingual |

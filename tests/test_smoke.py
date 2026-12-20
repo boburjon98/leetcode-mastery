@@ -176,6 +176,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_longest_palindromic_path_in_graph():
+    s = load("13-contests/3615-longest-palindromic-path-in-graph.py")
+    assert s.maxLen(3, [[0, 1], [1, 2]], "aba") == 3
+    assert s.maxLen(3, [[0, 1], [0, 2]], "abc") == 1
+    assert s.maxLen(4, [[0, 2], [0, 3], [3, 1]], "bbac") == 3
+
+
 def test_number_of_integers_with_popcount_depth_equal_to_k_i():
     s = load("13-contests/3621-number-of-integers-with-popcount-depth-equal-to-k-i.py")
     assert s.popcountDepth(4, 1) == 2
@@ -543,6 +550,13 @@ def test_toggle_light_bulbs():
     s = load("13-contests/3842-toggle-light-bulbs.py")
     assert s.toggleLightBulbs([10, 30, 20, 10]) == [20, 30]
     assert s.toggleLightBulbs([100, 100]) == []
+
+
+def test_longest_almost_palindromic_substring():
+    s = load("13-contests/3844-longest-almost-palindromic-substring.py")
+    assert s.almostPalindromic("abca") == 4
+    assert s.almostPalindromic("abba") == 4
+    assert s.almostPalindromic("zzabba") == 5
 
 
 def test_maximum_subarray_xor_with_bounded_range():
