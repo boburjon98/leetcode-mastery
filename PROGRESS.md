@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3579 | Minimum Steps to Convert String with Operations | Contests | Accepted | Python3; substring reverse swap DP; bilingual |
 | 2026-12-20 | 3585 | Find Weighted Median Node in Tree | Contests | Accepted | Python3; path median binary lift; bilingual |
 | 2026-12-20 | 3590 | Kth Smallest Path XOR Sum | Contests | Accepted | Python3; subtree xor small-to-large; bilingual |
 | 2026-12-20 | 3594 | Minimum Time to Transport All Individuals | Contests | Accepted | Python3; boat mask stage Dijkstra; bilingual |
@@ -81,6 +82,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3762 | Minimum Operations to Equalize Subarrays | Contests | Accepted | Python3; residue sparse + median; bilingual |
 | 2026-12-18 | 3768 | Minimum Inversion Count in Subarrays of Fixed Length | Contests | Accepted | Python3; window Fenwick inv; bilingual |
 | 2026-12-19 | 3769 | Sort Integers by Binary Reflection | Contests | Accepted | Python3; reversed binary key; bilingual |
+| 2026-12-20 | 3774 | Absolute Difference Between Maximum and Minimum K Elements | Contests | Accepted | Python3; sorted k-sum difference; bilingual |
 | 2026-12-18 | 3777 | Minimum Deletions to Make Alternating Substring | Contests | Accepted | Python3; Fenwick equal flags; bilingual |
 | 2026-12-18 | 3782 | Last Remaining Integer After Alternating Deletion Operations | Contests | Accepted | Python3; AP survivor scan; bilingual |
 | 2026-12-19 | 3785 | Minimum Swaps to Avoid Forbidden Values | Contests | Accepted | Python3; bad-count swap bound; bilingual |
@@ -178,6 +180,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3961 | Maximize Sum of Device Ratings | Contests | Accepted | Python3; min/second greedy; bilingual |
 | 2026-12-19 | 3962 | Maximum Subarray Sum After at Most K Swaps | Contests | Accepted | Python3; window swap heaps; bilingual |
 | 2026-12-17 | 3964 | Minimum Lights to Illuminate a Road | Contests | Accepted | Python3; diff + gap greedy; bilingual |
+| 2026-12-20 | 3965 | Finish Time of Tasks I | Contests | Accepted | Python3; tree child finish times; bilingual |
 | 2026-12-18 | 3966 | Count Good Integers in a Range | Contests | Accepted | Python3; digit DP adj gap; bilingual |
 | 2026-12-17 | 3969 | Valid Subarrays With Matching Sum Digits I | Contests | Accepted | Python3; O(n²) first/last digit; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |

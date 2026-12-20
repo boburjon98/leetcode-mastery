@@ -176,6 +176,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_minimum_steps_to_convert_string_with_operations():
+    s = load("13-contests/3579-minimum-steps-to-convert-string-with-operations.py")
+    assert s.minOperations("abcdf", "dacbe") == 4
+    assert s.minOperations("abceded", "baecfef") == 4
+    assert s.minOperations("abcdef", "fedabc") == 2
+
+
 def test_find_weighted_median_node_in_tree():
     s = load("13-contests/3585-find-weighted-median-node-in-tree.py")
     assert s.findMedian(2, [[0, 1, 7]], [[1, 0], [0, 1]]) == [0, 1]
@@ -473,6 +480,12 @@ def test_sort_integers_by_binary_reflection():
     s = load("13-contests/3769-sort-integers-by-binary-reflection.py")
     assert s.sortByReflection([4, 5, 4]) == [4, 4, 5]
     assert s.sortByReflection([3, 6, 5, 8]) == [8, 3, 6, 5]
+
+
+def test_absolute_difference_between_maximum_and_minimum_k_elements():
+    s = load("13-contests/3774-absolute-difference-between-maximum-and-minimum-k-elements.py")
+    assert s.absDifference([5, 2, 2, 4], 2) == 5
+    assert s.absDifference([100], 1) == 0
 
 
 def test_minimum_deletions_to_make_alternating_substring():
@@ -1446,6 +1459,13 @@ def test_minimum_lights_to_illuminate_a_road():
     s = load("13-contests/3964-minimum-lights-to-illuminate-a-road.py")
     assert s.minLights([0, 0, 0, 0]) == 2
     assert s.minLights([0, 0, 0, 2, 0]) == 1
+
+
+def test_finish_time_of_tasks_i():
+    s = load("13-contests/3965-finish-time-of-tasks-i.py")
+    assert s.finishTime(3, [[0, 1], [1, 2]], [9, 5, 3]) == 17
+    assert s.finishTime(3, [[0, 1], [0, 2]], [4, 7, 6]) == 12
+    assert s.finishTime(4, [[0, 1], [0, 2], [2, 3]], [5, 8, 2, 1]) == 18
 
 
 def test_count_good_integers_in_a_range():
