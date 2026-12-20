@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3614 | Process String with Special Operations II | Contests | Accepted | Python3; reverse index walk; bilingual |
 | 2026-12-20 | 3615 | Longest Palindromic Path in Graph | Contests | Accepted | Python3; bitmask palindrome ends; bilingual |
 | 2026-12-19 | 3621 | Number of Integers With Popcount-Depth Equal to K I | Contests | Accepted | Python3; binary digit DP depth; bilingual |
 | 2026-12-19 | 3625 | Count Number of Trapezoids II | Contests | Accepted | Python3; parallel segments - parallelograms; bilingual |
@@ -228,8 +229,10 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4058 | Maximum Pulse Value After One Subarray Rotation | Contests | Accepted | Python3; alt prefix; bilingual |
 | 2026-12-16 | 4059 | Lexicographically Largest Power Array | Contests | Accepted | Python3; bit groups; bilingual |
 | 2026-12-16 | 4061 | Minimum Queen Moves to Reach Target | Contests | Accepted | Python3; chess cases; bilingual |
+| 2026-12-20 | 4062 | Transform Array Using Pair Operations | Contests | Accepted | Python3; equal array sums; bilingual |
 | 2026-12-16 | 4063 | Longest Subarray Divisible by K (One Negation I) | Contests | Accepted | Python3; window 2x; bilingual |
 | 2026-12-16 | 4064 | Longest Subarray Divisible by K (One Negation II) | Contests | Accepted | Python3; prefix mod; bilingual |
+| 2026-12-20 | 4065 | Rearrange Array by Removing Distinct Values | Contests | Accepted | Python3; peel distinct values; bilingual |
 | 2026-12-18 | 4066 | Maximum Equal Adjacent Pairs After at Most One Replacement | Contests | Accepted | Python3; adj pair gain; bilingual |
 | 2026-12-16 | 4067 | Longest Subarray With Restricted Pair Sums | Contests | Accepted | Python3; freq window; bilingual |
 | 2026-12-17 | 4068 | Maximize Meeting Earnings with Idle Gaps | Contests | Accepted | Python3; DP + bisect idle; bilingual |

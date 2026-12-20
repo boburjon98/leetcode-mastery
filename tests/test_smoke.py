@@ -176,6 +176,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_process_string_with_special_operations_ii():
+    s = load("13-contests/3614-process-string-with-special-operations-ii.py")
+    assert s.processStr("a#b%*", 1) == "a"
+    assert s.processStr("cd%#*#", 3) == "d"
+    assert s.processStr("z*#", 0) == "."
+
+
 def test_longest_palindromic_path_in_graph():
     s = load("13-contests/3615-longest-palindromic-path-in-graph.py")
     assert s.maxLen(3, [[0, 1], [1, 2]], "aba") == 3
@@ -1567,6 +1574,13 @@ def test_lex_largest_power_array():
     assert s.largestPower([3, 1, 7]) == [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3]
 
 
+def test_transform_array_using_pair_operations():
+    s = load("13-contests/4062-transform-array-using-pair-operations.py")
+    assert s.canTransform([1, 2, 3], [0, 2, 4]) is True
+    assert s.canTransform([-5, -5], [-15, 5]) is True
+    assert s.canTransform([1, 2, 1], [0, 2, 5]) is False
+
+
 def test_longest_subarray_one_negation_i():
     s = load(
         "13-contests/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i.py"
@@ -1583,6 +1597,12 @@ def test_longest_subarray_one_negation_ii():
     assert s.longestSubarray([4, 1, 2], 3) == 3
     assert s.longestSubarray([5, 3, 4], 7) == 2
     assert s.longestSubarray([2, 2, 5], 6) == 2
+
+
+def test_rearrange_array_by_removing_distinct_values():
+    s = load("13-contests/4065-rearrange-array-by-removing-distinct-values.py")
+    assert s.rearrangeArray([3, 1, 3, 2, 1, 3]) == [1, 2, 3, 1, 3, 3]
+    assert s.rearrangeArray([7, 7, 4, 4, 4]) == [4, 7, 4, 7, 4]
 
 
 def test_maximum_equal_adjacent_pairs_after_at_most_one_replacement():
