@@ -456,6 +456,16 @@ def test_count_distinct_subarrays_divisible_by_k_in_sorted_array():
     assert s.numGoodSubarrays([2, 2, 2, 2, 2, 2], 6) == 2
 
 
+def test_lexicographically_smallest_palindromic_permutation_greater_than_target():
+    s = load(
+        "13-contests/3734-lexicographically-smallest-palindromic-permutation-greater-than-target.py"
+    )
+    assert s.lexPalindromicPermutation("baba", "abba") == "baab"
+    assert s.lexPalindromicPermutation("baba", "bbaa") == ""
+    assert s.lexPalindromicPermutation("abc", "abb") == ""
+    assert s.lexPalindromicPermutation("aac", "abb") == "aca"
+
+
 def test_minimum_distance_between_three_equal_elements_i():
     s = load("13-contests/3740-minimum-distance-between-three-equal-elements-i.py")
     assert s.minimumDistance([1, 2, 1, 1, 3]) == 6
@@ -1017,6 +1027,13 @@ def test_minimum_operations_to_make_array_non_decreasing():
     assert s.minOperations([3, 3, 2, 1]) == 2
     assert s.minOperations([5, 1, 2, 3]) == 4
     assert s.minOperations([1, 2, 3]) == 0
+
+
+def test_sort_vowels_by_frequency():
+    s = load("13-contests/3913-sort-vowels-by-frequency.py")
+    assert s.sortVowels("leetcode") == "leetcedo"
+    assert s.sortVowels("aeiaaioooa") == "aaaaoooiie"
+    assert s.sortVowels("baeiou") == "baeiou"
 
 
 def test_valid_elements_in_an_array():
