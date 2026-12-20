@@ -197,6 +197,16 @@ def test_process_string_with_special_operations_ii():
     assert s.processStr("z*#", 0) == "."
 
 
+def test_network_recovery_pathways():
+    s = load("13-contests/3620-network-recovery-pathways.py")
+    assert s.findMaxPathScore([[0, 1, 5], [1, 3, 10], [0, 2, 3], [2, 3, 4]], [True, True, True, True], 10) == 3
+    assert s.findMaxPathScore(
+        [[0, 1, 7], [1, 4, 5], [0, 2, 6], [2, 3, 6], [3, 4, 2], [2, 4, 6]],
+        [True, True, True, False, True],
+        12,
+    ) == 6
+
+
 def test_longest_palindromic_path_in_graph():
     s = load("13-contests/3615-longest-palindromic-path-in-graph.py")
     assert s.maxLen(3, [[0, 1], [1, 2]], "aba") == 3
@@ -1552,6 +1562,13 @@ def test_count_good_cyclic_rotations():
     assert s.countGoodRotations([1, 2, 1, 2]) == 0
 
 
+def test_count_values_with_equally_spaced_occurrences_i():
+    s = load("13-contests/4048-count-values-with-equally-spaced-occurrences-i.py")
+    assert s.countSpecialIntegers([1, 8, 1, 5, 1, 5, 8, 5]) == 2
+    assert s.countSpecialIntegers([8, 8, 8, 8]) == 0
+    assert s.countSpecialIntegers([8, 6, 6, 8, 8]) == 0
+
+
 def test_minimum_cost_path_with_at_most_k_turns():
     s = load("13-contests/4046-minimum-cost-path-with-at-most-k-turns.py")
     assert s.minCost([[2, 7, 3], [1, 4, 5]], 1) == 12
@@ -2094,6 +2111,13 @@ def test_smallest_balanced_split_queries():
     assert s.balancedSplits("abcba", ["ac", "aa", "bb", "yz"]) == [-1, 0, 1, 0]
     assert s.balancedSplits("aabbc", ["ac", "ab", "cc", "dz"]) == [2, 1, -1, 0]
     assert s.balancedSplits("ab", ["ab", "aa", "yz"]) == [0, -1, 0]
+
+
+def test_sum_of_subarray_extremum_ratios_iii():
+    s = load("13-contests/4149-sum-of-subarray-extremum-ratios-iii.py")
+    assert s.extremumRatioSum([2, 2, 5]) == 4
+    assert s.extremumRatioSum([4, 8]) == 2
+    assert s.extremumRatioSum([1]) == 1
 
 
 def test_count_good_arrays():

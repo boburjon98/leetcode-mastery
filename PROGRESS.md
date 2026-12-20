@@ -41,6 +41,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3609 | Minimum Moves to Reach Target in Grid | Contests | Accepted | Python3; reverse larger coordinate; bilingual |
 | 2026-12-20 | 3614 | Process String with Special Operations II | Contests | Accepted | Python3; reverse index walk; bilingual |
 | 2026-12-20 | 3615 | Longest Palindromic Path in Graph | Contests | Accepted | Python3; bitmask palindrome ends; bilingual |
+| 2026-12-20 | 3620 | Network Recovery Pathways | Contests | Accepted | Python3; score binary search DAG; bilingual |
 | 2026-12-19 | 3621 | Number of Integers With Popcount-Depth Equal to K I | Contests | Accepted | Python3; binary digit DP depth; bilingual |
 | 2026-12-19 | 3625 | Count Number of Trapezoids II | Contests | Accepted | Python3; parallel segments - parallelograms; bilingual |
 | 2026-12-19 | 3630 | Partition Array for Maximum XOR and AND | Contests | Accepted | Python3; subset AND + XOR basis; bilingual |
@@ -224,6 +225,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 4044 | Count Good Cyclic Rotations | Contests | Accepted | Python3; half-window prefix; bilingual |
 | 2026-12-16 | 4045 | Count Robot Groups | Contests | Accepted | Python3; R→L greedy; bilingual |
 | 2026-12-18 | 4046 | Minimum Cost Path With At Most K Turns | Contests | Accepted | Python3; Dijkstra turns; bilingual |
+| 2026-12-20 | 4048 | Count Values With Equally Spaced Occurrences I | Contests | Accepted | Python3; three-index gap check; bilingual |
 | 2026-12-17 | 4050 | Minimum Days to Score Exactly N Points | Contests | Accepted | Python3; streak knapsack DP; bilingual |
 | 2026-12-16 | 4051 | Count Subarrays with Distant Sums | Contests | Accepted | Python3; prefix + BIT; bilingual |
 | 2026-12-16 | 4053 | Minimum Operations to Make Every Element Palindromic | Contests | Accepted | Python3; pals + bisect; bilingual |
@@ -297,6 +299,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4140 | Count Pairs With Equal Digit Sum and Index Gap | Contests | Accepted | WC532 Virtual |
 | 2026-12-16 | 4141 | Longest Subsequence With Prime Differences II | Contests | Accepted | WC532 Virtual |
 | 2026-12-16 | 4142 | Smallest Balanced Split Queries | Contests | Accepted | WC532 Virtual |
+| 2026-12-20 | 4149 | Sum of Subarray Extremum Ratios III | Contests | Accepted | Python3; equal-run subarray count; bilingual |
 | 2026-12-20 | 4150 | Count Good Arrays | Contests | Accepted | Python3; adjacent value DP; bilingual |
 | 2026-12-20 | 4151 | Sum of Subarray Extremum Ratios IV | Contests | Accepted | Python3; min spans + Fenwick; bilingual |
 
