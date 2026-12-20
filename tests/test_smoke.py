@@ -176,6 +176,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_kth_smallest_path_xor_sum():
+    s = load("13-contests/3590-kth-smallest-path-xor-sum.py")
+    assert s.kthSmallest([-1, 0, 0], [1, 1, 1], [[0, 1], [0, 2], [0, 3]]) == [0, 1, -1]
+    assert s.kthSmallest([-1, 0, 1], [5, 2, 7], [[0, 1], [1, 2], [1, 3], [2, 1]]) == [0, 7, -1, 0]
+
+
 def test_minimum_time_to_transport_all_individuals():
     s = load("13-contests/3594-minimum-time-to-transport-all-individuals.py")
     assert abs(s.minTime(1, 1, 2, [5], [1.0, 1.3]) - 5.0) < 1e-5
@@ -290,6 +296,12 @@ def test_sum_of_beautiful_subsequences():
     s = load("13-contests/3671-sum-of-beautiful-subsequences.py")
     assert s.totalBeauty([1, 2, 3]) == 10
     assert s.totalBeauty([4, 6]) == 12
+
+
+def test_minimum_operations_to_equalize_array():
+    s = load("13-contests/3674-minimum-operations-to-equalize-array.py")
+    assert s.minOperations([1, 2]) == 1
+    assert s.minOperations([5, 5, 5]) == 0
 
 
 def test_count_binary_palindromic_numbers():
@@ -582,6 +594,13 @@ def test_count_dominant_indices():
     assert s.dominantIndices([5, 4, 3]) == 2
     assert s.dominantIndices([4, 1, 2]) == 1
     assert s.dominantIndices([4, 3, 5, 4]) == 1
+
+
+def test_count_subarrays_with_cost_less_than_or_equal_to_k():
+    s = load("13-contests/3835-count-subarrays-with-cost-less-than-or-equal-to-k.py")
+    assert s.countSubarrays([1, 3, 2], 4) == 5
+    assert s.countSubarrays([5, 5, 5, 5], 0) == 10
+    assert s.countSubarrays([1, 2, 3], 0) == 3
 
 
 def test_maximum_score_using_exactly_k_pairs():

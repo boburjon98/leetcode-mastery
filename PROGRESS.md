@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-20 | 3590 | Kth Smallest Path XOR Sum | Contests | Accepted | Python3; subtree xor small-to-large; bilingual |
 | 2026-12-20 | 3594 | Minimum Time to Transport All Individuals | Contests | Accepted | Python3; boat mask stage Dijkstra; bilingual |
 | 2026-12-20 | 3605 | Minimum Stability Factor of Array | Contests | Accepted | Python3; gcd sparse binary search; bilingual |
 | 2026-12-20 | 3609 | Minimum Moves to Reach Target in Grid | Contests | Accepted | Python3; reverse larger coordinate; bilingual |
@@ -54,6 +55,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3661 | Maximum Walls Destroyed by Robots | Contests | Accepted | Python3; robot shot DP; bilingual |
 | 2026-12-19 | 3666 | Minimum Operations to Equalize Binary String | Contests | Accepted | Python3; zero-count BFS; bilingual |
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
+| 2026-12-20 | 3674 | Minimum Operations to Equalize Array | Contests | Accepted | Python3; equal or one AND; bilingual |
 | 2026-12-19 | 3677 | Count Binary Palindromic Numbers | Contests | Accepted | Python3; binary palindrome count; bilingual |
 | 2026-12-20 | 3678 | Smallest Absent Positive Greater Than Average | Contests | Accepted | Python3; scan above average; bilingual |
 | 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
@@ -95,6 +97,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3827 | Count Monobit Integers | Contests | Accepted | Python3; Mersenne enum; bilingual |
 | 2026-12-19 | 3830 | Longest Alternating Subarray After Removing At Most One Element | Contests | Accepted | Python3; alt runs + one join; bilingual |
 | 2026-12-17 | 3833 | Count Dominant Indices | Contests | Accepted | Python3; suffix avg compare; bilingual |
+| 2026-12-20 | 3835 | Count Subarrays With Cost Less Than or Equal to K | Contests | Accepted | Python3; cost window deques; bilingual |
 | 2026-12-17 | 3836 | Maximum Score Using Exactly K Pairs | Contests | Accepted | Python3; pair DP prefixes; bilingual |
 | 2026-12-20 | 3839 | Number of Prefix Connected Groups | Contests | Accepted | Python3; prefix group counts; bilingual |
 | 2026-12-20 | 3840 | House Robber V | Contests | Accepted | Python3; color-aware robber DP; bilingual |
