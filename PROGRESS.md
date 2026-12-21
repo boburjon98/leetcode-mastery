@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-21 | 3519 | Count Numbers with Non-Decreasing Digits | Contests | Accepted | Python3; base digit walk; bilingual |
 | 2026-12-21 | 3530 | Maximum Profit from Valid Topological Order in DAG | Contests | Accepted | Python3; free-node merge or mask DP; bilingual |
 | 2026-12-21 | 3533 | Concatenated Divisibility | Contests | Accepted | Python3; suffix mask divisibility DP; bilingual |
 | 2026-12-21 | 3538 | Merge Operations for Minimum Travel Time | Contests | Accepted | Python3; kept-sign removal DP; bilingual |
@@ -113,6 +114,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3791 | Number of Balanced Integers in a Range | Contests | Accepted | Python3; digit DP odd/even; bilingual |
 | 2026-12-19 | 3797 | Count Routes to Climb a Rectangular Grid | Contests | Accepted | Python3; grid route prefix DP; bilingual |
 | 2026-12-18 | 3798 | Largest Even Number | Contests | Accepted | Python3; prefix through last 2; bilingual |
+| 2026-12-21 | 3799 | Word Squares II | Contests | Accepted | Python3; four-word corner scan; bilingual |
 | 2026-12-21 | 3800 | Minimum Cost to Make Two Binary Strings Equal | Contests | Accepted | Python3; mismatch flip pair cross; bilingual |
 | 2026-12-18 | 3801 | Minimum Cost to Merge Sorted Lists | Contests | Accepted | Python3; bitmask merge DP; bilingual |
 | 2026-12-18 | 3803 | Count Residue Prefixes | Contests | Accepted | Python3; distinct vs len%3; bilingual |
@@ -177,6 +179,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3899 | Angles of a Triangle | Contests | Accepted | Python3; law of cosines; bilingual |
 | 2026-12-19 | 3900 | Longest Balanced Substring After One Swap | Contests | Accepted | Python3; prefix balance caps; bilingual |
 | 2026-12-17 | 3901 | Good Subsequence Queries | Contests | Accepted | Python3; GCD segtree queries; bilingual |
+| 2026-12-21 | 3903 | Smallest Stable Index I | Contests | Accepted | Python3; prefix max suffix min; bilingual |
 | 2026-12-19 | 3905 | Multi Source Flood Fill | Contests | Accepted | Python3; multi-source BFS max color; bilingual |
 | 2026-12-18 | 3906 | Count Good Integers on a Grid Path | Contests | Accepted | Python3; digit DP grid path; bilingual |
 | 2026-12-18 | 3908 | Valid Digit Number | Contests | Accepted | Python3; digit presence; bilingual |

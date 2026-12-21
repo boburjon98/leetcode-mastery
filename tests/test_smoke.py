@@ -182,6 +182,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_count_numbers_with_non_decreasing_digits():
+    s = load("13-contests/3519-count-numbers-with-non-decreasing-digits.py")
+    assert s.countNumbers("23", "28", 8) == 3
+    assert s.countNumbers("2", "7", 2) == 2
+
+
 def test_maximum_profit_from_valid_topological_order_in_dag():
     s = load("13-contests/3530-maximum-profit-from-valid-topological-order-in-dag.py")
     assert s.maxProfit(2, [[0, 1]], [2, 3]) == 8
@@ -725,6 +731,15 @@ def test_largest_even_number():
     assert s.largestEven("1") == ""
 
 
+def test_word_squares_ii():
+    s = load("13-contests/3799-word-squares-ii.py")
+    assert s.wordSquares(["able", "area", "echo", "also"]) == [
+        ["able", "area", "echo", "also"],
+        ["area", "able", "also", "echo"],
+    ]
+    assert s.wordSquares(["code", "cafe", "eden", "edge"]) == []
+
+
 def test_minimum_cost_to_make_two_binary_strings_equal():
     s = load("13-contests/3800-minimum-cost-to-make-two-binary-strings-equal.py")
     assert s.minimumCost("01000", "10111", 10, 2, 2) == 16
@@ -1171,6 +1186,13 @@ def test_good_subsequence_queries():
     assert s.countGoodSubseq([4, 8, 12, 16], 2, [[0, 3], [2, 6]]) == 1
     assert s.countGoodSubseq([4, 5, 7, 8], 3, [[0, 6], [1, 9], [2, 3]]) == 2
     assert s.countGoodSubseq([5, 7, 9], 2, [[1, 4], [2, 8]]) == 0
+
+
+def test_smallest_stable_index_i():
+    s = load("13-contests/3903-smallest-stable-index-i.py")
+    assert s.firstStableIndex([5, 0, 1, 4], 3) == 3
+    assert s.firstStableIndex([3, 2, 1], 1) == -1
+    assert s.firstStableIndex([0], 0) == 0
 
 
 def test_multi_source_flood_fill():
