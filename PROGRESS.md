@@ -92,6 +92,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3686 | Number of Stable Subsequences | Contests | Accepted | Python3; parity run counts; bilingual |
 | 2026-12-19 | 3691 | Maximum Total Subarray Value II | Contests | Accepted | Python3; sparse table top-k; bilingual |
 | 2026-12-19 | 3692 | Majority Frequency Characters | Contests | Accepted | Python3; frequency group size; bilingual |
+| 2026-12-21 | 3695 | Maximize Alternating Sum Using Swaps | Contests | Accepted | Python3; union even-slot placement; bilingual |
 | 2026-12-19 | 3697 | Compute Decimal Representation | Contests | Accepted | Python3; nonzero place parts; bilingual |
 | 2026-12-19 | 3699 | Number of ZigZag Arrays I | Contests | Accepted | Python3; zigzag prefix DP; bilingual |
 | 2026-12-19 | 3704 | Count No-Zero Pairs That Sum to N | Contests | Accepted | Python3; digit DP carry ends; bilingual |

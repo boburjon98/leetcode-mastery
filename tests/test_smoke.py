@@ -574,6 +574,13 @@ def test_majority_frequency_characters():
     assert sorted(s.majorityFrequencyGroup("pfpfgi")) == ["f", "p"]
 
 
+def test_maximize_alternating_sum_using_swaps():
+    s = load("13-contests/3695-maximize-alternating-sum-using-swaps.py")
+    assert s.maxAlternatingSum([1, 2, 3], [[0, 2], [1, 2]]) == 4
+    assert s.maxAlternatingSum([1, 2, 3], [[1, 2]]) == 2
+    assert s.maxAlternatingSum([1, 1000000000, 1, 1000000000, 1, 1000000000], []) == -2999999997
+
+
 def test_compute_decimal_representation():
     s = load("13-contests/3697-compute-decimal-representation.py")
     assert s.decimalRepresentation(537) == [500, 30, 7]
