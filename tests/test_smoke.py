@@ -542,6 +542,13 @@ def test_smallest_absent_positive_greater_than_average():
     assert s.smallestAbsent([4, -1]) == 2
 
 
+def test_maximize_sum_of_at_most_k_distinct_elements():
+    s = load("13-contests/3684-maximize-sum-of-at-most-k-distinct-elements.py")
+    assert s.maxKDistinct([84, 93, 100, 77, 90], 3) == [100, 93, 90]
+    assert s.maxKDistinct([84, 93, 100, 77, 93], 3) == [100, 93, 84]
+    assert s.maxKDistinct([1, 1, 1, 2, 2, 2], 6) == [2, 1]
+
+
 def test_number_of_stable_subsequences():
     s = load("13-contests/3686-number-of-stable-subsequences.py")
     assert s.countStableSubsequences([1, 3, 5]) == 6
@@ -747,6 +754,13 @@ def test_last_remaining_integer_after_alternating_deletion_operations():
     assert s.lastInteger(8) == 3
     assert s.lastInteger(5) == 1
     assert s.lastInteger(1) == 1
+
+
+def test_minimum_deletion_cost_to_make_all_characters_equal():
+    s = load("13-contests/3784-minimum-deletion-cost-to-make-all-characters-equal.py")
+    assert s.minCost("aabaac", [1, 2, 3, 4, 1, 10]) == 11
+    assert s.minCost("abc", [10, 5, 8]) == 13
+    assert s.minCost("zzzzz", [67, 67, 67, 67, 67]) == 0
 
 
 def test_minimum_swaps_to_avoid_forbidden_values():
@@ -1501,6 +1515,13 @@ def test_largest_local_values_in_a_matrix_ii():
     assert s.countLocalMaximums([[1, 2], [3, 4]]) == 1
     assert s.countLocalMaximums([[1, 0, 1], [0, 1, 0], [1, 0, 1]]) == 5
     assert s.countLocalMaximums([[1, 1], [1, 1]]) == 4
+
+
+def test_smallest_unique_subarray():
+    s = load("13-contests/3934-smallest-unique-subarray.py")
+    assert s.smallestUniqueSubarray([3, 3, 3]) == 3
+    assert s.smallestUniqueSubarray([2, 1, 2, 3, 3]) == 1
+    assert s.smallestUniqueSubarray([1, 1, 2, 2, 1]) == 2
 
 
 def test_count_non_adjacent_subsets_in_a_rooted_tree():

@@ -88,6 +88,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3677 | Count Binary Palindromic Numbers | Contests | Accepted | Python3; binary palindrome count; bilingual |
 | 2026-12-20 | 3678 | Smallest Absent Positive Greater Than Average | Contests | Accepted | Python3; scan above average; bilingual |
 | 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
+| 2026-12-21 | 3684 | Maximize Sum of At Most K Distinct Elements | Contests | Accepted | Python3; top k distinct values; bilingual |
 | 2026-12-21 | 3686 | Number of Stable Subsequences | Contests | Accepted | Python3; parity run counts; bilingual |
 | 2026-12-19 | 3691 | Maximum Total Subarray Value II | Contests | Accepted | Python3; sparse table top-k; bilingual |
 | 2026-12-19 | 3692 | Majority Frequency Characters | Contests | Accepted | Python3; frequency group size; bilingual |
@@ -117,6 +118,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3774 | Absolute Difference Between Maximum and Minimum K Elements | Contests | Accepted | Python3; sorted k-sum difference; bilingual |
 | 2026-12-18 | 3777 | Minimum Deletions to Make Alternating Substring | Contests | Accepted | Python3; Fenwick equal flags; bilingual |
 | 2026-12-18 | 3782 | Last Remaining Integer After Alternating Deletion Operations | Contests | Accepted | Python3; AP survivor scan; bilingual |
+| 2026-12-21 | 3784 | Minimum Deletion Cost to Make All Characters Equal | Contests | Accepted | Python3; keep costliest letter; bilingual |
 | 2026-12-19 | 3785 | Minimum Swaps to Avoid Forbidden Values | Contests | Accepted | Python3; bad-count swap bound; bilingual |
 | 2026-12-18 | 3786 | Total Sum of Interaction Cost in Tree Groups | Contests | Accepted | Python3; tree edge groups; bilingual |
 | 2026-12-21 | 3788 | Maximum Score of a Split | Contests | Accepted | Python3; prefix sum suffix min; bilingual |
@@ -216,6 +218,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3936 | Minimum Swaps to Move Zeros to End | Contests | Accepted | Python3; count zeros in prefix; bilingual |
 | 2026-12-18 | 3932 | Count K-th Roots in a Range | Contests | Accepted | Python3; BS k-th root; bilingual |
 | 2026-12-18 | 3933 | Largest Local Values in a Matrix II | Contests | Accepted | Python3; 2D sparse max; bilingual |
+| 2026-12-21 | 3934 | Smallest Unique Subarray | Contests | Accepted | Python3; binary search rolling hash; bilingual |
 | 2026-12-18 | 3937 | Minimum Operations to Make Array Modulo Alternating I | Contests | Accepted | Python3; enum residues; bilingual |
 | 2026-12-19 | 3938 | Maximum Path Intersection Sum in a Grid | Contests | Accepted | Python3; row/col max subarray; bilingual |
 | 2026-12-19 | 3939 | Count Non Adjacent Subsets in a Rooted Tree | Contests | Accepted | Python3; tree residue DP; bilingual |
