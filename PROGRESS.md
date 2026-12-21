@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-21 | 3504 | Longest Palindrome After Substring Concatenation II | Contests | Accepted | Python3; palindrome outer-match DP; bilingual |
 | 2026-12-21 | 3509 | Maximum Product of Subsequences With an Alternating Sum Equal to K | Contests | Accepted | Python3; alt-sum product DP; bilingual |
 | 2026-12-21 | 3510 | Minimum Pair Removal to Sort Array II | Contests | Accepted | Python3; min-sum pair heap; bilingual |
 | 2026-12-21 | 3515 | Shortest Path in a Weighted Tree | Contests | Accepted | Python3; euler tour fenwick; bilingual |
@@ -279,6 +280,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4022 | K-th Digit in Infinite String | Contests | Accepted | Python3; digit math; bilingual |
 | 2026-12-16 | 4023 | Elevator Requests II | Contests | Accepted | Python3; interval DP; bilingual |
 | 2026-12-18 | 4024 | Nearest Available Drone | Contests | Accepted | Python3; Manhattan scan; bilingual |
+| 2026-12-21 | 4025 | Minimize the Maximum Waiting Time at Synchronized Traffic Lights | Contests | Accepted | Python3; longest green wait; bilingual |
 | 2026-12-18 | 4026 | Maximum Gap Between Stations | Contests | Accepted | Python3; L/R subsequence bounds; bilingual |
 | 2026-12-19 | 4027 | Elevator Requests III | Contests | Accepted | Python3; bitmask elevator DP; bilingual |
 | 2026-12-17 | 4030 | Check ASCII Palindromic | Contests | Accepted | Python3; 8-bit ASCII pal; bilingual |

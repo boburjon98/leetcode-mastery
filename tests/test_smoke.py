@@ -182,6 +182,14 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_longest_palindrome_after_substring_concatenation_ii():
+    s = load("13-contests/3504-longest-palindrome-after-substring-concatenation-ii.py")
+    assert s.longestPalindrome("a", "a") == 2
+    assert s.longestPalindrome("abc", "def") == 1
+    assert s.longestPalindrome("b", "aaaa") == 4
+    assert s.longestPalindrome("abcde", "ecdba") == 5
+
+
 def test_maximum_product_of_subsequences_with_an_alternating_sum_equal_to_k():
     s = load("13-contests/3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k.py")
     assert s.maxProduct([1, 2, 3], 2, 10) == 6
@@ -2016,6 +2024,13 @@ def test_nearest_available_drone():
     assert s.nearestDrone([[0, 0, 8], [2, 2, 9]], [3, 4]) == 1
     assert s.nearestDrone([[2, 1, 5], [4, 4, 5], [6, 6, 8]], [5, 5]) == 1
     assert s.nearestDrone([[4, 4, 5]], [8, 6]) == -1
+
+
+def test_minimize_the_maximum_waiting_time_at_synchronized_traffic_lights():
+    s = load("13-contests/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights.py")
+    assert s.minPenalty(8, [2, 3], [2, 5, 8, 11]) == 5
+    assert s.minPenalty(10, [3, 6, 8], [4, 9, 15]) == 1
+    assert s.minPenalty(5, [2], [2, 3, 4, 5, 6]) == 3
 
 
 def test_maximum_gap_between_stations():
