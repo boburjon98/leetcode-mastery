@@ -182,6 +182,15 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_longest_special_path_ii():
+    s = load("13-contests/3486-longest-special-path-ii.py")
+    assert s.longestSpecialPath(
+        [[0, 1, 1], [1, 2, 3], [1, 3, 1], [2, 4, 6], [4, 7, 2], [3, 5, 2], [3, 6, 5], [6, 8, 3]],
+        [1, 1, 0, 3, 1, 2, 1, 1, 0],
+    ) == [9, 3]
+    assert s.longestSpecialPath([[1, 0, 3], [0, 2, 4], [0, 3, 5]], [1, 1, 0, 2]) == [5, 2]
+
+
 def test_minimum_operations_to_make_array_elements_zero():
     s = load("13-contests/3495-minimum-operations-to-make-array-elements-zero.py")
     assert s.minOperations([[1, 2], [2, 4]]) == 3
@@ -762,6 +771,13 @@ def test_absolute_difference_between_maximum_and_minimum_k_elements():
     s = load("13-contests/3774-absolute-difference-between-maximum-and-minimum-k-elements.py")
     assert s.absDifference([5, 2, 2, 4], 2) == 5
     assert s.absDifference([100], 1) == 0
+
+
+def test_minimum_moves_to_balance_circular_array():
+    s = load("13-contests/3776-minimum-moves-to-balance-circular-array.py")
+    assert s.minMoves([5, 1, -4]) == 4
+    assert s.minMoves([1, 2, -5, 2]) == 6
+    assert s.minMoves([-3, 2]) == -1
 
 
 def test_minimum_deletions_to_make_alternating_substring():
