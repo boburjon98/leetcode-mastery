@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-21 | 3495 | Minimum Operations to Make Array Elements Zero | Contests | Accepted | Python3; quartering pair bound; bilingual |
 | 2026-12-21 | 3504 | Longest Palindrome After Substring Concatenation II | Contests | Accepted | Python3; palindrome outer-match DP; bilingual |
 | 2026-12-21 | 3509 | Maximum Product of Subsequences With an Alternating Sum Equal to K | Contests | Accepted | Python3; alt-sum product DP; bilingual |
 | 2026-12-21 | 3510 | Minimum Pair Removal to Sort Array II | Contests | Accepted | Python3; min-sum pair heap; bilingual |
@@ -118,6 +119,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3769 | Sort Integers by Binary Reflection | Contests | Accepted | Python3; reversed binary key; bilingual |
 | 2026-12-20 | 3774 | Absolute Difference Between Maximum and Minimum K Elements | Contests | Accepted | Python3; sorted k-sum difference; bilingual |
 | 2026-12-18 | 3777 | Minimum Deletions to Make Alternating Substring | Contests | Accepted | Python3; Fenwick equal flags; bilingual |
+| 2026-12-21 | 3781 | Maximum Score After Binary Swaps | Contests | Accepted | Python3; leftward one max heap; bilingual |
 | 2026-12-18 | 3782 | Last Remaining Integer After Alternating Deletion Operations | Contests | Accepted | Python3; AP survivor scan; bilingual |
 | 2026-12-21 | 3784 | Minimum Deletion Cost to Make All Characters Equal | Contests | Accepted | Python3; keep costliest letter; bilingual |
 | 2026-12-19 | 3785 | Minimum Swaps to Avoid Forbidden Values | Contests | Accepted | Python3; bad-count swap bound; bilingual |

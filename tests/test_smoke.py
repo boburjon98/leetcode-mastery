@@ -182,6 +182,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_minimum_operations_to_make_array_elements_zero():
+    s = load("13-contests/3495-minimum-operations-to-make-array-elements-zero.py")
+    assert s.minOperations([[1, 2], [2, 4]]) == 3
+    assert s.minOperations([[2, 6]]) == 4
+
+
 def test_longest_palindrome_after_substring_concatenation_ii():
     s = load("13-contests/3504-longest-palindrome-after-substring-concatenation-ii.py")
     assert s.longestPalindrome("a", "a") == 2
@@ -752,6 +758,12 @@ def test_minimum_deletions_to_make_alternating_substring():
     assert s.minDeletions("ABA", [[2, 1, 2], [1, 1], [2, 0, 2]]) == [0, 2]
     assert s.minDeletions("ABB", [[2, 0, 2], [1, 2], [2, 0, 2]]) == [1, 0]
     assert s.minDeletions("BABA", [[2, 0, 3], [1, 1], [2, 1, 3]]) == [0, 1]
+
+
+def test_maximum_score_after_binary_swaps():
+    s = load("13-contests/3781-maximum-score-after-binary-swaps.py")
+    assert s.maximumScore([2, 1, 5, 2, 3], "01010") == 7
+    assert s.maximumScore([4, 7, 2, 9], "0000") == 0
 
 
 def test_last_remaining_integer_after_alternating_deletion_operations():
