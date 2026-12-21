@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-21 | 3510 | Minimum Pair Removal to Sort Array II | Contests | Accepted | Python3; min-sum pair heap; bilingual |
 | 2026-12-21 | 3515 | Shortest Path in a Weighted Tree | Contests | Accepted | Python3; euler tour fenwick; bilingual |
 | 2026-12-21 | 3518 | Smallest Palindromic Rearrangement II | Contests | Accepted | Python3; k-th palindrome half; bilingual |
 | 2026-12-21 | 3519 | Count Numbers with Non-Decreasing Digits | Contests | Accepted | Python3; base digit walk; bilingual |
@@ -332,6 +333,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 4099 | Minimum Operations to Sort With Locked Indices | Contests | Accepted | Python3; barriers + inv; bilingual |
 | 2026-12-16 | 4100 | Minimum Cost Path With Even XOR Parity | Contests | Accepted | Python3; tree DP; bilingual |
 | 2026-12-17 | 4102 | Count Valid Substrings I | Contests | Accepted | Python3; avoid abc substr; bilingual |
+| 2026-12-21 | 4103 | Remove Elements by Type and Color | Contests | Accepted | Python3; type-color run stack; bilingual |
 | 2026-12-19 | 4104 | Count Valid Substrings II | Contests | Accepted | Python3; earliest abc subsequence; bilingual |
 | 2026-12-16 | 4105 | Repeated String Match II | Contests | Accepted | Python3; periodic check; bilingual |
 | 2026-12-16 | 4107 | Count Valid Suffix Sorts I | Contests | Accepted | Python3; LCP + descent; bilingual |

@@ -182,6 +182,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_minimum_pair_removal_to_sort_array_ii():
+    s = load("13-contests/3510-minimum-pair-removal-to-sort-array-ii.py")
+    assert s.minimumPairRemoval([5, 2, 3, 1]) == 2
+    assert s.minimumPairRemoval([1, 2, 2]) == 0
+
+
 def test_shortest_path_in_a_weighted_tree():
     s = load("13-contests/3515-shortest-path-in-a-weighted-tree.py")
     assert s.treeQueries(2, [[1, 2, 7]], [[2, 2], [1, 1, 2, 4], [2, 2]]) == [7, 4]
@@ -2290,6 +2296,13 @@ def test_count_valid_substrings_i():
     assert s.countValidSubstrings("abac") == 10
     assert s.countValidSubstrings("abc") == 5
     assert s.countValidSubstrings("ac") == 3
+
+
+def test_remove_elements_by_type_and_color():
+    s = load("13-contests/4103-remove-elements-by-type-and-color.py")
+    assert s.canRemoveAll([0, 1, 1, 0], [5, 3, 3, 5], [2, 2]) is True
+    assert s.canRemoveAll([0, 1, 0], [9, 9, 9], [3, 2]) is False
+    assert s.canRemoveAll([2, 0, 1, 2], [7, 5, 4, 7], [3, 1, 2]) is False
 
 
 def test_count_valid_substrings_ii():
