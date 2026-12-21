@@ -113,6 +113,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3791 | Number of Balanced Integers in a Range | Contests | Accepted | Python3; digit DP odd/even; bilingual |
 | 2026-12-19 | 3797 | Count Routes to Climb a Rectangular Grid | Contests | Accepted | Python3; grid route prefix DP; bilingual |
 | 2026-12-18 | 3798 | Largest Even Number | Contests | Accepted | Python3; prefix through last 2; bilingual |
+| 2026-12-21 | 3800 | Minimum Cost to Make Two Binary Strings Equal | Contests | Accepted | Python3; mismatch flip pair cross; bilingual |
 | 2026-12-18 | 3801 | Minimum Cost to Merge Sorted Lists | Contests | Accepted | Python3; bitmask merge DP; bilingual |
 | 2026-12-18 | 3803 | Count Residue Prefixes | Contests | Accepted | Python3; distinct vs len%3; bilingual |
 | 2026-12-21 | 3805 | Count Caesar Cipher Pairs | Contests | Accepted | Python3; shift signature counts; bilingual |
@@ -180,6 +181,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3906 | Count Good Integers on a Grid Path | Contests | Accepted | Python3; digit DP grid path; bilingual |
 | 2026-12-18 | 3908 | Valid Digit Number | Contests | Accepted | Python3; digit presence; bilingual |
 | 2026-12-18 | 3909 | Compare Sums of Bitonic Parts | Contests | Accepted | Python3; peak + side sums; bilingual |
+| 2026-12-21 | 3910 | Count Connected Subgraphs with Even Node Sum | Contests | Accepted | Python3; subset connectivity scan; bilingual |
 | 2026-12-16 | 3911 | K-th Smallest Remaining Even Integer in Subarray Queries | Contests | Accepted | Python3; even rank BS; bilingual |
 | 2026-12-18 | 3914 | Minimum Operations to Make Array Non Decreasing | Contests | Accepted | Python3; sum adjacent drops; bilingual |
 | 2026-12-17 | 3915 | Maximum Sum of Alternating Subsequence With Distance ≥ K | Contests | Accepted | Python3; peak/valley segtree; bilingual |

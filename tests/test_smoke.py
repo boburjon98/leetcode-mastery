@@ -725,6 +725,13 @@ def test_largest_even_number():
     assert s.largestEven("1") == ""
 
 
+def test_minimum_cost_to_make_two_binary_strings_equal():
+    s = load("13-contests/3800-minimum-cost-to-make-two-binary-strings-equal.py")
+    assert s.minimumCost("01000", "10111", 10, 2, 2) == 16
+    assert s.minimumCost("001", "110", 2, 100, 100) == 6
+    assert s.minimumCost("1010", "1010", 5, 5, 5) == 0
+
+
 def test_minimum_cost_to_merge_sorted_lists():
     s = load("13-contests/3801-minimum-cost-to-merge-sorted-lists.py")
 
@@ -1171,6 +1178,12 @@ def test_multi_source_flood_fill():
     assert s.colorGrid(3, 3, [[0, 0, 1], [2, 2, 2]]) == [[1, 1, 2], [1, 2, 2], [2, 2, 2]]
     assert s.colorGrid(3, 3, [[0, 1, 3], [1, 1, 5]]) == [[3, 3, 3], [5, 5, 5], [5, 5, 5]]
     assert s.colorGrid(2, 2, [[1, 1, 5]]) == [[5, 5], [5, 5]]
+
+
+def test_count_connected_subgraphs_with_even_node_sum():
+    s = load("13-contests/3910-count-connected-subgraphs-with-even-node-sum.py")
+    assert s.evenSumSubgraphs([1, 0, 1], [[0, 1], [1, 2]]) == 2
+    assert s.evenSumSubgraphs([1], []) == 0
 
 
 def test_compare_sums_of_bitonic_parts():
