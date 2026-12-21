@@ -57,6 +57,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3615 | Longest Palindromic Path in Graph | Contests | Accepted | Python3; bitmask palindrome ends; bilingual |
 | 2026-12-20 | 3620 | Network Recovery Pathways | Contests | Accepted | Python3; score binary search DAG; bilingual |
 | 2026-12-19 | 3621 | Number of Integers With Popcount-Depth Equal to K I | Contests | Accepted | Python3; binary digit DP depth; bilingual |
+| 2026-12-21 | 3624 | Number of Integers With Popcount-Depth Equal to K II | Contests | Accepted | Python3; Fenwick per popcount depth; bilingual |
 | 2026-12-19 | 3625 | Count Number of Trapezoids II | Contests | Accepted | Python3; parallel segments - parallelograms; bilingual |
 | 2026-12-19 | 3630 | Partition Array for Maximum XOR and AND | Contests | Accepted | Python3; subset AND + XOR basis; bilingual |
 | 2026-12-21 | 3633 | Earliest Finish Time for Land and Water Rides I | Contests | Accepted | Python3; both ride orders; bilingual |
@@ -212,6 +213,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3965 | Finish Time of Tasks I | Contests | Accepted | Python3; tree child finish times; bilingual |
 | 2026-12-18 | 3966 | Count Good Integers in a Range | Contests | Accepted | Python3; digit DP adj gap; bilingual |
 | 2026-12-17 | 3969 | Valid Subarrays With Matching Sum Digits I | Contests | Accepted | Python3; O(n²) first/last digit; bilingual |
+| 2026-12-21 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Contests | Accepted | Python3; Dijkstra label run length; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |
 | 2026-12-17 | 3974 | Maximum Total Sum of K Selected Elements | Contests | Accepted | Python3; sort + mul weights; bilingual |
 | 2026-12-17 | 3975 | Filter Occupied Intervals | Contests | Accepted | Python3; merge + clip free; bilingual |

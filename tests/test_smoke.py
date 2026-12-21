@@ -331,6 +331,13 @@ def test_number_of_integers_with_popcount_depth_equal_to_k_i():
     assert s.popcountDepth(7, 2) == 3
 
 
+def test_number_of_integers_with_popcount_depth_equal_to_k_ii():
+    s = load("13-contests/3624-number-of-integers-with-popcount-depth-equal-to-k-ii.py")
+    assert s.popcountDepth([2, 4], [[1, 0, 1, 1], [2, 1, 1], [1, 0, 1, 0]]) == [2, 1]
+    assert s.popcountDepth([3, 5, 6], [[1, 0, 2, 2], [2, 1, 4], [1, 1, 2, 1], [1, 0, 1, 0]]) == [3, 1, 0]
+    assert s.popcountDepth([1, 2], [[1, 0, 1, 1], [2, 0, 3], [1, 0, 0, 1], [1, 0, 0, 2]]) == [1, 0, 1]
+
+
 def test_count_number_of_trapezoids_ii():
     s = load("13-contests/3625-count-number-of-trapezoids-ii.py")
     assert s.countTrapezoids([[-3, 2], [3, 0], [2, 3], [3, 2], [2, -3]]) == 2
@@ -1701,6 +1708,13 @@ def test_valid_subarrays_with_matching_sum_digits_i():
     s = load("13-contests/3969-valid-subarrays-with-matching-sum-digits-i.py")
     assert s.countValidSubarrays([1, 100, 1], 1) == 4
     assert s.countValidSubarrays([1], 2) == 0
+
+
+def test_shortest_path_with_at_most_k_consecutive_identical_characters():
+    s = load("13-contests/3970-shortest-path-with-at-most-k-consecutive-identical-characters.py")
+    assert s.shortestPath(3, [[0, 1, 1], [1, 2, 1], [0, 2, 3]], "aab", 1) == 3
+    assert s.shortestPath(3, [[0, 1, 1], [1, 2, 1], [0, 2, 3]], "aab", 2) == 2
+    assert s.shortestPath(3, [[0, 1, 1], [1, 2, 1]], "aaa", 2) == -1
 
 
 def test_widest_possible_fence():
