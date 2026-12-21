@@ -176,6 +176,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximum_profit_from_valid_topological_order_in_dag():
+    s = load("13-contests/3530-maximum-profit-from-valid-topological-order-in-dag.py")
+    assert s.maxProfit(2, [[0, 1]], [2, 3]) == 8
+    assert s.maxProfit(3, [[0, 1], [0, 2]], [1, 6, 3]) == 25
+
+
 def test_concatenated_divisibility():
     s = load("13-contests/3533-concatenated-divisibility.py")
     assert s.concatenatedDivisibility([3, 12, 45], 5) == [3, 12, 45]
@@ -707,6 +713,12 @@ def test_count_residue_prefixes():
     assert s.residuePrefixes("abc") == 2
     assert s.residuePrefixes("dd") == 1
     assert s.residuePrefixes("bob") == 2
+
+
+def test_count_caesar_cipher_pairs():
+    s = load("13-contests/3805-count-caesar-cipher-pairs.py")
+    assert s.countPairs(["fusion", "layout"]) == 1
+    assert s.countPairs(["ab", "aa", "za", "aa"]) == 2
 
 
 def test_maximum_bitwise_and_after_increment_operations():

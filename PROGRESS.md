@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-21 | 3530 | Maximum Profit from Valid Topological Order in DAG | Contests | Accepted | Python3; free-node merge or mask DP; bilingual |
 | 2026-12-21 | 3533 | Concatenated Divisibility | Contests | Accepted | Python3; suffix mask divisibility DP; bilingual |
 | 2026-12-21 | 3538 | Merge Operations for Minimum Travel Time | Contests | Accepted | Python3; kept-sign removal DP; bilingual |
 | 2026-12-20 | 3544 | Subtree Inversion Sum | Contests | Accepted | Python3; inversion parity distance DP; bilingual |
@@ -112,6 +113,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3798 | Largest Even Number | Contests | Accepted | Python3; prefix through last 2; bilingual |
 | 2026-12-18 | 3801 | Minimum Cost to Merge Sorted Lists | Contests | Accepted | Python3; bitmask merge DP; bilingual |
 | 2026-12-18 | 3803 | Count Residue Prefixes | Contests | Accepted | Python3; distinct vs len%3; bilingual |
+| 2026-12-21 | 3805 | Count Caesar Cipher Pairs | Contests | Accepted | Python3; shift signature counts; bilingual |
 | 2026-12-19 | 3806 | Maximum Bitwise AND After Increment Operations | Contests | Accepted | Python3; greedy high bits; bilingual |
 | 2026-12-21 | 3809 | Best Reachable Tower | Contests | Accepted | Python3; quality then lex coordinates; bilingual |
 | 2026-12-20 | 3810 | Minimum Operations to Reach Target Array | Contests | Accepted | Python3; distinct mismatched values; bilingual |
