@@ -37,8 +37,10 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-21 | 3480 | Maximize Subarrays After Removing One Conflicting Pair | Contests | Accepted | Python3; best-left removal gain; bilingual |
 | 2026-12-21 | 3485 | Longest Common Prefix of K Strings After Removal | Contests | Accepted | Python3; trie depth heap removal; bilingual |
 | 2026-12-21 | 3486 | Longest Special Path II | Contests | Accepted | Python3; one-duplicate special path; bilingual |
+| 2026-12-21 | 3490 | Count Beautiful Numbers | Contests | Accepted | Python3; digit DP product vs sum; bilingual |
 | 2026-12-21 | 3495 | Minimum Operations to Make Array Elements Zero | Contests | Accepted | Python3; quartering pair bound; bilingual |
 | 2026-12-21 | 3504 | Longest Palindrome After Substring Concatenation II | Contests | Accepted | Python3; palindrome outer-match DP; bilingual |
 | 2026-12-21 | 3505 | Minimum Operations to Make Elements Within K Subarrays Equal | Contests | Accepted | Python3; sliding median window DP; bilingual |
@@ -53,6 +55,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3538 | Merge Operations for Minimum Travel Time | Contests | Accepted | Python3; kept-sign removal DP; bilingual |
 | 2026-12-21 | 3539 | Find Sum of Array Product of Magical Sequences | Contests | Accepted | Python3; magical carry frequency DP; bilingual |
 | 2026-12-20 | 3544 | Subtree Inversion Sum | Contests | Accepted | Python3; inversion parity distance DP; bilingual |
+| 2026-12-21 | 3545 | Minimum Deletions for At Most K Distinct Characters | Contests | Accepted | Python3; drop rarest distinct chars; bilingual |
 | 2026-12-20 | 3547 | Maximum Sum of Edge Values in a Graph | Contests | Accepted | Python3; path cycle value order; bilingual |
 | 2026-12-20 | 3548 | Equal Sum Grid Partition II | Contests | Accepted | Python3; cut plus one discount; bilingual |
 | 2026-12-20 | 3553 | Minimum Weighted Subgraph With the Required Paths II | Contests | Accepted | Python3; LCA Steiner weight; bilingual |
@@ -123,6 +126,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3768 | Minimum Inversion Count in Subarrays of Fixed Length | Contests | Accepted | Python3; window Fenwick inv; bilingual |
 | 2026-12-19 | 3769 | Sort Integers by Binary Reflection | Contests | Accepted | Python3; reversed binary key; bilingual |
 | 2026-12-20 | 3774 | Absolute Difference Between Maximum and Minimum K Elements | Contests | Accepted | Python3; sorted k-sum difference; bilingual |
+| 2026-12-21 | 3775 | Reverse Words With Same Vowel Count | Contests | Accepted | Python3; reverse matching vowel words; bilingual |
 | 2026-12-21 | 3776 | Minimum Moves to Balance Circular Array | Contests | Accepted | Python3; closest surplus deficit; bilingual |
 | 2026-12-18 | 3777 | Minimum Deletions to Make Alternating Substring | Contests | Accepted | Python3; Fenwick equal flags; bilingual |
 | 2026-12-21 | 3779 | Minimum Number of Operations to Have Distinct Elements | Contests | Accepted | Python3; distinct suffix groups of three; bilingual |
@@ -144,6 +148,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3800 | Minimum Cost to Make Two Binary Strings Equal | Contests | Accepted | Python3; mismatch flip pair cross; bilingual |
 | 2026-12-18 | 3801 | Minimum Cost to Merge Sorted Lists | Contests | Accepted | Python3; bitmask merge DP; bilingual |
 | 2026-12-18 | 3803 | Count Residue Prefixes | Contests | Accepted | Python3; distinct vs len%3; bilingual |
+| 2026-12-21 | 3804 | Number of Centered Subarrays | Contests | Accepted | Python3; window sum membership; bilingual |
 | 2026-12-21 | 3805 | Count Caesar Cipher Pairs | Contests | Accepted | Python3; shift signature counts; bilingual |
 | 2026-12-19 | 3806 | Maximum Bitwise AND After Increment Operations | Contests | Accepted | Python3; greedy high bits; bilingual |
 | 2026-12-21 | 3809 | Best Reachable Tower | Contests | Accepted | Python3; quality then lex coordinates; bilingual |

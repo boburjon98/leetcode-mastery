@@ -182,6 +182,14 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximize_subarrays_after_removing_one_conflicting_pair():
+    s = load(
+        "13-contests/3480-maximize-subarrays-after-removing-one-conflicting-pair.py"
+    )
+    assert s.maxSubarrays(4, [[2, 3], [1, 4]]) == 9
+    assert s.maxSubarrays(5, [[1, 2], [2, 5], [3, 5]]) == 12
+
+
 def test_longest_common_prefix_of_k_strings_after_removal():
     s = load(
         "13-contests/3485-longest-common-prefix-of-k-strings-after-removal.py"
@@ -203,6 +211,12 @@ def test_longest_special_path_ii():
         [1, 1, 0, 3, 1, 2, 1, 1, 0],
     ) == [9, 3]
     assert s.longestSpecialPath([[1, 0, 3], [0, 2, 4], [0, 3, 5]], [1, 1, 0, 2]) == [5, 2]
+
+
+def test_count_beautiful_numbers():
+    s = load("13-contests/3490-count-beautiful-numbers.py")
+    assert s.beautifulNumbers(10, 20) == 2
+    assert s.beautifulNumbers(1, 15) == 10
 
 
 def test_minimum_operations_to_make_array_elements_zero():
@@ -300,6 +314,15 @@ def test_subtree_inversion_sum():
     ) == 27
     assert s.subtreeInversionSum([[0, 1], [1, 2], [2, 3], [3, 4]], [-1, 3, -2, 4, -5], 2) == 9
     assert s.subtreeInversionSum([[0, 1], [0, 2]], [0, -1, -2], 3) == 3
+
+
+def test_minimum_deletions_for_at_most_k_distinct_characters():
+    s = load(
+        "13-contests/3545-minimum-deletions-for-at-most-k-distinct-characters.py"
+    )
+    assert s.minDeletion("abc", 2) == 1
+    assert s.minDeletion("aabb", 2) == 0
+    assert s.minDeletion("yyyzz", 1) == 2
 
 
 def test_maximum_sum_of_edge_values_in_a_graph():
@@ -793,6 +816,13 @@ def test_absolute_difference_between_maximum_and_minimum_k_elements():
     assert s.absDifference([100], 1) == 0
 
 
+def test_reverse_words_with_same_vowel_count():
+    s = load("13-contests/3775-reverse-words-with-same-vowel-count.py")
+    assert s.reverseWords("cat and mice") == "cat dna mice"
+    assert s.reverseWords("book is nice") == "book is ecin"
+    assert s.reverseWords("banana healthy") == "banana healthy"
+
+
 def test_minimum_moves_to_balance_circular_array():
     s = load("13-contests/3776-minimum-moves-to-balance-circular-array.py")
     assert s.minMoves([5, 1, -4]) == 4
@@ -948,6 +978,12 @@ def test_count_residue_prefixes():
     assert s.residuePrefixes("abc") == 2
     assert s.residuePrefixes("dd") == 1
     assert s.residuePrefixes("bob") == 2
+
+
+def test_number_of_centered_subarrays():
+    s = load("13-contests/3804-number-of-centered-subarrays.py")
+    assert s.centeredSubarrays([-1, 1, 0]) == 5
+    assert s.centeredSubarrays([2, -3]) == 2
 
 
 def test_count_caesar_cipher_pairs():
