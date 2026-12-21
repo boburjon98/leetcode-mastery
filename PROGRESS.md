@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-21 | 3515 | Shortest Path in a Weighted Tree | Contests | Accepted | Python3; euler tour fenwick; bilingual |
 | 2026-12-21 | 3518 | Smallest Palindromic Rearrangement II | Contests | Accepted | Python3; k-th palindrome half; bilingual |
 | 2026-12-21 | 3519 | Count Numbers with Non-Decreasing Digits | Contests | Accepted | Python3; base digit walk; bilingual |
 | 2026-12-21 | 3530 | Maximum Profit from Valid Topological Order in DAG | Contests | Accepted | Python3; free-node merge or mask DP; bilingual |
@@ -54,6 +55,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3579 | Minimum Steps to Convert String with Operations | Contests | Accepted | Python3; substring reverse swap DP; bilingual |
 | 2026-12-20 | 3585 | Find Weighted Median Node in Tree | Contests | Accepted | Python3; path median binary lift; bilingual |
 | 2026-12-20 | 3590 | Kth Smallest Path XOR Sum | Contests | Accepted | Python3; subtree xor small-to-large; bilingual |
+| 2026-12-21 | 3591 | Check if Any Element Has Prime Frequency | Contests | Accepted | Python3; prime frequency scan; bilingual |
 | 2026-12-20 | 3594 | Minimum Time to Transport All Individuals | Contests | Accepted | Python3; boat mask stage Dijkstra; bilingual |
 | 2026-12-20 | 3605 | Minimum Stability Factor of Array | Contests | Accepted | Python3; gcd sparse binary search; bilingual |
 | 2026-12-21 | 3606 | Coupon Code Validator | Contests | Accepted | Python3; filter then category sort; bilingual |
@@ -113,6 +115,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3785 | Minimum Swaps to Avoid Forbidden Values | Contests | Accepted | Python3; bad-count swap bound; bilingual |
 | 2026-12-18 | 3786 | Total Sum of Interaction Cost in Tree Groups | Contests | Accepted | Python3; tree edge groups; bilingual |
 | 2026-12-18 | 3791 | Number of Balanced Integers in a Range | Contests | Accepted | Python3; digit DP odd/even; bilingual |
+| 2026-12-21 | 3795 | Minimum Subarray Length With Distinct Sum At Least K | Contests | Accepted | Python3; distinct-sum window; bilingual |
 | 2026-12-21 | 3796 | Find Maximum Value in a Constrained Sequence | Contests | Accepted | Python3; bidirectional cap sweep; bilingual |
 | 2026-12-19 | 3797 | Count Routes to Climb a Rectangular Grid | Contests | Accepted | Python3; grid route prefix DP; bilingual |
 | 2026-12-18 | 3798 | Largest Even Number | Contests | Accepted | Python3; prefix through last 2; bilingual |

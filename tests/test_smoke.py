@@ -182,6 +182,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_shortest_path_in_a_weighted_tree():
+    s = load("13-contests/3515-shortest-path-in-a-weighted-tree.py")
+    assert s.treeQueries(2, [[1, 2, 7]], [[2, 2], [1, 1, 2, 4], [2, 2]]) == [7, 4]
+    assert s.treeQueries(3, [[1, 2, 2], [1, 3, 4]], [[2, 1], [2, 3], [1, 1, 3, 7], [2, 2], [2, 3]]) == [0, 4, 2, 7]
+    assert s.treeQueries(4, [[1, 2, 2], [2, 3, 1], [3, 4, 5]], [[2, 4], [2, 3], [1, 2, 3, 3], [2, 2], [2, 3]]) == [8, 3, 2, 5]
+
+
 def test_smallest_palindromic_rearrangement_ii():
     s = load("13-contests/3518-smallest-palindromic-rearrangement-ii.py")
     assert s.smallestPalindrome("abba", 2) == "baab"
@@ -310,6 +317,13 @@ def test_kth_smallest_path_xor_sum():
     s = load("13-contests/3590-kth-smallest-path-xor-sum.py")
     assert s.kthSmallest([-1, 0, 0], [1, 1, 1], [[0, 1], [0, 2], [0, 3]]) == [0, 1, -1]
     assert s.kthSmallest([-1, 0, 1], [5, 2, 7], [[0, 1], [1, 2], [1, 3], [2, 1]]) == [0, 7, -1, 0]
+
+
+def test_check_if_any_element_has_prime_frequency():
+    s = load("13-contests/3591-check-if-any-element-has-prime-frequency.py")
+    assert s.checkPrimeFrequency([1, 2, 3, 4, 5, 4]) is True
+    assert s.checkPrimeFrequency([1, 2, 3, 4, 5]) is False
+    assert s.checkPrimeFrequency([2, 2, 2, 4, 4]) is True
 
 
 def test_minimum_time_to_transport_all_individuals():
@@ -721,6 +735,13 @@ def test_number_of_balanced_integers_in_a_range():
     assert s.countBalanced(1, 100) == 9
     assert s.countBalanced(120, 129) == 1
     assert s.countBalanced(1234, 1234) == 0
+
+
+def test_minimum_subarray_length_with_distinct_sum_at_least_k():
+    s = load("13-contests/3795-minimum-subarray-length-with-distinct-sum-at-least-k.py")
+    assert s.minLength([2, 2, 3, 1], 4) == 2
+    assert s.minLength([3, 2, 3, 4], 5) == 2
+    assert s.minLength([5, 5, 4], 5) == 1
 
 
 def test_find_maximum_value_in_a_constrained_sequence():
