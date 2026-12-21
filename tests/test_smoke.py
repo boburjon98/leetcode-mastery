@@ -176,6 +176,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_concatenated_divisibility():
+    s = load("13-contests/3533-concatenated-divisibility.py")
+    assert s.concatenatedDivisibility([3, 12, 45], 5) == [3, 12, 45]
+    assert s.concatenatedDivisibility([10, 5], 10) == [5, 10]
+    assert s.concatenatedDivisibility([1, 2, 3], 5) == []
+
+
 def test_merge_operations_for_minimum_travel_time():
     s = load("13-contests/3538-merge-operations-for-minimum-travel-time.py")
     assert s.minTravelTime(10, 4, 1, [0, 3, 8, 10], [5, 8, 3, 6]) == 62
@@ -329,6 +336,12 @@ def test_number_of_integers_with_popcount_depth_equal_to_k_i():
     s = load("13-contests/3621-number-of-integers-with-popcount-depth-equal-to-k-i.py")
     assert s.popcountDepth(4, 1) == 2
     assert s.popcountDepth(7, 2) == 3
+
+
+def test_check_divisibility_by_digit_sum_and_product():
+    s = load("13-contests/3622-check-divisibility-by-digit-sum-and-product.py")
+    assert s.checkDivisibility(99) is True
+    assert s.checkDivisibility(23) is False
 
 
 def test_number_of_integers_with_popcount_depth_equal_to_k_ii():
@@ -1702,6 +1715,12 @@ def test_count_good_integers_in_a_range():
     s = load("13-contests/3966-count-good-integers-in-a-range.py")
     assert s.goodIntegers(10, 15, 1) == 3
     assert s.goodIntegers(201, 204, 2) == 2
+
+
+def test_maximum_manhattan_distance_after_all_moves():
+    s = load("13-contests/3968-maximum-manhattan-distance-after-all-moves.py")
+    assert s.maxDistance("L_D_") == 4
+    assert s.maxDistance("U_R") == 3
 
 
 def test_valid_subarrays_with_matching_sum_digits_i():

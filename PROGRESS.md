@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-21 | 3533 | Concatenated Divisibility | Contests | Accepted | Python3; suffix mask divisibility DP; bilingual |
 | 2026-12-21 | 3538 | Merge Operations for Minimum Travel Time | Contests | Accepted | Python3; kept-sign removal DP; bilingual |
 | 2026-12-20 | 3544 | Subtree Inversion Sum | Contests | Accepted | Python3; inversion parity distance DP; bilingual |
 | 2026-12-20 | 3547 | Maximum Sum of Edge Values in a Graph | Contests | Accepted | Python3; path cycle value order; bilingual |
@@ -57,6 +58,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3615 | Longest Palindromic Path in Graph | Contests | Accepted | Python3; bitmask palindrome ends; bilingual |
 | 2026-12-20 | 3620 | Network Recovery Pathways | Contests | Accepted | Python3; score binary search DAG; bilingual |
 | 2026-12-19 | 3621 | Number of Integers With Popcount-Depth Equal to K I | Contests | Accepted | Python3; binary digit DP depth; bilingual |
+| 2026-12-21 | 3622 | Check Divisibility by Digit Sum and Product | Contests | Accepted | Python3; digit sum plus product; bilingual |
 | 2026-12-21 | 3624 | Number of Integers With Popcount-Depth Equal to K II | Contests | Accepted | Python3; Fenwick per popcount depth; bilingual |
 | 2026-12-19 | 3625 | Count Number of Trapezoids II | Contests | Accepted | Python3; parallel segments - parallelograms; bilingual |
 | 2026-12-19 | 3630 | Partition Array for Maximum XOR and AND | Contests | Accepted | Python3; subset AND + XOR basis; bilingual |
@@ -212,6 +214,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3964 | Minimum Lights to Illuminate a Road | Contests | Accepted | Python3; diff + gap greedy; bilingual |
 | 2026-12-20 | 3965 | Finish Time of Tasks I | Contests | Accepted | Python3; tree child finish times; bilingual |
 | 2026-12-18 | 3966 | Count Good Integers in a Range | Contests | Accepted | Python3; digit DP adj gap; bilingual |
+| 2026-12-21 | 3968 | Maximum Manhattan Distance After All Moves | Contests | Accepted | Python3; fixed distance plus wildcards; bilingual |
 | 2026-12-17 | 3969 | Valid Subarrays With Matching Sum Digits I | Contests | Accepted | Python3; O(n²) first/last digit; bilingual |
 | 2026-12-21 | 3970 | Shortest Path With At Most K Consecutive Identical Characters | Contests | Accepted | Python3; Dijkstra label run length; bilingual |
 | 2026-12-16 | 3971 | Maximum Total Value | Contests | Accepted | Python3; thresh + arith; bilingual |
