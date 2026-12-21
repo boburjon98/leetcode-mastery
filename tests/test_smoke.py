@@ -182,6 +182,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_permutations_iv():
+    s = load("13-contests/3470-permutations-iv.py")
+    assert s.permute(4, 6) == [3, 4, 1, 2]
+    assert s.permute(3, 2) == [3, 2, 1]
+    assert s.permute(2, 3) == []
+
+
 def test_maximize_subarrays_after_removing_one_conflicting_pair():
     s = load(
         "13-contests/3480-maximize-subarrays-after-removing-one-conflicting-pair.py"
@@ -808,6 +815,12 @@ def test_sort_integers_by_binary_reflection():
     s = load("13-contests/3769-sort-integers-by-binary-reflection.py")
     assert s.sortByReflection([4, 5, 4]) == [4, 4, 5]
     assert s.sortByReflection([3, 6, 5, 8]) == [8, 3, 6, 5]
+
+
+def test_total_score_of_dungeon_runs():
+    s = load("13-contests/3771-total-score-of-dungeon-runs.py")
+    assert s.totalScore(11, [3, 6, 7], [4, 2, 5]) == 3
+    assert s.totalScore(2, [10000, 1], [1, 1]) == 1
 
 
 def test_absolute_difference_between_maximum_and_minimum_k_elements():

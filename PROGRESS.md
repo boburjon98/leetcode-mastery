@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-21 | 3470 | Permutations IV | Contests | Accepted | Python3; lex alternating parity ways; bilingual |
 | 2026-12-21 | 3480 | Maximize Subarrays After Removing One Conflicting Pair | Contests | Accepted | Python3; best-left removal gain; bilingual |
 | 2026-12-21 | 3485 | Longest Common Prefix of K Strings After Removal | Contests | Accepted | Python3; trie depth heap removal; bilingual |
 | 2026-12-21 | 3486 | Longest Special Path II | Contests | Accepted | Python3; one-duplicate special path; bilingual |
@@ -125,6 +126,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3762 | Minimum Operations to Equalize Subarrays | Contests | Accepted | Python3; residue sparse + median; bilingual |
 | 2026-12-18 | 3768 | Minimum Inversion Count in Subarrays of Fixed Length | Contests | Accepted | Python3; window Fenwick inv; bilingual |
 | 2026-12-19 | 3769 | Sort Integers by Binary Reflection | Contests | Accepted | Python3; reversed binary key; bilingual |
+| 2026-12-21 | 3771 | Total Score of Dungeon Runs | Contests | Accepted | Python3; prefix HP bisect starts; bilingual |
 | 2026-12-20 | 3774 | Absolute Difference Between Maximum and Minimum K Elements | Contests | Accepted | Python3; sorted k-sum difference; bilingual |
 | 2026-12-21 | 3775 | Reverse Words With Same Vowel Count | Contests | Accepted | Python3; reverse matching vowel words; bilingual |
 | 2026-12-21 | 3776 | Minimum Moves to Balance Circular Array | Contests | Accepted | Python3; closest surplus deficit; bilingual |
