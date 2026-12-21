@@ -182,6 +182,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_smallest_palindromic_rearrangement_ii():
+    s = load("13-contests/3518-smallest-palindromic-rearrangement-ii.py")
+    assert s.smallestPalindrome("abba", 2) == "baab"
+    assert s.smallestPalindrome("aa", 2) == ""
+    assert s.smallestPalindrome("bacab", 1) == "abcba"
+
+
 def test_count_numbers_with_non_decreasing_digits():
     s = load("13-contests/3519-count-numbers-with-non-decreasing-digits.py")
     assert s.countNumbers("23", "28", 8) == 3
@@ -714,6 +721,12 @@ def test_number_of_balanced_integers_in_a_range():
     assert s.countBalanced(1, 100) == 9
     assert s.countBalanced(120, 129) == 1
     assert s.countBalanced(1234, 1234) == 0
+
+
+def test_find_maximum_value_in_a_constrained_sequence():
+    s = load("13-contests/3796-find-maximum-value-in-a-constrained-sequence.py")
+    assert s.findMaxVal(10, [[3, 1], [8, 1]], [2, 2, 3, 1, 4, 5, 1, 1, 2]) == 6
+    assert s.findMaxVal(8, [[3, 2]], [3, 5, 2, 4, 2, 3, 1]) == 12
 
 
 def test_count_routes_to_climb_a_rectangular_grid():
