@@ -188,6 +188,12 @@ def test_minimum_operations_to_make_array_elements_zero():
     assert s.minOperations([[2, 6]]) == 4
 
 
+def test_minimum_operations_to_make_elements_within_k_subarrays_equal():
+    s = load("13-contests/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.py")
+    assert s.minOperations([5, -2, 1, 3, 7, 3, 6, 4, -1], 3, 2) == 8
+    assert s.minOperations([9, -2, -2, -2, 1, 5], 2, 2) == 3
+
+
 def test_longest_palindrome_after_substring_concatenation_ii():
     s = load("13-contests/3504-longest-palindrome-after-substring-concatenation-ii.py")
     assert s.longestPalindrome("a", "a") == 2
@@ -240,6 +246,13 @@ def test_concatenated_divisibility():
     assert s.concatenatedDivisibility([3, 12, 45], 5) == [3, 12, 45]
     assert s.concatenatedDivisibility([10, 5], 10) == [5, 10]
     assert s.concatenatedDivisibility([1, 2, 3], 5) == []
+
+
+def test_path_existence_queries_in_a_graph_ii():
+    s = load("13-contests/3534-path-existence-queries-in-a-graph-ii.py")
+    assert s.pathExistenceQueries(5, [1, 8, 3, 4, 2], 3, [[0, 3], [2, 4]]) == [1, 1]
+    assert s.pathExistenceQueries(5, [5, 3, 1, 9, 10], 2, [[0, 1], [0, 2], [2, 3], [4, 3]]) == [1, 2, -1, 1]
+    assert s.pathExistenceQueries(3, [3, 6, 1], 1, [[0, 0], [0, 1], [1, 2]]) == [0, -1, -1]
 
 
 def test_merge_operations_for_minimum_travel_time():
@@ -760,6 +773,12 @@ def test_minimum_deletions_to_make_alternating_substring():
     assert s.minDeletions("BABA", [[2, 0, 3], [1, 1], [2, 1, 3]]) == [0, 1]
 
 
+def test_maximum_sum_of_three_numbers_divisible_by_three():
+    s = load("13-contests/3780-maximum-sum-of-three-numbers-divisible-by-three.py")
+    assert s.maximumSum([4, 2, 3, 1]) == 9
+    assert s.maximumSum([2, 1, 5]) == 0
+
+
 def test_maximum_score_after_binary_swaps():
     s = load("13-contests/3781-maximum-score-after-binary-swaps.py")
     assert s.maximumScore([2, 1, 5, 2, 3], "01010") == 7
@@ -1197,6 +1216,13 @@ def test_count_subarrays_with_k_distinct_integers():
     assert s.countSubarrays([3, 1, 2, 4], 2, 1) == 3
 
 
+def test_construct_uniform_parity_array_ii():
+    s = load("13-contests/3876-construct-uniform-parity-array-ii.py")
+    assert s.uniformArray([1, 4, 7]) is True
+    assert s.uniformArray([2, 3]) is False
+    assert s.uniformArray([4, 6]) is True
+
+
 def test_minimum_removals_to_achieve_target_xor():
     s = load("13-contests/3877-minimum-removals-to-achieve-target-xor.py")
     assert s.minRemovals([1, 2, 3], 2) == 1
@@ -1509,6 +1535,12 @@ def test_minimum_swaps_to_move_zeros_to_end():
     assert s.minimumSwaps([1, 2, 0]) == 0
 
 
+def test_check_adjacent_digit_differences():
+    s = load("13-contests/3931-check-adjacent-digit-differences.py")
+    assert s.isAdjacentDiffAtMostTwo("132") is True
+    assert s.isAdjacentDiffAtMostTwo("129") is False
+
+
 def test_count_k_th_roots_in_a_range():
     s = load("13-contests/3932-count-k-th-roots-in-a-range.py")
     assert s.countKthRoots(1, 9, 3) == 2
@@ -1771,6 +1803,13 @@ def test_lexicographically_largest_string_after_pair_transformations():
     )
     assert s.largestString([2, 5, 7]) == ["b", "ca", "cba"]
     assert s.largestString([3, 9, 1]) == ["ba", "da", "a"]
+
+
+def test_minimum_bishop_moves_to_reach_target():
+    s = load("13-contests/4034-minimum-bishop-moves-to-reach-target.py")
+    assert s.minBishopMoves([8, 1], [1, 8]) == 1
+    assert s.minBishopMoves([4, 2], [1, 3]) == 2
+    assert s.minBishopMoves([1, 1], [3, 4]) == -1
 
 
 def test_maximum_valid_split_positions_i():
@@ -2530,6 +2569,13 @@ def test_count_magical_substring_pairs_ii():
     assert s.countMagicalPairs("aba") == 2
     assert s.countMagicalPairs("kkk") == 4
     assert s.countMagicalPairs("abcac") == 7
+
+
+def test_binary_digit_score():
+    s = load("13-contests/4092-binary-digit-score.py")
+    assert s.calculateScore(14, 6) == 6
+    assert s.calculateScore(5, 15) == 2
+    assert s.calculateScore(10, 12) == 4
 
 
 def test_maximize_sum_after_at_most_k_digit_rearrangements():

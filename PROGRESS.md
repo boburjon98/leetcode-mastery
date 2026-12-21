@@ -39,6 +39,7 @@ Update after each LeetCode submit.
 
 | 2026-12-21 | 3495 | Minimum Operations to Make Array Elements Zero | Contests | Accepted | Python3; quartering pair bound; bilingual |
 | 2026-12-21 | 3504 | Longest Palindrome After Substring Concatenation II | Contests | Accepted | Python3; palindrome outer-match DP; bilingual |
+| 2026-12-21 | 3505 | Minimum Operations to Make Elements Within K Subarrays Equal | Contests | Accepted | Python3; sliding median window DP; bilingual |
 | 2026-12-21 | 3509 | Maximum Product of Subsequences With an Alternating Sum Equal to K | Contests | Accepted | Python3; alt-sum product DP; bilingual |
 | 2026-12-21 | 3510 | Minimum Pair Removal to Sort Array II | Contests | Accepted | Python3; min-sum pair heap; bilingual |
 | 2026-12-21 | 3515 | Shortest Path in a Weighted Tree | Contests | Accepted | Python3; euler tour fenwick; bilingual |
@@ -46,6 +47,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3519 | Count Numbers with Non-Decreasing Digits | Contests | Accepted | Python3; base digit walk; bilingual |
 | 2026-12-21 | 3530 | Maximum Profit from Valid Topological Order in DAG | Contests | Accepted | Python3; free-node merge or mask DP; bilingual |
 | 2026-12-21 | 3533 | Concatenated Divisibility | Contests | Accepted | Python3; suffix mask divisibility DP; bilingual |
+| 2026-12-21 | 3534 | Path Existence Queries in a Graph II | Contests | Accepted | Python3; sorted jump binary lifting; bilingual |
 | 2026-12-21 | 3538 | Merge Operations for Minimum Travel Time | Contests | Accepted | Python3; kept-sign removal DP; bilingual |
 | 2026-12-21 | 3539 | Find Sum of Array Product of Magical Sequences | Contests | Accepted | Python3; magical carry frequency DP; bilingual |
 | 2026-12-20 | 3544 | Subtree Inversion Sum | Contests | Accepted | Python3; inversion parity distance DP; bilingual |
@@ -119,6 +121,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3769 | Sort Integers by Binary Reflection | Contests | Accepted | Python3; reversed binary key; bilingual |
 | 2026-12-20 | 3774 | Absolute Difference Between Maximum and Minimum K Elements | Contests | Accepted | Python3; sorted k-sum difference; bilingual |
 | 2026-12-18 | 3777 | Minimum Deletions to Make Alternating Substring | Contests | Accepted | Python3; Fenwick equal flags; bilingual |
+| 2026-12-21 | 3780 | Maximum Sum of Three Numbers Divisible by Three | Contests | Accepted | Python3; remainder bucket triples; bilingual |
 | 2026-12-21 | 3781 | Maximum Score After Binary Swaps | Contests | Accepted | Python3; leftward one max heap; bilingual |
 | 2026-12-18 | 3782 | Last Remaining Integer After Alternating Deletion Operations | Contests | Accepted | Python3; AP survivor scan; bilingual |
 | 2026-12-21 | 3784 | Minimum Deletion Cost to Make All Characters Equal | Contests | Accepted | Python3; keep costliest letter; bilingual |
@@ -173,6 +176,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3863 | Minimum Operations to Sort a String | Contests | Accepted | Python3; substring sort cases; bilingual |
 | 2026-12-18 | 3864 | Minimum Cost to Partition a Binary String | Contests | Accepted | Python3; equal-split DP; bilingual |
 | 2026-12-18 | 3873 | Maximum Points Activated with One Addition | Contests | Accepted | Python3; UF x/y components; bilingual |
+| 2026-12-21 | 3876 | Construct Uniform Parity Array II | Contests | Accepted | Python3; smallest odd parity fix; bilingual |
 | 2026-12-19 | 3877 | Minimum Removals to Achieve Target XOR | Contests | Accepted | Python3; MITM subset xor; bilingual |
 | 2026-12-18 | 3852 | Smallest Pair With Different Frequencies | Contests | Accepted | Python3; freq pair scan; bilingual |
 | 2026-12-19 | 3853 | Merge Close Characters | Contests | Accepted | Python3; leftmost close merge; bilingual |
@@ -219,6 +223,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3927 | Minimize Array Sum Using Divisible Replacements | Contests | Accepted | Python3; min present divisor; bilingual |
 | 2026-12-17 | 3928 | Minimum Cost to Buy Apples II | Contests | Accepted | Python3; dual Dijkstra; bilingual |
 | 2026-12-17 | 3936 | Minimum Swaps to Move Zeros to End | Contests | Accepted | Python3; count zeros in prefix; bilingual |
+| 2026-12-21 | 3931 | Check Adjacent Digit Differences | Contests | Accepted | Python3; adjacent digit scan; bilingual |
 | 2026-12-18 | 3932 | Count K-th Roots in a Range | Contests | Accepted | Python3; BS k-th root; bilingual |
 | 2026-12-18 | 3933 | Largest Local Values in a Matrix II | Contests | Accepted | Python3; 2D sparse max; bilingual |
 | 2026-12-21 | 3934 | Smallest Unique Subarray | Contests | Accepted | Python3; binary search rolling hash; bilingual |
@@ -293,6 +298,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 4031 | Find All Numbers Disappeared in an Array II | Contests | Accepted | Python3; missing range scan; bilingual |
 | 2026-12-19 | 4032 | Longest Subarray With at Most K Distinct Prime Factors | Contests | Accepted | Python3; prime-factor window; bilingual |
 | 2026-12-17 | 4033 | Valid K-Unique Subarrays I | Contests | Accepted | Python3; Mo's even freqs; bilingual |
+| 2026-12-21 | 4034 | Minimum Bishop Moves to Reach Target | Contests | Accepted | Python3; bishop color diagonal; bilingual |
 | 2026-12-19 | 4035 | Maximum Valid Split Positions I | Contests | Accepted | Python3; gcd split + delete; bilingual |
 | 2026-12-17 | 4036 | Lexicographically Largest String After Pair Transformations | Contests | Accepted | Python3; greedy binary decomp; bilingual |
 | 2026-12-17 | 4037 | Maximum Valid Split Positions II | Contests | Accepted | Python3; GCD ST + delete; bilingual |
@@ -341,6 +347,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 4089 | Count Subarrays With Loose Bounds | Contests | Accepted | Python3; in-range run lengths; bilingual |
 | 2026-12-17 | 4090 | Count Magical Substring Pairs I | Contests | Accepted | Python3; distinct split freqs; bilingual |
 | 2026-12-17 | 4091 | Count Magical Substring Pairs II | Contests | Accepted | Python3; distinct split freqs; bilingual |
+| 2026-12-21 | 4092 | Binary Digit Score | Contests | Accepted | Python3; set-bit score cases; bilingual |
 | 2026-12-17 | 4093 | Maximize Sum After At Most K Digit Rearrangements | Contests | Accepted | Python3; top-k digit gains; bilingual |
 | 2026-12-20 | 4094 | Count Frequency Staircase Subarrays I | Contests | Accepted | Python3; first-occurrence ranks; bilingual |
 | 2026-12-16 | 4095 | Count Frequency Staircase Subarrays II | Contests | Accepted | Python3; bilingual writeup |
