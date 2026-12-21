@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-21 | 3485 | Longest Common Prefix of K Strings After Removal | Contests | Accepted | Python3; trie depth heap removal; bilingual |
 | 2026-12-21 | 3486 | Longest Special Path II | Contests | Accepted | Python3; one-duplicate special path; bilingual |
 | 2026-12-21 | 3495 | Minimum Operations to Make Array Elements Zero | Contests | Accepted | Python3; quartering pair bound; bilingual |
 | 2026-12-21 | 3504 | Longest Palindrome After Substring Concatenation II | Contests | Accepted | Python3; palindrome outer-match DP; bilingual |
@@ -55,6 +56,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3547 | Maximum Sum of Edge Values in a Graph | Contests | Accepted | Python3; path cycle value order; bilingual |
 | 2026-12-20 | 3548 | Equal Sum Grid Partition II | Contests | Accepted | Python3; cut plus one discount; bilingual |
 | 2026-12-20 | 3553 | Minimum Weighted Subgraph With the Required Paths II | Contests | Accepted | Python3; LCA Steiner weight; bilingual |
+| 2026-12-21 | 3560 | Find Minimum Log Transportation Cost | Contests | Accepted | Python3; cut oversized log at k; bilingual |
 | 2026-12-20 | 3562 | Maximum Profit from Trading Stocks with Discounts | Contests | Accepted | Python3; tree knapsack discount; bilingual |
 | 2026-12-20 | 3563 | Lexicographically Smallest String After Adjacent Removals | Contests | Accepted | Python3; removable span DP; bilingual |
 | 2026-12-20 | 3569 | Maximize Count of Distinct Primes After Split | Contests | Accepted | Python3; prime split coverage tree; bilingual |
@@ -123,6 +125,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3774 | Absolute Difference Between Maximum and Minimum K Elements | Contests | Accepted | Python3; sorted k-sum difference; bilingual |
 | 2026-12-21 | 3776 | Minimum Moves to Balance Circular Array | Contests | Accepted | Python3; closest surplus deficit; bilingual |
 | 2026-12-18 | 3777 | Minimum Deletions to Make Alternating Substring | Contests | Accepted | Python3; Fenwick equal flags; bilingual |
+| 2026-12-21 | 3779 | Minimum Number of Operations to Have Distinct Elements | Contests | Accepted | Python3; distinct suffix groups of three; bilingual |
 | 2026-12-21 | 3780 | Maximum Sum of Three Numbers Divisible by Three | Contests | Accepted | Python3; remainder bucket triples; bilingual |
 | 2026-12-21 | 3781 | Maximum Score After Binary Swaps | Contests | Accepted | Python3; leftward one max heap; bilingual |
 | 2026-12-18 | 3782 | Last Remaining Integer After Alternating Deletion Operations | Contests | Accepted | Python3; AP survivor scan; bilingual |

@@ -182,6 +182,20 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_longest_common_prefix_of_k_strings_after_removal():
+    s = load(
+        "13-contests/3485-longest-common-prefix-of-k-strings-after-removal.py"
+    )
+    assert s.longestCommonPrefix(["jump", "run", "run", "jump", "run"], 2) == [
+        3,
+        4,
+        4,
+        3,
+        4,
+    ]
+    assert s.longestCommonPrefix(["dog", "racer", "car"], 2) == [0, 0, 0]
+
+
 def test_longest_special_path_ii():
     s = load("13-contests/3486-longest-special-path-ii.py")
     assert s.longestSpecialPath(
@@ -311,6 +325,12 @@ def test_minimum_weighted_subgraph_with_the_required_paths_ii():
         [[2, 3, 4], [0, 2, 5]],
     ) == [12, 11]
     assert s.minimumWeight([[1, 0, 8], [0, 2, 7]], [[0, 1, 2]]) == [15]
+
+
+def test_find_minimum_log_transportation_cost():
+    s = load("13-contests/3560-find-minimum-log-transportation-cost.py")
+    assert s.minCuttingCost(6, 5, 5) == 5
+    assert s.minCuttingCost(4, 4, 6) == 0
 
 
 def test_maximum_profit_from_trading_stocks_with_discounts():
@@ -787,6 +807,15 @@ def test_minimum_deletions_to_make_alternating_substring():
     assert s.minDeletions("ABA", [[2, 1, 2], [1, 1], [2, 0, 2]]) == [0, 2]
     assert s.minDeletions("ABB", [[2, 0, 2], [1, 2], [2, 0, 2]]) == [1, 0]
     assert s.minDeletions("BABA", [[2, 0, 3], [1, 1], [2, 1, 3]]) == [0, 1]
+
+
+def test_minimum_number_of_operations_to_have_distinct_elements():
+    s = load(
+        "13-contests/3779-minimum-number-of-operations-to-have-distinct-elements.py"
+    )
+    assert s.minOperations([3, 8, 3, 6, 5, 8]) == 1
+    assert s.minOperations([2, 2]) == 1
+    assert s.minOperations([4, 3, 5, 1, 2]) == 0
 
 
 def test_maximum_sum_of_three_numbers_divisible_by_three():
