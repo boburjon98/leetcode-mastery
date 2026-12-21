@@ -234,6 +234,13 @@ def test_merge_operations_for_minimum_travel_time():
     assert s.minTravelTime(5, 5, 1, [0, 1, 2, 3, 5], [8, 3, 9, 3, 3]) == 34
 
 
+def test_find_sum_of_array_product_of_magical_sequences():
+    s = load("13-contests/3539-find-sum-of-array-product-of-magical-sequences.py")
+    assert s.magicalSum(5, 5, [1, 10, 100, 10000, 1000000]) == 991600007
+    assert s.magicalSum(2, 2, [5, 4, 3, 2, 1]) == 170
+    assert s.magicalSum(1, 1, [28]) == 28
+
+
 def test_subtree_inversion_sum():
     s = load("13-contests/3544-subtree-inversion-sum.py")
     assert s.subtreeInversionSum(
@@ -750,6 +757,13 @@ def test_total_sum_of_interaction_cost_in_tree_groups():
     assert s.interactionCosts(2, [[0, 1]], [9, 8]) == 0
 
 
+def test_maximum_score_of_a_split():
+    s = load("13-contests/3788-maximum-score-of-a-split.py")
+    assert s.maximumScore([10, -1, 3, -4, -5]) == 17
+    assert s.maximumScore([-7, -5, 3]) == -2
+    assert s.maximumScore([1, 1]) == 0
+
+
 def test_minimum_cost_to_acquire_required_items():
     s = load("13-contests/3789-minimum-cost-to-acquire-required-items.py")
     assert s.minimumCost(3, 2, 1, 3, 2) == 3
@@ -1120,6 +1134,13 @@ def test_sum_of_k_digit_numbers_in_a_range():
     assert s.sumOfNumbers(1, 2, 2) == 66
     assert s.sumOfNumbers(0, 1, 3) == 444
     assert s.sumOfNumbers(5, 5, 10) == 555555520
+
+
+def test_trim_trailing_vowels():
+    s = load("13-contests/3856-trim-trailing-vowels.py")
+    assert s.trimTrailingVowels("idea") == "id"
+    assert s.trimTrailingVowels("day") == "day"
+    assert s.trimTrailingVowels("aeiou") == ""
 
 
 def test_minimum_bitwise_or_from_grid():

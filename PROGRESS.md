@@ -45,6 +45,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3530 | Maximum Profit from Valid Topological Order in DAG | Contests | Accepted | Python3; free-node merge or mask DP; bilingual |
 | 2026-12-21 | 3533 | Concatenated Divisibility | Contests | Accepted | Python3; suffix mask divisibility DP; bilingual |
 | 2026-12-21 | 3538 | Merge Operations for Minimum Travel Time | Contests | Accepted | Python3; kept-sign removal DP; bilingual |
+| 2026-12-21 | 3539 | Find Sum of Array Product of Magical Sequences | Contests | Accepted | Python3; magical carry frequency DP; bilingual |
 | 2026-12-20 | 3544 | Subtree Inversion Sum | Contests | Accepted | Python3; inversion parity distance DP; bilingual |
 | 2026-12-20 | 3547 | Maximum Sum of Edge Values in a Graph | Contests | Accepted | Python3; path cycle value order; bilingual |
 | 2026-12-20 | 3548 | Equal Sum Grid Partition II | Contests | Accepted | Python3; cut plus one discount; bilingual |
@@ -117,6 +118,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3782 | Last Remaining Integer After Alternating Deletion Operations | Contests | Accepted | Python3; AP survivor scan; bilingual |
 | 2026-12-19 | 3785 | Minimum Swaps to Avoid Forbidden Values | Contests | Accepted | Python3; bad-count swap bound; bilingual |
 | 2026-12-18 | 3786 | Total Sum of Interaction Cost in Tree Groups | Contests | Accepted | Python3; tree edge groups; bilingual |
+| 2026-12-21 | 3788 | Maximum Score of a Split | Contests | Accepted | Python3; prefix sum suffix min; bilingual |
 | 2026-12-21 | 3789 | Minimum Cost to Acquire Required Items | Contests | Accepted | Python3; both-item need costs; bilingual |
 | 2026-12-21 | 3790 | Smallest All-Ones Multiple | Contests | Accepted | Python3; repunit remainder cycle; bilingual |
 | 2026-12-18 | 3791 | Number of Balanced Integers in a Range | Contests | Accepted | Python3; digit DP odd/even; bilingual |
@@ -171,6 +173,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3854 | Minimum Operations to Make Array Parity Alternating | Contests | Accepted | Python3; parity plans + range; bilingual |
 | 2026-12-17 | 3850 | Count Sequences to K | Contests | Accepted | Python3; MITM exponent DP; bilingual |
 | 2026-12-17 | 3855 | Sum of K-Digit Numbers in a Range | Contests | Accepted | Python3; geo series modpow; bilingual |
+| 2026-12-21 | 3856 | Trim Trailing Vowels | Contests | Accepted | Python3; trailing vowel trim; bilingual |
 | 2026-12-19 | 3858 | Minimum Bitwise OR From Grid | Contests | Accepted | Python3; clear OR bits high to low; bilingual |
 | 2026-12-19 | 3859 | Count Subarrays With K Distinct Integers | Contests | Accepted | Python3; two-window freq; bilingual |
 | 2026-12-17 | 3878 | Count Good Subarrays | Contests | Accepted | Python3; OR segment DP; bilingual |
