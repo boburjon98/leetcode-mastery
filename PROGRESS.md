@@ -54,6 +54,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3590 | Kth Smallest Path XOR Sum | Contests | Accepted | Python3; subtree xor small-to-large; bilingual |
 | 2026-12-20 | 3594 | Minimum Time to Transport All Individuals | Contests | Accepted | Python3; boat mask stage Dijkstra; bilingual |
 | 2026-12-20 | 3605 | Minimum Stability Factor of Array | Contests | Accepted | Python3; gcd sparse binary search; bilingual |
+| 2026-12-21 | 3606 | Coupon Code Validator | Contests | Accepted | Python3; filter then category sort; bilingual |
 | 2026-12-20 | 3609 | Minimum Moves to Reach Target in Grid | Contests | Accepted | Python3; reverse larger coordinate; bilingual |
 | 2026-12-20 | 3614 | Process String with Special Operations II | Contests | Accepted | Python3; reverse index walk; bilingual |
 | 2026-12-20 | 3615 | Longest Palindromic Path in Graph | Contests | Accepted | Python3; bitmask palindrome ends; bilingual |
@@ -78,6 +79,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3677 | Count Binary Palindromic Numbers | Contests | Accepted | Python3; binary palindrome count; bilingual |
 | 2026-12-20 | 3678 | Smallest Absent Positive Greater Than Average | Contests | Accepted | Python3; scan above average; bilingual |
 | 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
+| 2026-12-21 | 3686 | Number of Stable Subsequences | Contests | Accepted | Python3; parity run counts; bilingual |
 | 2026-12-19 | 3691 | Maximum Total Subarray Value II | Contests | Accepted | Python3; sparse table top-k; bilingual |
 | 2026-12-19 | 3692 | Majority Frequency Characters | Contests | Accepted | Python3; frequency group size; bilingual |
 | 2026-12-19 | 3697 | Compute Decimal Representation | Contests | Accepted | Python3; nonzero place parts; bilingual |
@@ -202,6 +204,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3942 | Minimum Operations to Sort a Permutation | Contests | Accepted | Python3; rotate/reverse check; bilingual |
 | 2026-12-16 | 3943 | Number of Pairs After Increment | Contests | Accepted | Python3; sqrt decomp; bilingual |
 | 2026-12-19 | 3946 | Maximum Number of Items From Sale I | Contests | Accepted | Python3; first-copy knapsack; bilingual |
+| 2026-12-21 | 3947 | Maximum Number of Items From Sale II | Contests | Accepted | Python3; double-value copies then leftovers; bilingual |
 | 2026-12-19 | 3948 | Lexicographically Maximum MEX Array | Contests | Accepted | Python3; suffix mex cuts; bilingual |
 | 2026-12-16 | 3950 | Exactly One Consecutive Set Bits Pair | Contests | Accepted | Python3; bit trick; bilingual |
 | 2026-12-18 | 3951 | Minimum Energy to Maintain Brightness | Contests | Accepted | Python3; merge + ceil/3; bilingual |

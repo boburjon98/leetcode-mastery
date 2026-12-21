@@ -147,6 +147,12 @@ def test_maximum_number_of_items_from_sale_i():
     assert s.maximumSaleItems([[2, 4], [3, 2], [4, 1], [6, 4], [12, 4]], 8) == 10
 
 
+def test_maximum_number_of_items_from_sale_ii():
+    s = load("13-contests/3947-maximum-number-of-items-from-sale-ii.py")
+    assert s.maximumSaleItems([[1, 6], [2, 4], [3, 5]], 19) == 5
+    assert s.maximumSaleItems([[2, 8], [1, 10], [6, 6], [4, 12], [5, 20], [5, 17]], 35) == 7
+
+
 def test_lexicographically_maximum_mex_array():
     s = load("13-contests/3948-lexicographically-maximum-mex-array.py")
     assert s.maximumMEX([0, 1, 0]) == [2, 1]
@@ -298,6 +304,20 @@ def test_minimum_time_to_transport_all_individuals():
     assert abs(s.minTime(1, 1, 2, [5], [1.0, 1.3]) - 5.0) < 1e-5
     assert abs(s.minTime(3, 2, 3, [2, 5, 8], [1.0, 1.5, 0.75]) - 14.5) < 1e-5
     assert abs(s.minTime(2, 1, 2, [10, 10], [2.0, 2.0]) - (-1.0)) < 1e-5
+
+
+def test_coupon_code_validator():
+    s = load("13-contests/3606-coupon-code-validator.py")
+    assert s.validateCoupons(
+        ["SAVE20", "", "PHARMA5", "SAVE@20"],
+        ["restaurant", "grocery", "pharmacy", "restaurant"],
+        [True, True, True, True],
+    ) == ["PHARMA5", "SAVE20"]
+    assert s.validateCoupons(
+        ["GROCERY15", "ELECTRONICS_50", "DISCOUNT10"],
+        ["grocery", "electronics", "invalid"],
+        [False, True, True],
+    ) == ["ELECTRONICS_50"]
 
 
 def test_minimum_stability_factor_of_array():
@@ -458,6 +478,12 @@ def test_smallest_absent_positive_greater_than_average():
     assert s.smallestAbsent([3, 5]) == 6
     assert s.smallestAbsent([-1, 1, 2]) == 3
     assert s.smallestAbsent([4, -1]) == 2
+
+
+def test_number_of_stable_subsequences():
+    s = load("13-contests/3686-number-of-stable-subsequences.py")
+    assert s.countStableSubsequences([1, 3, 5]) == 6
+    assert s.countStableSubsequences([2, 3, 4, 2]) == 14
 
 
 def test_maximum_xor_of_subsequences():
