@@ -750,6 +750,13 @@ def test_total_sum_of_interaction_cost_in_tree_groups():
     assert s.interactionCosts(2, [[0, 1]], [9, 8]) == 0
 
 
+def test_minimum_cost_to_acquire_required_items():
+    s = load("13-contests/3789-minimum-cost-to-acquire-required-items.py")
+    assert s.minimumCost(3, 2, 1, 3, 2) == 3
+    assert s.minimumCost(5, 4, 15, 2, 3) == 22
+    assert s.minimumCost(5, 4, 15, 0, 0) == 0
+
+
 def test_smallest_all_ones_multiple():
     s = load("13-contests/3790-smallest-all-ones-multiple.py")
     assert s.minAllOneMultiple(3) == 3
@@ -1643,6 +1650,13 @@ def test_count_valid_sequences():
     assert s.countValidSequences(5, 3) == 3
     assert s.countValidSequences(3, 2) == 2
     assert s.countValidSequences(5, 5) == 0
+
+
+def test_minimum_cost_path_with_alternating_directions_iii():
+    s = load("13-contests/4003-minimum-cost-path-with-alternating-directions-iii.py")
+    assert s.minCost(2, 2, [[5, 3], [1, 4]]) == 8
+    assert s.minCost(2, 2, [[0, 7], [3, 2]]) == 7
+    assert s.minCost(2, 3, [[8, 0, 9], [7, 4, 1]]) == 12
 
 
 def test_check_ascii_palindromic():

@@ -117,6 +117,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3782 | Last Remaining Integer After Alternating Deletion Operations | Contests | Accepted | Python3; AP survivor scan; bilingual |
 | 2026-12-19 | 3785 | Minimum Swaps to Avoid Forbidden Values | Contests | Accepted | Python3; bad-count swap bound; bilingual |
 | 2026-12-18 | 3786 | Total Sum of Interaction Cost in Tree Groups | Contests | Accepted | Python3; tree edge groups; bilingual |
+| 2026-12-21 | 3789 | Minimum Cost to Acquire Required Items | Contests | Accepted | Python3; both-item need costs; bilingual |
 | 2026-12-21 | 3790 | Smallest All-Ones Multiple | Contests | Accepted | Python3; repunit remainder cycle; bilingual |
 | 2026-12-18 | 3791 | Number of Balanced Integers in a Range | Contests | Accepted | Python3; digit DP odd/even; bilingual |
 | 2026-12-21 | 3795 | Minimum Subarray Length With Distinct Sum At Least K | Contests | Accepted | Python3; distinct-sum window; bilingual |
@@ -262,6 +263,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4007 | Widest Possible Fence | Contests | Accepted | Python3; height pairs; bilingual |
 | 2026-12-19 | 4008 | Minimum Initial Strength to Defeat All Monsters | Contests | Accepted | Python3; boost diff + binary search; bilingual |
 | 2026-12-16 | 4002 | Count Valid Sequences | Contests | Accepted | Python3; stars+bars complement; bilingual |
+| 2026-12-21 | 4003 | Minimum Cost Path with Alternating Directions III | Contests | Accepted | Python3; parity grid Dijkstra; bilingual |
 | 2026-12-16 | 4009 | Minimum Possible Maximum Waiting Time | Contests | Accepted | Python3; knapsack + BS DP; bilingual |
 | 2026-12-16 | 4010 | Maximize Pair Strength Using GCD | Contests | Accepted | Python3; pair + gcd; bilingual |
 | 2026-12-20 | 4011 | Count Subarrays With Even Odd Ratio I | Contests | Accepted | Python3; even odd ratio scan; bilingual |
