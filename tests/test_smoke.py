@@ -182,6 +182,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximum_product_of_subsequences_with_an_alternating_sum_equal_to_k():
+    s = load("13-contests/3509-maximum-product-of-subsequences-with-an-alternating-sum-equal-to-k.py")
+    assert s.maxProduct([1, 2, 3], 2, 10) == 6
+    assert s.maxProduct([0, 2, 3], -5, 12) == -1
+    assert s.maxProduct([2, 2, 3, 3], 0, 9) == 9
+
+
 def test_minimum_pair_removal_to_sort_array_ii():
     s = load("13-contests/3510-minimum-pair-removal-to-sort-array-ii.py")
     assert s.minimumPairRemoval([5, 2, 3, 1]) == 2
@@ -308,6 +315,13 @@ def test_minimum_steps_to_convert_string_with_operations():
     assert s.minOperations("abcdf", "dacbe") == 4
     assert s.minOperations("abceded", "baecfef") == 4
     assert s.minOperations("abcdef", "fedabc") == 2
+
+
+def test_generate_tag_for_video_caption():
+    s = load("13-contests/3582-generate-tag-for-video-caption.py")
+    assert s.generateTag("Leetcode daily streak achieved") == "#leetcodeDailyStreakAchieved"
+    assert s.generateTag("can I Go There") == "#canIGoThere"
+    assert s.generateTag("h" * 101) == "#" + "h" * 99
 
 
 def test_find_weighted_median_node_in_tree():
@@ -734,6 +748,13 @@ def test_total_sum_of_interaction_cost_in_tree_groups():
     assert s.interactionCosts(3, [[0, 1], [1, 2]], [3, 2, 3]) == 2
     assert s.interactionCosts(4, [[0, 1], [0, 2], [0, 3]], [1, 1, 4, 4]) == 3
     assert s.interactionCosts(2, [[0, 1]], [9, 8]) == 0
+
+
+def test_smallest_all_ones_multiple():
+    s = load("13-contests/3790-smallest-all-ones-multiple.py")
+    assert s.minAllOneMultiple(3) == 3
+    assert s.minAllOneMultiple(7) == 6
+    assert s.minAllOneMultiple(2) == -1
 
 
 def test_number_of_balanced_integers_in_a_range():

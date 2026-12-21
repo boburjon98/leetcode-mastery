@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-21 | 3509 | Maximum Product of Subsequences With an Alternating Sum Equal to K | Contests | Accepted | Python3; alt-sum product DP; bilingual |
 | 2026-12-21 | 3510 | Minimum Pair Removal to Sort Array II | Contests | Accepted | Python3; min-sum pair heap; bilingual |
 | 2026-12-21 | 3515 | Shortest Path in a Weighted Tree | Contests | Accepted | Python3; euler tour fenwick; bilingual |
 | 2026-12-21 | 3518 | Smallest Palindromic Rearrangement II | Contests | Accepted | Python3; k-th palindrome half; bilingual |
@@ -54,6 +55,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3574 | Maximize Subarray GCD Score | Contests | Accepted | Python3; subarray gcd two-count; bilingual |
 | 2026-12-20 | 3575 | Maximum Good Subtree Score | Contests | Accepted | Python3; subtree digit mask DP; bilingual |
 | 2026-12-20 | 3579 | Minimum Steps to Convert String with Operations | Contests | Accepted | Python3; substring reverse swap DP; bilingual |
+| 2026-12-21 | 3582 | Generate Tag for Video Caption | Contests | Accepted | Python3; camelCase caption tag; bilingual |
 | 2026-12-20 | 3585 | Find Weighted Median Node in Tree | Contests | Accepted | Python3; path median binary lift; bilingual |
 | 2026-12-20 | 3590 | Kth Smallest Path XOR Sum | Contests | Accepted | Python3; subtree xor small-to-large; bilingual |
 | 2026-12-21 | 3591 | Check if Any Element Has Prime Frequency | Contests | Accepted | Python3; prime frequency scan; bilingual |
@@ -115,6 +117,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3782 | Last Remaining Integer After Alternating Deletion Operations | Contests | Accepted | Python3; AP survivor scan; bilingual |
 | 2026-12-19 | 3785 | Minimum Swaps to Avoid Forbidden Values | Contests | Accepted | Python3; bad-count swap bound; bilingual |
 | 2026-12-18 | 3786 | Total Sum of Interaction Cost in Tree Groups | Contests | Accepted | Python3; tree edge groups; bilingual |
+| 2026-12-21 | 3790 | Smallest All-Ones Multiple | Contests | Accepted | Python3; repunit remainder cycle; bilingual |
 | 2026-12-18 | 3791 | Number of Balanced Integers in a Range | Contests | Accepted | Python3; digit DP odd/even; bilingual |
 | 2026-12-21 | 3795 | Minimum Subarray Length With Distinct Sum At Least K | Contests | Accepted | Python3; distinct-sum window; bilingual |
 | 2026-12-21 | 3796 | Find Maximum Value in a Constrained Sequence | Contests | Accepted | Python3; bidirectional cap sweep; bilingual |
