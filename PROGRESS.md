@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-21 | 3538 | Merge Operations for Minimum Travel Time | Contests | Accepted | Python3; kept-sign removal DP; bilingual |
 | 2026-12-20 | 3544 | Subtree Inversion Sum | Contests | Accepted | Python3; inversion parity distance DP; bilingual |
 | 2026-12-20 | 3547 | Maximum Sum of Edge Values in a Graph | Contests | Accepted | Python3; path cycle value order; bilingual |
 | 2026-12-20 | 3548 | Equal Sum Grid Partition II | Contests | Accepted | Python3; cut plus one discount; bilingual |
@@ -58,6 +59,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3621 | Number of Integers With Popcount-Depth Equal to K I | Contests | Accepted | Python3; binary digit DP depth; bilingual |
 | 2026-12-19 | 3625 | Count Number of Trapezoids II | Contests | Accepted | Python3; parallel segments - parallelograms; bilingual |
 | 2026-12-19 | 3630 | Partition Array for Maximum XOR and AND | Contests | Accepted | Python3; subset AND + XOR basis; bilingual |
+| 2026-12-21 | 3633 | Earliest Finish Time for Land and Water Rides I | Contests | Accepted | Python3; both ride orders; bilingual |
 | 2026-12-19 | 3636 | Threshold Majority Queries | Contests | Accepted | Python3; Mo + freq masks; bilingual |
 | 2026-12-20 | 3637 | Trionic Array I | Contests | Accepted | Python3; enumerate turn indices; bilingual |
 | 2026-12-19 | 3640 | Trionic Array II | Contests | Accepted | Python3; prefix run extrema; bilingual |
@@ -108,6 +110,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3801 | Minimum Cost to Merge Sorted Lists | Contests | Accepted | Python3; bitmask merge DP; bilingual |
 | 2026-12-18 | 3803 | Count Residue Prefixes | Contests | Accepted | Python3; distinct vs len%3; bilingual |
 | 2026-12-19 | 3806 | Maximum Bitwise AND After Increment Operations | Contests | Accepted | Python3; greedy high bits; bilingual |
+| 2026-12-21 | 3809 | Best Reachable Tower | Contests | Accepted | Python3; quality then lex coordinates; bilingual |
 | 2026-12-20 | 3810 | Minimum Operations to Reach Target Array | Contests | Accepted | Python3; distinct mismatched values; bilingual |
 | 2026-12-20 | 3811 | Number of Alternating XOR Partitions | Contests | Accepted | Python3; prefix xor alternating ways; bilingual |
 | 2026-12-18 | 3813 | Vowel-Consonant Score | Contests | Accepted | Python3; vowel/cons counts; bilingual |

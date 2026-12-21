@@ -176,6 +176,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_merge_operations_for_minimum_travel_time():
+    s = load("13-contests/3538-merge-operations-for-minimum-travel-time.py")
+    assert s.minTravelTime(10, 4, 1, [0, 3, 8, 10], [5, 8, 3, 6]) == 62
+    assert s.minTravelTime(5, 5, 1, [0, 1, 2, 3, 5], [8, 3, 9, 3, 3]) == 34
+
+
 def test_subtree_inversion_sum():
     s = load("13-contests/3544-subtree-inversion-sum.py")
     assert s.subtreeInversionSum(
@@ -342,6 +348,12 @@ def test_threshold_majority_queries():
     s = load("13-contests/3636-threshold-majority-queries.py")
     assert s.subarrayMajority([1, 1, 2, 2, 1, 1], [[0, 5, 4], [0, 3, 3], [2, 3, 2]]) == [1, -1, 2]
     assert s.subarrayMajority([3, 2, 3, 2, 3, 2, 3], [[0, 6, 4], [1, 5, 2], [2, 4, 1], [3, 3, 1]]) == [3, 2, 3, 2]
+
+
+def test_earliest_finish_time_for_land_and_water_rides_i():
+    s = load("13-contests/3633-earliest-finish-time-for-land-and-water-rides-i.py")
+    assert s.earliestFinishTime([2, 8], [4, 1], [6], [3]) == 9
+    assert s.earliestFinishTime([5], [3], [1], [10]) == 14
 
 
 def test_trionic_array_i():
@@ -682,6 +694,13 @@ def test_maximum_bitwise_and_after_increment_operations():
     assert s.maximumAND([3, 1, 2], 8, 2) == 6
     assert s.maximumAND([1, 2, 8, 4], 7, 3) == 4
     assert s.maximumAND([1, 1], 3, 2) == 2
+
+
+def test_best_reachable_tower():
+    s = load("13-contests/3809-best-reachable-tower.py")
+    assert s.bestTower([[1, 2, 5], [2, 1, 7], [3, 1, 9]], [1, 1], 2) == [3, 1]
+    assert s.bestTower([[1, 3, 4], [2, 2, 4], [4, 4, 7]], [0, 0], 5) == [1, 3]
+    assert s.bestTower([[5, 6, 8], [0, 3, 5]], [1, 2], 1) == [-1, -1]
 
 
 def test_minimum_operations_to_reach_target_array():
