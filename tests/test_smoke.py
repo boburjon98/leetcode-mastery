@@ -182,6 +182,31 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_frequencies_of_shortest_supersequences():
+    s = load("13-contests/3435-frequencies-of-shortest-supersequences.py")
+    got = sorted(tuple(row) for row in s.supersequences(["ab", "ba"]))
+    assert got == [
+        (1, 2) + (0,) * 24,
+        (2, 1) + (0,) * 24,
+    ]
+    assert s.supersequences(["aa", "ac"]) == [[2, 0, 1] + [0] * 23]
+    assert s.supersequences(["aa", "bb", "cc"]) == [[2, 2, 2] + [0] * 23]
+
+
+def test_minimum_cost_good_caption():
+    s = load("13-contests/3441-minimum-cost-good-caption.py")
+    assert s.minCostGoodCaption("cdcd") == "cccc"
+    assert s.minCostGoodCaption("aca") == "aaa"
+    assert s.minCostGoodCaption("bc") == ""
+
+
+def test_minimum_increments_for_target_multiples_in_an_array():
+    s = load("13-contests/3444-minimum-increments-for-target-multiples-in-an-array.py")
+    assert s.minimumIncrements([1, 2, 3], [4]) == 1
+    assert s.minimumIncrements([8, 4], [10, 5]) == 2
+    assert s.minimumIncrements([7, 9, 10], [7]) == 0
+
+
 def test_maximum_difference_between_even_and_odd_frequency_ii():
     s = load("13-contests/3445-maximum-difference-between-even-and-odd-frequency-ii.py")
     assert s.maxDifference("12233", 4) == -1
@@ -652,6 +677,17 @@ def test_trionic_array_ii():
     assert s.maxSumTrionic([1, 4, 2, 7]) == 14
 
 
+def test_flip_square_submatrix_vertically():
+    s = load("13-contests/3643-flip-square-submatrix-vertically.py")
+    assert s.reverseSubmatrix(
+        [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13, 14, 15, 16]], 1, 0, 3
+    ) == [[1, 2, 3, 4], [13, 14, 15, 8], [9, 10, 11, 12], [5, 6, 7, 16]]
+    assert s.reverseSubmatrix([[3, 4, 2, 3], [2, 3, 4, 2]], 0, 2, 2) == [
+        [3, 4, 4, 2],
+        [2, 3, 2, 3],
+    ]
+
+
 def test_next_special_palindrome_number():
     s = load("13-contests/3646-next-special-palindrome-number.py")
     assert s.specialPalindrome(2) == 22
@@ -867,6 +903,12 @@ def test_maximize_expression_of_three_elements():
     assert s.maximizeExpressionOfThree([-2, 0, 5, -2, 4]) == 11
 
 
+def test_count_distinct_integers_after_removing_zeros():
+    s = load("13-contests/3747-count-distinct-integers-after-removing-zeros.py")
+    assert s.countDistinct(10) == 9
+    assert s.countDistinct(3) == 3
+
+
 def test_count_stable_subarrays():
     s = load("13-contests/3748-count-stable-subarrays.py")
     assert s.countStableSubarrays([3, 1, 2], [[0, 1], [1, 2], [0, 2]]) == [2, 3, 4]
@@ -877,6 +919,12 @@ def test_minimum_number_of_flips_to_reverse_binary_string():
     s = load("13-contests/3750-minimum-number-of-flips-to-reverse-binary-string.py")
     assert s.minimumFlips(7) == 0
     assert s.minimumFlips(10) == 4
+
+
+def test_lexicographically_smallest_negated_permutation_that_sums_to_target():
+    s = load("13-contests/3752-lexicographically-smallest-negated-permutation-that-sums-to-target.py")
+    assert s.lexSmallestNegatedPerm(3, 0) == [-3, 1, 2]
+    assert s.lexSmallestNegatedPerm(1, 10000000000) == []
 
 
 def test_total_waviness_of_numbers_in_range_ii():
@@ -1325,6 +1373,13 @@ def test_toggle_light_bulbs():
     s = load("13-contests/3842-toggle-light-bulbs.py")
     assert s.toggleLightBulbs([10, 30, 20, 10]) == [20, 30]
     assert s.toggleLightBulbs([100, 100]) == []
+
+
+def test_first_element_with_unique_frequency():
+    s = load("13-contests/3843-first-element-with-unique-frequency.py")
+    assert s.firstUniqueFreq([20, 10, 30, 30]) == 30
+    assert s.firstUniqueFreq([20, 20, 10, 30, 30, 30]) == 20
+    assert s.firstUniqueFreq([10, 10, 20, 20]) == -1
 
 
 def test_longest_almost_palindromic_substring():
@@ -2111,6 +2166,24 @@ def test_create_grid_with_exactly_k_paths_i():
     g2 = s.createGrid(3, 3, 4)
     assert count_paths(g2) == 4
     assert s.createGrid(1, 4, 2) == []
+
+
+def test_rearrange_string_to_avoid_character_pair():
+    from collections import Counter
+
+    s = load("13-contests/3992-rearrange-string-to-avoid-character-pair.py")
+
+    def valid(src, x, y):
+        out = s.rearrangeString(src, x, y)
+        if Counter(out) != Counter(src):
+            return False
+        last_y = max((i for i, ch in enumerate(out) if ch == y), default=-1)
+        first_x = min((i for i, ch in enumerate(out) if ch == x), default=len(out))
+        return last_y < first_x
+
+    assert valid("aabc", "a", "c")
+    assert valid("dcab", "d", "b")
+    assert valid("axe", "o", "x")
 
 
 def test_maximum_value_of_an_alternating_sequence():

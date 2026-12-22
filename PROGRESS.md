@@ -37,6 +37,9 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-22 | 3435 | Frequencies of Shortest Supersequences | Contests | Accepted | Python3; duplicate-letter precedence DAG; bilingual |
+| 2026-12-22 | 3441 | Minimum Cost Good Caption | Contests | Accepted | Python3; run-length caption DP; bilingual |
+| 2026-12-22 | 3444 | Minimum Increments for Target Multiples in an Array | Contests | Accepted | Python3; target-subset LCM DP; bilingual |
 | 2026-12-22 | 3445 | Maximum Difference Between Even and Odd Frequency II | Contests | Accepted | Python3; parity buckets prefix minima; bilingual |
 | 2026-12-22 | 3448 | Count Substrings Divisible By Last Digit | Contests | Accepted | Python3; remainder counts by last digit; bilingual |
 | 2026-12-22 | 3449 | Maximize the Minimum Game Score | Contests | Accepted | Python3; binary search visit greedy; bilingual |
@@ -99,6 +102,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3636 | Threshold Majority Queries | Contests | Accepted | Python3; Mo + freq masks; bilingual |
 | 2026-12-20 | 3637 | Trionic Array I | Contests | Accepted | Python3; enumerate turn indices; bilingual |
 | 2026-12-19 | 3640 | Trionic Array II | Contests | Accepted | Python3; prefix run extrema; bilingual |
+| 2026-12-22 | 3643 | Flip Square Submatrix Vertically | Contests | Accepted | Python3; reverse square rows; bilingual |
 | 2026-12-19 | 3646 | Next Special Palindrome Number | Contests | Accepted | Python3; precompute special pals; bilingual |
 | 2026-12-19 | 3651 | Minimum Cost Path with Teleportations | Contests | Accepted | Python3; layered teleport DP; bilingual |
 | 2026-12-19 | 3655 | XOR After Range Multiplication Queries II | Contests | Accepted | Python3; sqrt step chains; bilingual |
@@ -131,8 +135,10 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3740 | Minimum Distance Between Three Equal Elements I | Contests | Accepted | Python3; consecutive equal span; bilingual |
 | 2026-12-19 | 3743 | Maximize Cyclic Partition Score | Contests | Accepted | Python3; cyclic range DP; bilingual |
 | 2026-12-19 | 3745 | Maximize Expression of Three Elements | Contests | Accepted | Python3; two max minus min; bilingual |
+| 2026-12-22 | 3747 | Count Distinct Integers After Removing Zeros | Contests | Accepted | Python3; zero-free count up to n; bilingual |
 | 2026-12-19 | 3748 | Count Stable Subarrays | Contests | Accepted | Python3; offline Fenwick runs; bilingual |
 | 2026-12-20 | 3750 | Minimum Number of Flips to Reverse Binary String | Contests | Accepted | Python3; binary reverse flips; bilingual |
+| 2026-12-22 | 3752 | Lexicographically Smallest Negated Permutation that Sums to Target | Contests | Accepted | Python3; negate large then sort; bilingual |
 | 2026-12-20 | 3753 | Total Waviness of Numbers in Range II | Contests | Accepted | Python3; digit DP waviness; bilingual |
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
 | 2026-12-22 | 3755 | Find Maximum Balanced XOR Subarray Length | Contests | Accepted | Python3; prefix xor even-odd balance; bilingual |
@@ -196,6 +202,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3839 | Number of Prefix Connected Groups | Contests | Accepted | Python3; prefix group counts; bilingual |
 | 2026-12-20 | 3840 | House Robber V | Contests | Accepted | Python3; color-aware robber DP; bilingual |
 | 2026-12-19 | 3842 | Toggle Light Bulbs | Contests | Accepted | Python3; bulb toggle scan; bilingual |
+| 2026-12-22 | 3843 | First Element with Unique Frequency | Contests | Accepted | Python3; unique frequency scan; bilingual |
 | 2026-12-20 | 3844 | Longest Almost-Palindromic Substring | Contests | Accepted | Python3; expand then one deletion; bilingual |
 | 2026-12-17 | 3845 | Maximum Subarray XOR with Bounded Range | Contests | Accepted | Python3; window + XOR trie; bilingual |
 | 2026-12-19 | 3848 | Check Digitorial Permutation | Contests | Accepted | Python3; digit factorial sum; bilingual |
@@ -301,6 +308,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3985 | Palindromic Subarray Sum | Contests | Accepted | Python3; Manacher + prefix; bilingual |
 | 2026-12-16 | 3987 | Minimum Total Cost to Process All Elements | Contests | Accepted | Python3; top-up triangle; bilingual |
 | 2026-12-16 | 3988 | Create Grid With Exactly K Paths I | Contests | Accepted | Python3; construct k≤4; bilingual |
+| 2026-12-22 | 3992 | Rearrange String to Avoid Character Pair | Contests | Accepted | Python3; y then rest then x; bilingual |
 | 2026-12-16 | 3993 | Maximum Value of an Alternating Sequence | Contests | Accepted | Python3; O(1) formula; bilingual |
 | 2026-12-19 | 3994 | Minimum Adjacent Swaps to Partition Array | Contests | Accepted | Python3; class inversion count; bilingual |
 | 2026-12-20 | 3995 | Minimum Cost to Convert String III | Contests | Accepted | Python3; unused-range rule DP; bilingual |
