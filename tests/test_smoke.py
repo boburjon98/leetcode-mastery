@@ -182,6 +182,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_manhattan_distances_of_all_arrangements_of_pieces():
+    s = load("13-contests/3426-manhattan-distances-of-all-arrangements-of-pieces.py")
+    assert s.distanceSum(2, 2, 2) == 8
+    assert s.distanceSum(1, 4, 3) == 20
+
+
 def test_maximum_and_minimum_sums_of_at_most_size_k_subarrays():
     s = load("13-contests/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays.py")
     assert s.minMaxSubarraySum([1, 2, 3], 2) == 20
@@ -332,6 +338,12 @@ def test_count_beautiful_numbers():
     s = load("13-contests/3490-count-beautiful-numbers.py")
     assert s.beautifulNumbers(10, 20) == 2
     assert s.beautifulNumbers(1, 15) == 10
+
+
+def test_maximum_containers_on_a_ship():
+    s = load("13-contests/3492-maximum-containers-on-a-ship.py")
+    assert s.maxContainers(2, 3, 15) == 4
+    assert s.maxContainers(3, 5, 20) == 4
 
 
 def test_minimum_operations_to_make_array_elements_zero():
@@ -2382,6 +2394,13 @@ def test_count_subarrays_with_even_odd_ratio_ii():
     assert s.countRatioSubarrays([1, 2, 1, 2], 3, 2) == 7
     assert s.countRatioSubarrays([2, 2, 1], 2, 1) == 3
     assert s.countRatioSubarrays([2, 2, 2], 1, 1) == 0
+
+
+def test_minimum_total_price_after_applying_discounts():
+    s = load("13-contests/4014-minimum-total-price-after-applying-discounts.py")
+    assert abs(s.minPrice([10, 30, 21], [50, 60]) - 32.5) < 1e-5
+    assert abs(s.minPrice([100, 70], [10, 40, 50]) - 92.0) < 1e-5
+    assert abs(s.minPrice([7, 3, 9], [100, 100]) - 3.0) < 1e-5
 
 
 def test_weighted_sum_of_a_tree():

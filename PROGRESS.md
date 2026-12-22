@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-22 | 3426 | Manhattan Distances of All Arrangements of Pieces | Contests | Accepted | Python3; pair span combinations; bilingual |
 | 2026-12-22 | 3430 | Maximum and Minimum Sums of at Most Size K Subarrays | Contests | Accepted | Python3; mono stack window counts; bilingual |
 | 2026-12-22 | 3435 | Frequencies of Shortest Supersequences | Contests | Accepted | Python3; duplicate-letter precedence DAG; bilingual |
 | 2026-12-22 | 3441 | Minimum Cost Good Caption | Contests | Accepted | Python3; run-length caption DP; bilingual |
@@ -55,6 +56,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3485 | Longest Common Prefix of K Strings After Removal | Contests | Accepted | Python3; trie depth heap removal; bilingual |
 | 2026-12-21 | 3486 | Longest Special Path II | Contests | Accepted | Python3; one-duplicate special path; bilingual |
 | 2026-12-21 | 3490 | Count Beautiful Numbers | Contests | Accepted | Python3; digit DP product vs sum; bilingual |
+| 2026-12-22 | 3492 | Maximum Containers on a Ship | Contests | Accepted | Python3; deck vs weight cap; bilingual |
 | 2026-12-21 | 3495 | Minimum Operations to Make Array Elements Zero | Contests | Accepted | Python3; quartering pair bound; bilingual |
 | 2026-12-22 | 3501 | Maximize Active Section with Trade II | Contests | Accepted | Python3; 1-run sparse table trade; bilingual |
 | 2026-12-21 | 3504 | Longest Palindrome After Substring Concatenation II | Contests | Accepted | Python3; palindrome outer-match DP; bilingual |
@@ -329,6 +331,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 4011 | Count Subarrays With Even Odd Ratio I | Contests | Accepted | Python3; even odd ratio scan; bilingual |
 | 2026-12-17 | 4012 | Count of Unfinished Tasks After Each Shift | Contests | Accepted | Python3; pref + bisect; bilingual |
 | 2026-12-17 | 4013 | Count Subarrays With Even Odd Ratio II | Contests | Accepted | Python3; prefix + Fenwick; bilingual |
+| 2026-12-22 | 4014 | Minimum Total Price After Applying Discounts | Contests | Accepted | Python3; pair large price discount; bilingual |
 | 2026-12-17 | 4015 | Weighted Sum of a Tree | Contests | Accepted | Python3; tree depth weights; bilingual |
 | 2026-12-16 | 4016 | Maximum Area of Two Non-Overlapping Square Submatrices | Contests | Accepted | Python3; square DP + BS; bilingual |
 | 2026-12-16 | 4017 | Peaks in Array II | Contests | Accepted | Python3; segtree peaks; bilingual |
