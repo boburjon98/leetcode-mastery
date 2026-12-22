@@ -182,6 +182,15 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_count_the_number_of_arrays_with_k_matching_adjacent_elements():
+    s = load(
+        "13-contests/3405-count-the-number-of-arrays-with-k-matching-adjacent-elements.py"
+    )
+    assert s.countGoodArrays(3, 2, 1) == 4
+    assert s.countGoodArrays(4, 2, 2) == 6
+    assert s.countGoodArrays(5, 2, 0) == 2
+
+
 def test_maximize_subarray_sum_after_removing_all_occurrences_of_one_element():
     s = load(
         "13-contests/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element.py"
@@ -1364,6 +1373,15 @@ def test_maximum_capacity_within_budget():
     assert s.maxCapacity([4, 8, 5, 3], [1, 5, 2, 7], 8) == 8
     assert s.maxCapacity([3, 5, 7, 4], [2, 4, 3, 6], 7) == 6
     assert s.maxCapacity([2, 2, 2], [3, 5, 4], 5) == 9
+
+
+def test_minimum_prefix_removal_to_make_array_strictly_increasing():
+    s = load(
+        "13-contests/3818-minimum-prefix-removal-to-make-array-strictly-increasing.py"
+    )
+    assert s.minimumPrefixLength([1, -1, 2, 3, 3, 4, 5]) == 4
+    assert s.minimumPrefixLength([4, 3, -2, -5]) == 3
+    assert s.minimumPrefixLength([1, 2, 3, 4]) == 0
 
 
 def test_rotate_non_negative_elements():

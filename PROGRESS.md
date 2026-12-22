@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-23 | 3405 | Count the Number of Arrays with K Matching Adjacent Elements | Contests | Accepted | Python3; match positions times runs; bilingual |
 | 2026-12-23 | 3410 | Maximize Subarray Sum After Removing All Occurrences of One Element | Contests | Accepted | Python3; segment tree Kadane gaps; bilingual |
 | 2026-12-23 | 3414 | Maximum Score of Non-overlapping Intervals | Contests | Accepted | Python3; four-interval weighted DP; bilingual |
 | 2026-12-23 | 3420 | Count Non-Decreasing Subarrays After K Operations | Contests | Accepted | Python3; next-greater raise lifting; bilingual |
@@ -201,6 +202,7 @@ Update after each LeetCode submit.
 | 2026-12-18 | 3813 | Vowel-Consonant Score | Contests | Accepted | Python3; vowel/cons counts; bilingual |
 | 2026-12-20 | 3814 | Maximum Capacity Within Budget | Contests | Accepted | Python3; cost prefix best pair; bilingual |
 | 2026-12-18 | 3816 | Lexicographically Smallest String After Deleting Duplicate Characters | Contests | Accepted | Python3; greedy keep letters; bilingual |
+| 2026-12-23 | 3818 | Minimum Prefix Removal to Make Array Strictly Increasing | Contests | Accepted | Python3; longest increasing suffix; bilingual |
 | 2026-12-20 | 3819 | Rotate Non Negative Elements | Contests | Accepted | Python3; rotate non-negative slots; bilingual |
 | 2026-12-20 | 3820 | Pythagorean Distance Nodes in a Tree | Contests | Accepted | Python3; three BFS distances; bilingual |
 | 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
