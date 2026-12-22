@@ -191,6 +191,16 @@ def test_maximize_subarray_sum_after_removing_all_occurrences_of_one_element():
     assert s.maxSubarraySum([-4, -2, -3]) == -2
 
 
+def test_maximum_score_of_non_overlapping_intervals():
+    s = load("13-contests/3414-maximum-score-of-non-overlapping-intervals.py")
+    assert s.maximumWeight(
+        [[1, 3, 2], [4, 5, 2], [1, 5, 5], [6, 9, 3], [6, 7, 1], [8, 9, 1]]
+    ) == [2, 3]
+    assert s.maximumWeight(
+        [[5, 8, 1], [6, 7, 7], [4, 7, 3], [9, 10, 6], [7, 8, 2], [11, 14, 3], [3, 5, 5]]
+    ) == [1, 3, 5, 6]
+
+
 def test_count_non_decreasing_subarrays_after_k_operations():
     s = load("13-contests/3420-count-non-decreasing-subarrays-after-k-operations.py")
     assert s.countNonDecreasingSubarrays([6, 3, 1, 2, 4, 4], 7) == 17
@@ -333,6 +343,14 @@ def test_maximize_subarrays_after_removing_one_conflicting_pair():
     )
     assert s.maxSubarrays(4, [[2, 3], [1, 4]]) == 9
     assert s.maxSubarrays(5, [[1, 2], [2, 5], [3, 5]]) == 12
+
+
+def test_unique_3_digit_even_numbers():
+    s = load("13-contests/3483-unique-3-digit-even-numbers.py")
+    assert s.totalNumbers([1, 2, 3, 4]) == 12
+    assert s.totalNumbers([0, 2, 2]) == 2
+    assert s.totalNumbers([6, 6, 6]) == 1
+    assert s.totalNumbers([1, 3, 5]) == 0
 
 
 def test_longest_common_prefix_of_k_strings_after_removal():
@@ -927,6 +945,15 @@ def test_count_distinct_subarrays_divisible_by_k_in_sorted_array():
     )
     assert s.numGoodSubarrays([1, 2, 3], 3) == 3
     assert s.numGoodSubarrays([2, 2, 2, 2, 2, 2], 6) == 2
+
+
+def test_maximum_product_of_three_elements_after_one_replacement():
+    s = load(
+        "13-contests/3732-maximum-product-of-three-elements-after-one-replacement.py"
+    )
+    assert s.maxProduct([-5, 7, 0]) == 3500000
+    assert s.maxProduct([-4, -2, -1, -3]) == 1200000
+    assert s.maxProduct([0, 10, 0]) == 0
 
 
 def test_minimum_time_to_complete_all_deliveries():

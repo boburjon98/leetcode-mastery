@@ -38,6 +38,7 @@ Update after each LeetCode submit.
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
 | 2026-12-23 | 3410 | Maximize Subarray Sum After Removing All Occurrences of One Element | Contests | Accepted | Python3; segment tree Kadane gaps; bilingual |
+| 2026-12-23 | 3414 | Maximum Score of Non-overlapping Intervals | Contests | Accepted | Python3; four-interval weighted DP; bilingual |
 | 2026-12-23 | 3420 | Count Non-Decreasing Subarrays After K Operations | Contests | Accepted | Python3; next-greater raise lifting; bilingual |
 | 2026-12-23 | 3425 | Longest Special Path | Contests | Accepted | Python3; unique-value path window; bilingual |
 | 2026-12-22 | 3426 | Manhattan Distances of All Arrangements of Pieces | Contests | Accepted | Python3; pair span combinations; bilingual |
@@ -56,6 +57,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3470 | Permutations IV | Contests | Accepted | Python3; lex alternating parity ways; bilingual |
 | 2026-12-22 | 3474 | Lexicographically Smallest Generated String | Contests | Accepted | Python3; force T greedy F windows; bilingual |
 | 2026-12-21 | 3480 | Maximize Subarrays After Removing One Conflicting Pair | Contests | Accepted | Python3; best-left removal gain; bilingual |
+| 2026-12-23 | 3483 | Unique 3-Digit Even Numbers | Contests | Accepted | Python3; digit index triples; bilingual |
 | 2026-12-21 | 3485 | Longest Common Prefix of K Strings After Removal | Contests | Accepted | Python3; trie depth heap removal; bilingual |
 | 2026-12-21 | 3486 | Longest Special Path II | Contests | Accepted | Python3; one-duplicate special path; bilingual |
 | 2026-12-23 | 3487 | Maximum Unique Subarray Sum After Deletion | Contests | Accepted | Python3; distinct positive sum; bilingual |
@@ -139,6 +141,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
 | 2026-12-20 | 3726 | Remove Zeros in Decimal Representation | Contests | Accepted | Python3; drop zero digits; bilingual |
 | 2026-12-19 | 3729 | Count Distinct Subarrays Divisible by K in Sorted Array | Contests | Accepted | Python3; prefix mod + run dedup; bilingual |
+| 2026-12-23 | 3732 | Maximum Product of Three Elements After One Replacement | Contests | Accepted | Python3; endpoint replacement product; bilingual |
 | 2026-12-23 | 3733 | Minimum Time to Complete All Deliveries | Contests | Accepted | Python3; binary search delivery slots; bilingual |
 | 2026-12-20 | 3734 | Lexicographically Smallest Palindromic Permutation Greater Than Target | Contests | Accepted | Python3; palindrome prefix raise; bilingual |
 | 2026-12-23 | 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | Contests | Accepted | Python3; join runs across one replace; bilingual |
