@@ -182,6 +182,15 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximize_subarray_sum_after_removing_all_occurrences_of_one_element():
+    s = load(
+        "13-contests/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element.py"
+    )
+    assert s.maxSubarraySum([-3, 2, -2, -1, 3, -2, 3]) == 7
+    assert s.maxSubarraySum([1, 2, 3, 4]) == 10
+    assert s.maxSubarraySum([-4, -2, -3]) == -2
+
+
 def test_count_non_decreasing_subarrays_after_k_operations():
     s = load("13-contests/3420-count-non-decreasing-subarrays-after-k-operations.py")
     assert s.countNonDecreasingSubarrays([6, 3, 1, 2, 4, 4], 7) == 17
@@ -918,6 +927,13 @@ def test_count_distinct_subarrays_divisible_by_k_in_sorted_array():
     )
     assert s.numGoodSubarrays([1, 2, 3], 3) == 3
     assert s.numGoodSubarrays([2, 2, 2, 2, 2, 2], 6) == 2
+
+
+def test_minimum_time_to_complete_all_deliveries():
+    s = load("13-contests/3733-minimum-time-to-complete-all-deliveries.py")
+    assert s.minimumTime([3, 1], [2, 3]) == 5
+    assert s.minimumTime([1, 3], [2, 2]) == 7
+    assert s.minimumTime([2, 1], [3, 4]) == 3
 
 
 def test_lexicographically_smallest_palindromic_permutation_greater_than_target():
