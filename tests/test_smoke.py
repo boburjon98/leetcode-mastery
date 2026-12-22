@@ -182,6 +182,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximize_the_minimum_game_score():
+    s = load("13-contests/3449-maximize-the-minimum-game-score.py")
+    assert s.maxScore([2, 4], 3) == 4
+    assert s.maxScore([1, 2, 3], 5) == 2
+
+
 def test_separate_squares_ii():
     s = load("13-contests/3454-separate-squares-ii.py")
     assert abs(s.separateSquares([[0, 0, 1], [2, 2, 1]]) - 1.0) < 1e-5
@@ -867,6 +873,12 @@ def test_number_of_effective_subsequences():
     assert s.countEffective([2, 2, 1]) == 5
 
 
+def test_count_elements_with_at_least_k_greater_values():
+    s = load("13-contests/3759-count-elements-with-at-least-k-greater-values.py")
+    assert s.countElements([3, 1, 2], 1) == 2
+    assert s.countElements([5, 5, 5], 2) == 0
+
+
 def test_minimum_absolute_distance_between_mirror_pairs():
     s = load("13-contests/3761-minimum-absolute-distance-between-mirror-pairs.py")
     assert s.minMirrorPairDistance([12, 21, 45, 33, 54]) == 1
@@ -1310,6 +1322,12 @@ def test_count_fancy_numbers_in_a_range():
     assert s.countFancy(8, 10) == 3
     assert s.countFancy(12340, 12341) == 1
     assert s.countFancy(123456788, 123456788) == 0
+
+
+def test_count_commas_in_range():
+    s = load("13-contests/3870-count-commas-in-range.py")
+    assert s.countCommas(1002) == 3
+    assert s.countCommas(998) == 0
 
 
 def test_count_commas_in_range_ii():

@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-22 | 3449 | Maximize the Minimum Game Score | Contests | Accepted | Python3; binary search visit greedy; bilingual |
 | 2026-12-22 | 3454 | Separate Squares II | Contests | Accepted | Python3; sweep union half split; bilingual |
 | 2026-12-22 | 3455 | Shortest Matching Substring | Contests | Accepted | Python3; KMP pieces shortest span; bilingual |
 | 2026-12-22 | 3459 | Length of Longest V-Shaped Diagonal Segment | Contests | Accepted | Python3; diagonal DP one clockwise turn; bilingual |
@@ -131,6 +132,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3753 | Total Waviness of Numbers in Range II | Contests | Accepted | Python3; digit DP waviness; bilingual |
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
 | 2026-12-19 | 3757 | Number of Effective Subsequences | Contests | Accepted | Python3; SOS + inclusion; bilingual |
+| 2026-12-22 | 3759 | Count Elements With at Least K Greater Values | Contests | Accepted | Python3; sorted greater groups; bilingual |
 | 2026-12-22 | 3761 | Minimum Absolute Distance Between Mirror Pairs | Contests | Accepted | Python3; last reversed index; bilingual |
 | 2026-12-19 | 3762 | Minimum Operations to Equalize Subarrays | Contests | Accepted | Python3; residue sparse + median; bilingual |
 | 2026-12-22 | 3765 | Complete Prime Number | Contests | Accepted | Python3; prefix suffix primality; bilingual |
@@ -194,6 +196,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3866 | First Unique Even Element | Contests | Accepted | Python3; Counter scan; bilingual |
 | 2026-12-19 | 3868 | Minimum Cost to Equalize Arrays Using Swaps | Contests | Accepted | Python3; half-count swaps; bilingual |
 | 2026-12-17 | 3869 | Count Fancy Numbers in a Range | Contests | Accepted | Python3; digit DP fancy; bilingual |
+| 2026-12-22 | 3870 | Count Commas in Range | Contests | Accepted | Python3; one comma from 1000; bilingual |
 | 2026-12-19 | 3871 | Count Commas in Range II | Contests | Accepted | Python3; commas by digit length; bilingual |
 | 2026-12-19 | 3872 | Longest Arithmetic Sequence After Changing At Most One Element | Contests | Accepted | Python3; arith run repair; bilingual |
 | 2026-12-19 | 3861 | Minimum Capacity Box | Contests | Accepted | Python3; min fitting box; bilingual |
