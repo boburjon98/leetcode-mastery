@@ -190,6 +190,20 @@ def test_shortest_matching_substring():
     assert s.shortestMatchingSubstring("madlogic", "*adlogi*") == 6
 
 
+def test_length_of_longest_v_shaped_diagonal_segment():
+    s = load("13-contests/3459-length-of-longest-v-shaped-diagonal-segment.py")
+    assert s.lenOfVDiagonal(
+        [[2, 2, 1, 2, 2], [2, 0, 2, 2, 0], [2, 0, 1, 1, 0], [1, 0, 2, 2, 2], [2, 0, 0, 2, 2]]
+    ) == 5
+    assert s.lenOfVDiagonal(
+        [[2, 2, 2, 2, 2], [2, 0, 2, 2, 0], [2, 0, 1, 1, 0], [1, 0, 2, 2, 2], [2, 0, 0, 2, 2]]
+    ) == 4
+    assert s.lenOfVDiagonal(
+        [[1, 2, 2, 2, 2], [2, 2, 2, 2, 0], [2, 0, 0, 0, 0], [0, 0, 2, 2, 2], [2, 0, 0, 2, 0]]
+    ) == 5
+    assert s.lenOfVDiagonal([[1]]) == 1
+
+
 def test_check_if_digits_are_equal_in_string_after_operations_ii():
     s = load(
         "13-contests/3463-check-if-digits-are-equal-in-string-after-operations-ii.py"
@@ -736,6 +750,13 @@ def test_maximum_partition_factor():
     assert s.maxPartitionFactor([[0, 0], [1, 1]]) == 0
 
 
+def test_sum_of_elements_with_frequency_divisible_by_k():
+    s = load("13-contests/3712-sum-of-elements-with-frequency-divisible-by-k.py")
+    assert s.sumDivisibleByK([1, 2, 2, 3, 3, 3, 3, 4], 2) == 16
+    assert s.sumDivisibleByK([1, 2, 3, 4, 5], 2) == 0
+    assert s.sumDivisibleByK([4, 4, 4, 1, 2, 3], 3) == 12
+
+
 def test_sum_of_perfect_square_ancestors():
     s = load("13-contests/3715-sum-of-perfect-square-ancestors.py")
     assert s.sumOfAncestors(3, [[0, 1], [1, 2]], [2, 8, 2]) == 3
@@ -838,6 +859,13 @@ def test_number_of_effective_subsequences():
     assert s.countEffective([7, 4, 6]) == 4
     assert s.countEffective([8, 8]) == 1
     assert s.countEffective([2, 2, 1]) == 5
+
+
+def test_minimum_absolute_distance_between_mirror_pairs():
+    s = load("13-contests/3761-minimum-absolute-distance-between-mirror-pairs.py")
+    assert s.minMirrorPairDistance([12, 21, 45, 33, 54]) == 1
+    assert s.minMirrorPairDistance([120, 21]) == 1
+    assert s.minMirrorPairDistance([21, 120]) == -1
 
 
 def test_minimum_operations_to_equalize_subarrays():

@@ -38,6 +38,7 @@ Update after each LeetCode submit.
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
 | 2026-12-22 | 3455 | Shortest Matching Substring | Contests | Accepted | Python3; KMP pieces shortest span; bilingual |
+| 2026-12-22 | 3459 | Length of Longest V-Shaped Diagonal Segment | Contests | Accepted | Python3; diagonal DP one clockwise turn; bilingual |
 | 2026-12-22 | 3463 | Check If Digits Are Equal in String After Operations II | Contests | Accepted | Python3; Lucas CRT digit survivors; bilingual |
 | 2026-12-22 | 3464 | Maximize the Distance Between Points on a Square | Contests | Accepted | Python3; perimeter binary search; bilingual |
 | 2026-12-21 | 3470 | Permutations IV | Contests | Accepted | Python3; lex alternating parity ways; bilingual |
@@ -113,6 +114,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3704 | Count No-Zero Pairs That Sum to N | Contests | Accepted | Python3; digit DP carry ends; bilingual |
 | 2026-12-19 | 3707 | Equal Score Substrings | Contests | Accepted | Python3; prefix half score; bilingual |
 | 2026-12-19 | 3710 | Maximum Partition Factor | Contests | Accepted | Python3; BS + bipartite; bilingual |
+| 2026-12-22 | 3712 | Sum of Elements With Frequency Divisible by K | Contests | Accepted | Python3; frequency divisible sum; bilingual |
 | 2026-12-19 | 3715 | Sum of Perfect Square Ancestors | Contests | Accepted | Python3; square-free kernel DFS; bilingual |
 | 2026-12-19 | 3718 | Smallest Missing Multiple of K | Contests | Accepted | Python3; missing multiple scan; bilingual |
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
@@ -128,6 +130,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3753 | Total Waviness of Numbers in Range II | Contests | Accepted | Python3; digit DP waviness; bilingual |
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
 | 2026-12-19 | 3757 | Number of Effective Subsequences | Contests | Accepted | Python3; SOS + inclusion; bilingual |
+| 2026-12-22 | 3761 | Minimum Absolute Distance Between Mirror Pairs | Contests | Accepted | Python3; last reversed index; bilingual |
 | 2026-12-19 | 3762 | Minimum Operations to Equalize Subarrays | Contests | Accepted | Python3; residue sparse + median; bilingual |
 | 2026-12-22 | 3765 | Complete Prime Number | Contests | Accepted | Python3; prefix suffix primality; bilingual |
 | 2026-12-22 | 3766 | Minimum Operations to Make Binary Palindrome | Contests | Accepted | Python3; nearest binary palindrome; bilingual |
