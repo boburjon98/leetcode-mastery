@@ -57,6 +57,7 @@ Update after each LeetCode submit.
 | 2026-12-22 | 3464 | Maximize the Distance Between Points on a Square | Contests | Accepted | Python3; perimeter binary search; bilingual |
 | 2026-12-21 | 3470 | Permutations IV | Contests | Accepted | Python3; lex alternating parity ways; bilingual |
 | 2026-12-22 | 3474 | Lexicographically Smallest Generated String | Contests | Accepted | Python3; force T greedy F windows; bilingual |
+| 2026-12-23 | 3477 | Fruits Into Baskets II | Contests | Accepted | Python3; leftmost fitting basket; bilingual |
 | 2026-12-21 | 3480 | Maximize Subarrays After Removing One Conflicting Pair | Contests | Accepted | Python3; best-left removal gain; bilingual |
 | 2026-12-23 | 3483 | Unique 3-Digit Even Numbers | Contests | Accepted | Python3; digit index triples; bilingual |
 | 2026-12-21 | 3485 | Longest Common Prefix of K Strings After Removal | Contests | Accepted | Python3; trie depth heap removal; bilingual |
@@ -97,6 +98,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3590 | Kth Smallest Path XOR Sum | Contests | Accepted | Python3; subtree xor small-to-large; bilingual |
 | 2026-12-21 | 3591 | Check if Any Element Has Prime Frequency | Contests | Accepted | Python3; prime frequency scan; bilingual |
 | 2026-12-20 | 3594 | Minimum Time to Transport All Individuals | Contests | Accepted | Python3; boat mask stage Dijkstra; bilingual |
+| 2026-12-23 | 3600 | Maximize Spanning Tree Stability with Upgrades | Contests | Accepted | Python3; binary search stability upgrades; bilingual |
 | 2026-12-23 | 3602 | Hexadecimal and Hexatrigesimal Conversion | Contests | Accepted | Python3; base 16 and 36 concat; bilingual |
 | 2026-12-20 | 3605 | Minimum Stability Factor of Array | Contests | Accepted | Python3; gcd sparse binary search; bilingual |
 | 2026-12-21 | 3606 | Coupon Code Validator | Contests | Accepted | Python3; filter then category sort; bilingual |
@@ -141,6 +143,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
 | 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
 | 2026-12-20 | 3726 | Remove Zeros in Decimal Representation | Contests | Accepted | Python3; drop zero digits; bilingual |
+| 2026-12-23 | 3728 | Stable Subarrays With Equal Boundary and Interior Sum | Contests | Accepted | Python3; prefix delayed left ends; bilingual |
 | 2026-12-19 | 3729 | Count Distinct Subarrays Divisible by K in Sorted Array | Contests | Accepted | Python3; prefix mod + run dedup; bilingual |
 | 2026-12-23 | 3732 | Maximum Product of Three Elements After One Replacement | Contests | Accepted | Python3; endpoint replacement product; bilingual |
 | 2026-12-23 | 3733 | Minimum Time to Complete All Deliveries | Contests | Accepted | Python3; binary search delivery slots; bilingual |

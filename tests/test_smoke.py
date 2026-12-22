@@ -346,6 +346,12 @@ def test_lexicographically_smallest_generated_string():
     assert s.generateString("F", "d") == "a"
 
 
+def test_fruits_into_baskets_ii():
+    s = load("13-contests/3477-fruits-into-baskets-ii.py")
+    assert s.numOfUnplacedFruits([4, 2, 5], [3, 5, 4]) == 1
+    assert s.numOfUnplacedFruits([3, 6, 1], [6, 4, 7]) == 0
+
+
 def test_maximize_subarrays_after_removing_one_conflicting_pair():
     s = load(
         "13-contests/3480-maximize-subarrays-after-removing-one-conflicting-pair.py"
@@ -660,6 +666,13 @@ def test_coupon_code_validator():
     ) == ["ELECTRONICS_50"]
 
 
+def test_maximize_spanning_tree_stability_with_upgrades():
+    s = load("13-contests/3600-maximize-spanning-tree-stability-with-upgrades.py")
+    assert s.maxStability(3, [[0, 1, 2, 1], [1, 2, 3, 0]], 1) == 2
+    assert s.maxStability(3, [[0, 1, 4, 0], [1, 2, 3, 0], [0, 2, 1, 0]], 2) == 6
+    assert s.maxStability(3, [[0, 1, 1, 1], [1, 2, 1, 1], [2, 0, 1, 1]], 0) == -1
+
+
 def test_hexadecimal_and_hexatrigesimal_conversion():
     s = load("13-contests/3602-hexadecimal-and-hexatrigesimal-conversion.py")
     assert s.concatHex36(13) == "A91P1"
@@ -946,6 +959,13 @@ def test_remove_zeros_in_decimal_representation():
     s = load("13-contests/3726-remove-zeros-in-decimal-representation.py")
     assert s.removeZeros(1020030) == 123
     assert s.removeZeros(1) == 1
+
+
+def test_stable_subarrays_with_equal_boundary_and_interior_sum():
+    s = load("13-contests/3728-stable-subarrays-with-equal-boundary-and-interior-sum.py")
+    assert s.countStableSubarrays([9, 3, 3, 3, 9]) == 2
+    assert s.countStableSubarrays([1, 2, 3, 4, 5]) == 0
+    assert s.countStableSubarrays([-4, 4, 0, 0, -8, -4]) == 1
 
 
 def test_count_distinct_subarrays_divisible_by_k_in_sorted_array():
