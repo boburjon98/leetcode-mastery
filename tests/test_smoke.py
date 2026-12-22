@@ -182,6 +182,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximum_difference_between_even_and_odd_frequency_ii():
+    s = load("13-contests/3445-maximum-difference-between-even-and-odd-frequency-ii.py")
+    assert s.maxDifference("12233", 4) == -1
+    assert s.maxDifference("1122211", 3) == 1
+    assert s.maxDifference("110", 3) == -1
+
+
 def test_count_substrings_divisible_by_last_digit():
     s = load("13-contests/3448-count-substrings-divisible-by-last-digit.py")
     assert s.countSubstrings("12936") == 11
@@ -306,6 +313,12 @@ def test_minimum_operations_to_make_elements_within_k_subarrays_equal():
     s = load("13-contests/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.py")
     assert s.minOperations([5, -2, 1, 3, 7, 3, 6, 4, -1], 3, 2) == 8
     assert s.minOperations([9, -2, -2, -2, 1, 5], 2, 2) == 3
+
+
+def test_minimum_pair_removal_to_sort_array_i():
+    s = load("13-contests/3507-minimum-pair-removal-to-sort-array-i.py")
+    assert s.minimumPairRemoval([5, 2, 3, 1]) == 2
+    assert s.minimumPairRemoval([1, 2, 2]) == 0
 
 
 def test_longest_palindrome_after_substring_concatenation_ii():
@@ -870,6 +883,13 @@ def test_concatenate_non_zero_digits_and_multiply_by_sum_i():
     assert s.sumAndMultiply(10203004) == 12340
     assert s.sumAndMultiply(1000) == 1
     assert s.sumAndMultiply(0) == 0
+
+
+def test_concatenate_non_zero_digits_and_multiply_by_sum_ii():
+    s = load("13-contests/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii.py")
+    assert s.sumAndMultiply("10203004", [[0, 7], [1, 3], [4, 6]]) == [12340, 4, 9]
+    assert s.sumAndMultiply("1000", [[0, 3], [1, 1]]) == [1, 0]
+    assert s.sumAndMultiply("9876543210", [[0, 9]]) == [444444137]
 
 
 def test_number_of_effective_subsequences():

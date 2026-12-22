@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-22 | 3445 | Maximum Difference Between Even and Odd Frequency II | Contests | Accepted | Python3; parity buckets prefix minima; bilingual |
 | 2026-12-22 | 3448 | Count Substrings Divisible By Last Digit | Contests | Accepted | Python3; remainder counts by last digit; bilingual |
 | 2026-12-22 | 3449 | Maximize the Minimum Game Score | Contests | Accepted | Python3; binary search visit greedy; bilingual |
 | 2026-12-22 | 3454 | Separate Squares II | Contests | Accepted | Python3; sweep union half split; bilingual |
@@ -53,6 +54,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3495 | Minimum Operations to Make Array Elements Zero | Contests | Accepted | Python3; quartering pair bound; bilingual |
 | 2026-12-21 | 3504 | Longest Palindrome After Substring Concatenation II | Contests | Accepted | Python3; palindrome outer-match DP; bilingual |
 | 2026-12-21 | 3505 | Minimum Operations to Make Elements Within K Subarrays Equal | Contests | Accepted | Python3; sliding median window DP; bilingual |
+| 2026-12-22 | 3507 | Minimum Pair Removal to Sort Array I | Contests | Accepted | Python3; leftmost min-sum pair; bilingual |
 | 2026-12-21 | 3509 | Maximum Product of Subsequences With an Alternating Sum Equal to K | Contests | Accepted | Python3; alt-sum product DP; bilingual |
 | 2026-12-21 | 3510 | Minimum Pair Removal to Sort Array II | Contests | Accepted | Python3; min-sum pair heap; bilingual |
 | 2026-12-21 | 3515 | Shortest Path in a Weighted Tree | Contests | Accepted | Python3; euler tour fenwick; bilingual |
@@ -132,6 +134,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3750 | Minimum Number of Flips to Reverse Binary String | Contests | Accepted | Python3; binary reverse flips; bilingual |
 | 2026-12-20 | 3753 | Total Waviness of Numbers in Range II | Contests | Accepted | Python3; digit DP waviness; bilingual |
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
+| 2026-12-22 | 3756 | Concatenate Non-Zero Digits and Multiply by Sum II | Contests | Accepted | Python3; prefix nonzero concat queries; bilingual |
 | 2026-12-19 | 3757 | Number of Effective Subsequences | Contests | Accepted | Python3; SOS + inclusion; bilingual |
 | 2026-12-22 | 3759 | Count Elements With at Least K Greater Values | Contests | Accepted | Python3; sorted greater groups; bilingual |
 | 2026-12-22 | 3761 | Minimum Absolute Distance Between Mirror Pairs | Contests | Accepted | Python3; last reversed index; bilingual |
