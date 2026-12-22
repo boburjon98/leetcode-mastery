@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-22 | 3463 | Check If Digits Are Equal in String After Operations II | Contests | Accepted | Python3; Lucas CRT digit survivors; bilingual |
 | 2026-12-22 | 3464 | Maximize the Distance Between Points on a Square | Contests | Accepted | Python3; perimeter binary search; bilingual |
 | 2026-12-21 | 3470 | Permutations IV | Contests | Accepted | Python3; lex alternating parity ways; bilingual |
 | 2026-12-21 | 3480 | Maximize Subarrays After Removing One Conflicting Pair | Contests | Accepted | Python3; best-left removal gain; bilingual |
@@ -125,6 +126,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
 | 2026-12-19 | 3757 | Number of Effective Subsequences | Contests | Accepted | Python3; SOS + inclusion; bilingual |
 | 2026-12-19 | 3762 | Minimum Operations to Equalize Subarrays | Contests | Accepted | Python3; residue sparse + median; bilingual |
+| 2026-12-22 | 3766 | Minimum Operations to Make Binary Palindrome | Contests | Accepted | Python3; nearest binary palindrome; bilingual |
 | 2026-12-18 | 3768 | Minimum Inversion Count in Subarrays of Fixed Length | Contests | Accepted | Python3; window Fenwick inv; bilingual |
 | 2026-12-19 | 3769 | Sort Integers by Binary Reflection | Contests | Accepted | Python3; reversed binary key; bilingual |
 | 2026-12-22 | 3770 | Largest Prime from Consecutive Prime Sum | Contests | Accepted | Python3; sieve consecutive prime sums; bilingual |
