@@ -182,6 +182,14 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_shortest_matching_substring():
+    s = load("13-contests/3455-shortest-matching-substring.py")
+    assert s.shortestMatchingSubstring("abaacbaecebce", "ba*c*ce") == 8
+    assert s.shortestMatchingSubstring("baccbaadbc", "cc*baa*adb") == -1
+    assert s.shortestMatchingSubstring("a", "**") == 0
+    assert s.shortestMatchingSubstring("madlogic", "*adlogi*") == 6
+
+
 def test_check_if_digits_are_equal_in_string_after_operations_ii():
     s = load(
         "13-contests/3463-check-if-digits-are-equal-in-string-after-operations-ii.py"
@@ -851,6 +859,13 @@ def test_minimum_operations_to_make_binary_palindrome():
     )
     assert s.minOperations([1, 2, 4]) == [0, 1, 1]
     assert s.minOperations([6, 7, 12]) == [1, 0, 3]
+
+
+def test_maximize_points_after_choosing_k_tasks():
+    s = load("13-contests/3767-maximize-points-after-choosing-k-tasks.py")
+    assert s.maxPoints([5, 2, 10], [10, 3, 8], 2) == 22
+    assert s.maxPoints([10, 20, 30], [5, 15, 25], 2) == 60
+    assert s.maxPoints([1, 2, 3], [4, 5, 6], 0) == 15
 
 
 def test_minimum_inversion_count_in_subarrays_of_fixed_length():
