@@ -309,6 +309,14 @@ def test_minimum_operations_to_make_array_elements_zero():
     assert s.minOperations([[2, 6]]) == 4
 
 
+def test_maximize_active_section_with_trade_ii():
+    s = load("13-contests/3501-maximize-active-section-with-trade-ii.py")
+    assert s.maxActiveSectionsAfterTrade("01", [[0, 1]]) == [1]
+    assert s.maxActiveSectionsAfterTrade("0100", [[0, 3], [0, 2], [1, 3], [2, 3]]) == [4, 3, 1, 1]
+    assert s.maxActiveSectionsAfterTrade("1000100", [[1, 5], [0, 6], [0, 4]]) == [6, 7, 2]
+    assert s.maxActiveSectionsAfterTrade("01010", [[0, 3], [1, 4], [1, 3]]) == [4, 4, 2]
+
+
 def test_minimum_operations_to_make_elements_within_k_subarrays_equal():
     s = load("13-contests/3505-minimum-operations-to-make-elements-within-k-subarrays-equal.py")
     assert s.minOperations([5, -2, 1, 3, 7, 3, 6, 4, -1], 3, 2) == 8
@@ -883,6 +891,13 @@ def test_concatenate_non_zero_digits_and_multiply_by_sum_i():
     assert s.sumAndMultiply(10203004) == 12340
     assert s.sumAndMultiply(1000) == 1
     assert s.sumAndMultiply(0) == 0
+
+
+def test_find_maximum_balanced_xor_subarray_length():
+    s = load("13-contests/3755-find-maximum-balanced-xor-subarray-length.py")
+    assert s.maxBalancedSubarray([3, 1, 3, 2, 0]) == 4
+    assert s.maxBalancedSubarray([3, 2, 8, 5, 4, 14, 9, 15]) == 8
+    assert s.maxBalancedSubarray([0]) == 0
 
 
 def test_concatenate_non_zero_digits_and_multiply_by_sum_ii():

@@ -52,6 +52,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3486 | Longest Special Path II | Contests | Accepted | Python3; one-duplicate special path; bilingual |
 | 2026-12-21 | 3490 | Count Beautiful Numbers | Contests | Accepted | Python3; digit DP product vs sum; bilingual |
 | 2026-12-21 | 3495 | Minimum Operations to Make Array Elements Zero | Contests | Accepted | Python3; quartering pair bound; bilingual |
+| 2026-12-22 | 3501 | Maximize Active Section with Trade II | Contests | Accepted | Python3; 1-run sparse table trade; bilingual |
 | 2026-12-21 | 3504 | Longest Palindrome After Substring Concatenation II | Contests | Accepted | Python3; palindrome outer-match DP; bilingual |
 | 2026-12-21 | 3505 | Minimum Operations to Make Elements Within K Subarrays Equal | Contests | Accepted | Python3; sliding median window DP; bilingual |
 | 2026-12-22 | 3507 | Minimum Pair Removal to Sort Array I | Contests | Accepted | Python3; leftmost min-sum pair; bilingual |
@@ -134,6 +135,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3750 | Minimum Number of Flips to Reverse Binary String | Contests | Accepted | Python3; binary reverse flips; bilingual |
 | 2026-12-20 | 3753 | Total Waviness of Numbers in Range II | Contests | Accepted | Python3; digit DP waviness; bilingual |
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
+| 2026-12-22 | 3755 | Find Maximum Balanced XOR Subarray Length | Contests | Accepted | Python3; prefix xor even-odd balance; bilingual |
 | 2026-12-22 | 3756 | Concatenate Non-Zero Digits and Multiply by Sum II | Contests | Accepted | Python3; prefix nonzero concat queries; bilingual |
 | 2026-12-19 | 3757 | Number of Effective Subsequences | Contests | Accepted | Python3; SOS + inclusion; bilingual |
 | 2026-12-22 | 3759 | Count Elements With at Least K Greater Values | Contests | Accepted | Python3; sorted greater groups; bilingual |
