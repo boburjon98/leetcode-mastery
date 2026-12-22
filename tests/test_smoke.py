@@ -182,6 +182,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_smallest_substring_with_identical_characters_ii():
+    s = load("13-contests/3399-smallest-substring-with-identical-characters-ii.py")
+    assert s.minLength("000001", 1) == 2
+    assert s.minLength("0000", 2) == 1
+    assert s.minLength("0101", 0) == 1
+
+
 def test_count_the_number_of_arrays_with_k_matching_adjacent_elements():
     s = load(
         "13-contests/3405-count-the-number-of-arrays-with-k-matching-adjacent-elements.py"
@@ -1019,6 +1026,13 @@ def test_count_subarrays_with_majority_element_ii():
 
 def test_minimum_distance_between_three_equal_elements_i():
     s = load("13-contests/3740-minimum-distance-between-three-equal-elements-i.py")
+    assert s.minimumDistance([1, 2, 1, 1, 3]) == 6
+    assert s.minimumDistance([1, 1, 2, 3, 2, 1, 2]) == 8
+    assert s.minimumDistance([1]) == -1
+
+
+def test_minimum_distance_between_three_equal_elements_ii():
+    s = load("13-contests/3741-minimum-distance-between-three-equal-elements-ii.py")
     assert s.minimumDistance([1, 2, 1, 1, 3]) == 6
     assert s.minimumDistance([1, 1, 2, 3, 2, 1, 2]) == 8
     assert s.minimumDistance([1]) == -1

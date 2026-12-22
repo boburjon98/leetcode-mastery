@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-23 | 3399 | Smallest Substring With Identical Characters II | Contests | Accepted | Python3; binary search identical run; bilingual |
 | 2026-12-23 | 3405 | Count the Number of Arrays with K Matching Adjacent Elements | Contests | Accepted | Python3; match positions times runs; bilingual |
 | 2026-12-23 | 3410 | Maximize Subarray Sum After Removing All Occurrences of One Element | Contests | Accepted | Python3; segment tree Kadane gaps; bilingual |
 | 2026-12-23 | 3414 | Maximum Score of Non-overlapping Intervals | Contests | Accepted | Python3; four-interval weighted DP; bilingual |
@@ -151,6 +152,7 @@ Update after each LeetCode submit.
 | 2026-12-23 | 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | Contests | Accepted | Python3; join runs across one replace; bilingual |
 | 2026-12-23 | 3739 | Count Subarrays With Majority Element II | Contests | Accepted | Python3; prefix balance Fenwick; bilingual |
 | 2026-12-19 | 3740 | Minimum Distance Between Three Equal Elements I | Contests | Accepted | Python3; consecutive equal span; bilingual |
+| 2026-12-23 | 3741 | Minimum Distance Between Three Equal Elements II | Contests | Accepted | Python3; consecutive equal span; bilingual |
 | 2026-12-23 | 3742 | Maximum Path Score in a Grid | Contests | Accepted | Python3; grid DP by path cost; bilingual |
 | 2026-12-19 | 3743 | Maximize Cyclic Partition Score | Contests | Accepted | Python3; cyclic range DP; bilingual |
 | 2026-12-19 | 3745 | Maximize Expression of Three Elements | Contests | Accepted | Python3; two max minus min; bilingual |
