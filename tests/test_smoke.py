@@ -182,6 +182,20 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximize_the_distance_between_points_on_a_square():
+    s = load(
+        "13-contests/3464-maximize-the-distance-between-points-on-a-square.py"
+    )
+    assert s.maxDistance(2, [[0, 2], [2, 0], [2, 2], [0, 0]], 4) == 2
+    assert s.maxDistance(2, [[0, 0], [1, 2], [2, 0], [2, 2], [2, 1]], 4) == 1
+    assert (
+        s.maxDistance(
+            2, [[0, 0], [0, 1], [0, 2], [1, 2], [2, 0], [2, 2], [2, 1]], 5
+        )
+        == 1
+    )
+
+
 def test_permutations_iv():
     s = load("13-contests/3470-permutations-iv.py")
     assert s.permute(4, 6) == [3, 4, 1, 2]
@@ -815,6 +829,12 @@ def test_sort_integers_by_binary_reflection():
     s = load("13-contests/3769-sort-integers-by-binary-reflection.py")
     assert s.sortByReflection([4, 5, 4]) == [4, 4, 5]
     assert s.sortByReflection([3, 6, 5, 8]) == [8, 3, 6, 5]
+
+
+def test_largest_prime_from_consecutive_prime_sum():
+    s = load("13-contests/3770-largest-prime-from-consecutive-prime-sum.py")
+    assert s.largestPrime(20) == 17
+    assert s.largestPrime(2) == 2
 
 
 def test_total_score_of_dungeon_runs():
@@ -2084,6 +2104,12 @@ def test_shortest_path_with_at_most_k_consecutive_identical_characters():
     assert s.shortestPath(3, [[0, 1, 1], [1, 2, 1], [0, 2, 3]], "aab", 1) == 3
     assert s.shortestPath(3, [[0, 1, 1], [1, 2, 1], [0, 2, 3]], "aab", 2) == 2
     assert s.shortestPath(3, [[0, 1, 1], [1, 2, 1]], "aaa", 2) == -1
+
+
+def test_count_valid_prefixes():
+    s = load("13-contests/4006-count-valid-prefixes.py")
+    assert s.countValidPrefixes("00101") == 3
+    assert s.countValidPrefixes("101") == 3
 
 
 def test_widest_possible_fence():
