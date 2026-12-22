@@ -182,6 +182,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_count_substrings_divisible_by_last_digit():
+    s = load("13-contests/3448-count-substrings-divisible-by-last-digit.py")
+    assert s.countSubstrings("12936") == 11
+    assert s.countSubstrings("5701283") == 18
+    assert s.countSubstrings("1010101010") == 25
+
+
 def test_maximize_the_minimum_game_score():
     s = load("13-contests/3449-maximize-the-minimum-game-score.py")
     assert s.maxScore([2, 4], 3) == 4
@@ -2623,6 +2630,12 @@ def test_minimum_deletions_to_make_array_sharp():
     assert s.minDeletions([1, 1, 2, 2, 2, 3]) == 3
     assert s.minDeletions([4, 4, 9, 4]) == 1
     assert s.minDeletions([4, 9, 4]) == 0
+
+
+def test_last_visited_cell_in_a_directional_grid():
+    s = load("13-contests/4084-last-visited-cell-in-a-directional-grid.py")
+    assert s.lastVisitedCell([["R", "D"], ["U", "L"]]) == [1, 0]
+    assert s.lastVisitedCell([["R", "R", "R"]]) == [0, 2]
 
 
 def test_prime_subset_selection_ii():

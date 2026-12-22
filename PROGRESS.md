@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-22 | 3448 | Count Substrings Divisible By Last Digit | Contests | Accepted | Python3; remainder counts by last digit; bilingual |
 | 2026-12-22 | 3449 | Maximize the Minimum Game Score | Contests | Accepted | Python3; binary search visit greedy; bilingual |
 | 2026-12-22 | 3454 | Separate Squares II | Contests | Accepted | Python3; sweep union half split; bilingual |
 | 2026-12-22 | 3455 | Shortest Matching Substring | Contests | Accepted | Python3; KMP pieces shortest span; bilingual |
@@ -371,6 +372,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 4079 | Prime Subset Selection I | Contests | Accepted | Python3; sieve + greedy; bilingual |
 | 2026-12-17 | 4081 | Prime Subset Selection II | Contests | Accepted | Python3; sieve + knapsack; bilingual |
 | 2026-12-18 | 4083 | Minimum Deletions to Make Array Sharp | Contests | Accepted | Python3; adjacent equals; bilingual |
+| 2026-12-22 | 4084 | Last Visited Cell in a Directional Grid | Contests | Accepted | Python3; directional walk until stop; bilingual |
 | 2026-12-17 | 4085 | Find Root of a Colored Tree | Contests | Accepted | Python3; color-cycle orient; bilingual |
 | 2026-12-16 | 4086 | Minimum Interval Selection to Cover Target Intervals | Contests | Accepted | Python3; greedy cover; bilingual |
 | 2026-12-18 | 4089 | Count Subarrays With Loose Bounds | Contests | Accepted | Python3; in-range run lengths; bilingual |
