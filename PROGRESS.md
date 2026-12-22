@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-22 | 3430 | Maximum and Minimum Sums of at Most Size K Subarrays | Contests | Accepted | Python3; mono stack window counts; bilingual |
 | 2026-12-22 | 3435 | Frequencies of Shortest Supersequences | Contests | Accepted | Python3; duplicate-letter precedence DAG; bilingual |
 | 2026-12-22 | 3441 | Minimum Cost Good Caption | Contests | Accepted | Python3; run-length caption DP; bilingual |
 | 2026-12-22 | 3444 | Minimum Increments for Target Multiples in an Array | Contests | Accepted | Python3; target-subset LCM DP; bilingual |
@@ -206,6 +207,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3844 | Longest Almost-Palindromic Substring | Contests | Accepted | Python3; expand then one deletion; bilingual |
 | 2026-12-17 | 3845 | Maximum Subarray XOR with Bounded Range | Contests | Accepted | Python3; window + XOR trie; bilingual |
 | 2026-12-19 | 3848 | Check Digitorial Permutation | Contests | Accepted | Python3; digit factorial sum; bilingual |
+| 2026-12-22 | 3849 | Maximum Bitwise XOR After Rearrangement | Contests | Accepted | Python3; greedy XOR bit placement; bilingual |
 | 2026-12-17 | 3866 | First Unique Even Element | Contests | Accepted | Python3; Counter scan; bilingual |
 | 2026-12-19 | 3868 | Minimum Cost to Equalize Arrays Using Swaps | Contests | Accepted | Python3; half-count swaps; bilingual |
 | 2026-12-17 | 3869 | Count Fancy Numbers in a Range | Contests | Accepted | Python3; digit DP fancy; bilingual |

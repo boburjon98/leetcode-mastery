@@ -182,6 +182,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_maximum_and_minimum_sums_of_at_most_size_k_subarrays():
+    s = load("13-contests/3430-maximum-and-minimum-sums-of-at-most-size-k-subarrays.py")
+    assert s.minMaxSubarraySum([1, 2, 3], 2) == 20
+    assert s.minMaxSubarraySum([1, -3, 1], 2) == -6
+
+
 def test_frequencies_of_shortest_supersequences():
     s = load("13-contests/3435-frequencies-of-shortest-supersequences.py")
     got = sorted(tuple(row) for row in s.supersequences(["ab", "ba"]))
@@ -1399,6 +1405,13 @@ def test_check_digitorial_permutation():
     s = load("13-contests/3848-check-digitorial-permutation.py")
     assert s.isDigitorialPermutation(145) is True
     assert s.isDigitorialPermutation(10) is False
+
+
+def test_maximum_bitwise_xor_after_rearrangement():
+    s = load("13-contests/3849-maximum-bitwise-xor-after-rearrangement.py")
+    assert s.maximumXor("101", "011") == "110"
+    assert s.maximumXor("0110", "1110") == "1101"
+    assert s.maximumXor("0101", "1001") == "1111"
 
 
 def test_first_unique_even_element():
