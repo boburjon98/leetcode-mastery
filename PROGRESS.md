@@ -40,6 +40,7 @@ Update after each LeetCode submit.
 | 2026-12-22 | 3463 | Check If Digits Are Equal in String After Operations II | Contests | Accepted | Python3; Lucas CRT digit survivors; bilingual |
 | 2026-12-22 | 3464 | Maximize the Distance Between Points on a Square | Contests | Accepted | Python3; perimeter binary search; bilingual |
 | 2026-12-21 | 3470 | Permutations IV | Contests | Accepted | Python3; lex alternating parity ways; bilingual |
+| 2026-12-22 | 3474 | Lexicographically Smallest Generated String | Contests | Accepted | Python3; force T greedy F windows; bilingual |
 | 2026-12-21 | 3480 | Maximize Subarrays After Removing One Conflicting Pair | Contests | Accepted | Python3; best-left removal gain; bilingual |
 | 2026-12-21 | 3485 | Longest Common Prefix of K Strings After Removal | Contests | Accepted | Python3; trie depth heap removal; bilingual |
 | 2026-12-21 | 3486 | Longest Special Path II | Contests | Accepted | Python3; one-duplicate special path; bilingual |
@@ -55,6 +56,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3530 | Maximum Profit from Valid Topological Order in DAG | Contests | Accepted | Python3; free-node merge or mask DP; bilingual |
 | 2026-12-21 | 3533 | Concatenated Divisibility | Contests | Accepted | Python3; suffix mask divisibility DP; bilingual |
 | 2026-12-21 | 3534 | Path Existence Queries in a Graph II | Contests | Accepted | Python3; sorted jump binary lifting; bilingual |
+| 2026-12-22 | 3536 | Maximum Product of Two Digits | Contests | Accepted | Python3; two largest digits; bilingual |
 | 2026-12-21 | 3538 | Merge Operations for Minimum Travel Time | Contests | Accepted | Python3; kept-sign removal DP; bilingual |
 | 2026-12-21 | 3539 | Find Sum of Array Product of Magical Sequences | Contests | Accepted | Python3; magical carry frequency DP; bilingual |
 | 2026-12-20 | 3544 | Subtree Inversion Sum | Contests | Accepted | Python3; inversion parity distance DP; bilingual |
@@ -126,6 +128,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3754 | Concatenate Non-Zero Digits and Multiply by Sum I | Contests | Accepted | Python3; nonzero digit concat; bilingual |
 | 2026-12-19 | 3757 | Number of Effective Subsequences | Contests | Accepted | Python3; SOS + inclusion; bilingual |
 | 2026-12-19 | 3762 | Minimum Operations to Equalize Subarrays | Contests | Accepted | Python3; residue sparse + median; bilingual |
+| 2026-12-22 | 3765 | Complete Prime Number | Contests | Accepted | Python3; prefix suffix primality; bilingual |
 | 2026-12-22 | 3766 | Minimum Operations to Make Binary Palindrome | Contests | Accepted | Python3; nearest binary palindrome; bilingual |
 | 2026-12-18 | 3768 | Minimum Inversion Count in Subarrays of Fixed Length | Contests | Accepted | Python3; window Fenwick inv; bilingual |
 | 2026-12-19 | 3769 | Sort Integers by Binary Reflection | Contests | Accepted | Python3; reversed binary key; bilingual |

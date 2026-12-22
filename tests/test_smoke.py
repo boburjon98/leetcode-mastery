@@ -211,6 +211,13 @@ def test_permutations_iv():
     assert s.permute(2, 3) == []
 
 
+def test_lexicographically_smallest_generated_string():
+    s = load("13-contests/3474-lexicographically-smallest-generated-string.py")
+    assert s.generateString("TFTF", "ab") == "ababa"
+    assert s.generateString("TFTF", "abc") == ""
+    assert s.generateString("F", "d") == "a"
+
+
 def test_maximize_subarrays_after_removing_one_conflicting_pair():
     s = load(
         "13-contests/3480-maximize-subarrays-after-removing-one-conflicting-pair.py"
@@ -319,6 +326,13 @@ def test_path_existence_queries_in_a_graph_ii():
     assert s.pathExistenceQueries(5, [1, 8, 3, 4, 2], 3, [[0, 3], [2, 4]]) == [1, 1]
     assert s.pathExistenceQueries(5, [5, 3, 1, 9, 10], 2, [[0, 1], [0, 2], [2, 3], [4, 3]]) == [1, 2, -1, 1]
     assert s.pathExistenceQueries(3, [3, 6, 1], 1, [[0, 0], [0, 1], [1, 2]]) == [0, -1, -1]
+
+
+def test_maximum_product_of_two_digits():
+    s = load("13-contests/3536-maximum-product-of-two-digits.py")
+    assert s.maxProduct(31) == 3
+    assert s.maxProduct(22) == 4
+    assert s.maxProduct(124) == 8
 
 
 def test_merge_operations_for_minimum_travel_time():
@@ -822,6 +836,13 @@ def test_minimum_operations_to_equalize_subarrays():
     s = load("13-contests/3762-minimum-operations-to-equalize-subarrays.py")
     assert s.minOperations([1, 4, 7], 3, [[0, 1], [0, 2]]) == [1, 2]
     assert s.minOperations([1, 2, 4], 2, [[0, 2], [0, 0], [1, 2]]) == [-1, 0, 1]
+
+
+def test_complete_prime_number():
+    s = load("13-contests/3765-complete-prime-number.py")
+    assert s.completePrime(23) is True
+    assert s.completePrime(39) is False
+    assert s.completePrime(7) is True
 
 
 def test_minimum_operations_to_make_binary_palindrome():
