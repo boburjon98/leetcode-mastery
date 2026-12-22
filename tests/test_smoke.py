@@ -182,6 +182,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_separate_squares_ii():
+    s = load("13-contests/3454-separate-squares-ii.py")
+    assert abs(s.separateSquares([[0, 0, 1], [2, 2, 1]]) - 1.0) < 1e-5
+    assert abs(s.separateSquares([[0, 0, 2], [1, 1, 1]]) - 1.0) < 1e-5
+
+
 def test_shortest_matching_substring():
     s = load("13-contests/3455-shortest-matching-substring.py")
     assert s.shortestMatchingSubstring("abaacbaecebce", "ba*c*ce") == 8
@@ -2695,6 +2701,13 @@ def test_count_consistent_subarrays_i():
     assert s.countConsistent([5, 3, 1, 2]) == 6
     assert s.countConsistent([1, 1, 1]) == 6
     assert s.countConsistent([0]) == 1
+
+
+def test_maximize_score_after_zeroing_subtrees():
+    s = load("13-contests/4112-maximize-score-after-zeroing-subtrees.py")
+    assert s.maxScore([-1, 0, 0, 0, 1, 2, 3, 3], [1, 1, 0, 0, 1, 1, 0, 1], [5, 6, 1, 2, 3, 2, 3, -3]) == 16
+    assert s.maxScore([-1, 0, 0], [0, 0, 0], [1, 2, 3]) == 6
+    assert s.maxScore([-1], [1], [-10]) == -10
 
 
 def test_game_of_divisible_sums():

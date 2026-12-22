@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-22 | 3454 | Separate Squares II | Contests | Accepted | Python3; sweep union half split; bilingual |
 | 2026-12-22 | 3455 | Shortest Matching Substring | Contests | Accepted | Python3; KMP pieces shortest span; bilingual |
 | 2026-12-22 | 3459 | Length of Longest V-Shaped Diagonal Segment | Contests | Accepted | Python3; diagonal DP one clockwise turn; bilingual |
 | 2026-12-22 | 3463 | Check If Digits Are Equal in String After Operations II | Contests | Accepted | Python3; Lucas CRT digit survivors; bilingual |
@@ -388,6 +389,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 4108 | Minimum Cost to Make Red Nodes Connected | Contests | Accepted | Python3; tree DP red components; bilingual |
 | 2026-12-16 | 4109 | Count Valid Suffix Sorts II | Contests | Accepted | Python3; Z + window; bilingual |
 | 2026-12-19 | 4111 | Count Consistent Subarrays I | Contests | Accepted | Python3; running AND and min; bilingual |
+| 2026-12-22 | 4112 | Maximize Score After Zeroing Subtrees | Contests | Accepted | Python3; tree DP weakest child; bilingual |
 | 2026-12-16 | 4113 | Game of Divisible Sums | Contests | Accepted | Python3; game DP; bilingual |
 | 2026-12-16 | 4114 | Count Consistent Subarrays II | Contests | Accepted | Python3; mono stack; bilingual |
 | 2026-12-17 | 4116 | Assign Umbrella on Rainy Days | Contests | Accepted | Python3; Alice/Bob simulate; bilingual |
