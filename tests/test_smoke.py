@@ -182,6 +182,21 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_count_non_decreasing_subarrays_after_k_operations():
+    s = load("13-contests/3420-count-non-decreasing-subarrays-after-k-operations.py")
+    assert s.countNonDecreasingSubarrays([6, 3, 1, 2, 4, 4], 7) == 17
+    assert s.countNonDecreasingSubarrays([6, 3, 1, 3, 6], 4) == 12
+
+
+def test_longest_special_path():
+    s = load("13-contests/3425-longest-special-path.py")
+    assert s.longestSpecialPath(
+        [[0, 1, 2], [1, 2, 3], [1, 3, 5], [1, 4, 4], [2, 5, 6]],
+        [2, 1, 2, 1, 3, 1],
+    ) == [6, 2]
+    assert s.longestSpecialPath([[1, 0, 8]], [2, 2]) == [0, 1]
+
+
 def test_manhattan_distances_of_all_arrangements_of_pieces():
     s = load("13-contests/3426-manhattan-distances-of-all-arrangements-of-pieces.py")
     assert s.distanceSum(2, 2, 2) == 8
@@ -601,6 +616,12 @@ def test_coupon_code_validator():
     ) == ["ELECTRONICS_50"]
 
 
+def test_hexadecimal_and_hexatrigesimal_conversion():
+    s = load("13-contests/3602-hexadecimal-and-hexatrigesimal-conversion.py")
+    assert s.concatHex36(13) == "A91P1"
+    assert s.concatHex36(36) == "5101000"
+
+
 def test_minimum_stability_factor_of_array():
     s = load("13-contests/3605-minimum-stability-factor-of-array.py")
     assert s.minStable([3, 5, 10], 1) == 1
@@ -901,11 +922,32 @@ def test_lexicographically_smallest_palindromic_permutation_greater_than_target(
     assert s.lexPalindromicPermutation("aac", "abb") == "aca"
 
 
+def test_longest_non_decreasing_subarray_after_replacing_at_most_one_element():
+    s = load(
+        "13-contests/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.py"
+    )
+    assert s.longestSubarray([1, 2, 3, 1, 2]) == 4
+    assert s.longestSubarray([2, 2, 2, 2, 2]) == 5
+
+
+def test_count_subarrays_with_majority_element_ii():
+    s = load("13-contests/3739-count-subarrays-with-majority-element-ii.py")
+    assert s.countMajoritySubarrays([1, 2, 2, 3], 2) == 5
+    assert s.countMajoritySubarrays([1, 1, 1, 1], 1) == 10
+    assert s.countMajoritySubarrays([1, 2, 3], 4) == 0
+
+
 def test_minimum_distance_between_three_equal_elements_i():
     s = load("13-contests/3740-minimum-distance-between-three-equal-elements-i.py")
     assert s.minimumDistance([1, 2, 1, 1, 3]) == 6
     assert s.minimumDistance([1, 1, 2, 3, 2, 1, 2]) == 8
     assert s.minimumDistance([1]) == -1
+
+
+def test_maximum_path_score_in_a_grid():
+    s = load("13-contests/3742-maximum-path-score-in-a-grid.py")
+    assert s.maxPathScore([[0, 1], [2, 0]], 1) == 2
+    assert s.maxPathScore([[0, 1], [1, 2]], 1) == -1
 
 
 def test_maximize_cyclic_partition_score():
@@ -2251,6 +2293,30 @@ def test_even_number_of_knight_moves():
     s = load("13-contests/3996-even-number-of-knight-moves.py")
     assert s.canReach([1, 1], [2, 2]) is True
     assert s.canReach([4, 5], [6, 6]) is False
+
+
+def test_count_dominant_nodes_in_a_binary_tree():
+    path = SOL / "13-contests/3997-count-dominant-nodes-in-a-binary-tree.py"
+    spec = importlib.util.spec_from_file_location("dominant_nodes", path)
+    mod = importlib.util.module_from_spec(spec)
+    assert spec.loader is not None
+    spec.loader.exec_module(mod)
+
+    def build(values):
+        nodes = [None if v is None else mod.TreeNode(v) for v in values]
+        kids = nodes[::-1]
+        root = kids.pop()
+        for node in nodes:
+            if node:
+                if kids:
+                    node.left = kids.pop()
+                if kids:
+                    node.right = kids.pop()
+        return root
+
+    s = mod.Solution()
+    assert s.countDominantNodes(build([5, 3, 8, 2, 4, 7, 1])) == 5
+    assert s.countDominantNodes(build([1, 2, 3, 1, 2])) == 4
 
 
 def test_transform_binary_string_using_subsequence_sort():

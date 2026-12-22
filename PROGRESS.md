@@ -37,6 +37,8 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-23 | 3420 | Count Non-Decreasing Subarrays After K Operations | Contests | Accepted | Python3; next-greater raise lifting; bilingual |
+| 2026-12-23 | 3425 | Longest Special Path | Contests | Accepted | Python3; unique-value path window; bilingual |
 | 2026-12-22 | 3426 | Manhattan Distances of All Arrangements of Pieces | Contests | Accepted | Python3; pair span combinations; bilingual |
 | 2026-12-22 | 3430 | Maximum and Minimum Sums of at Most Size K Subarrays | Contests | Accepted | Python3; mono stack window counts; bilingual |
 | 2026-12-22 | 3435 | Frequencies of Shortest Supersequences | Contests | Accepted | Python3; duplicate-letter precedence DAG; bilingual |
@@ -90,6 +92,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3590 | Kth Smallest Path XOR Sum | Contests | Accepted | Python3; subtree xor small-to-large; bilingual |
 | 2026-12-21 | 3591 | Check if Any Element Has Prime Frequency | Contests | Accepted | Python3; prime frequency scan; bilingual |
 | 2026-12-20 | 3594 | Minimum Time to Transport All Individuals | Contests | Accepted | Python3; boat mask stage Dijkstra; bilingual |
+| 2026-12-23 | 3602 | Hexadecimal and Hexatrigesimal Conversion | Contests | Accepted | Python3; base 16 and 36 concat; bilingual |
 | 2026-12-20 | 3605 | Minimum Stability Factor of Array | Contests | Accepted | Python3; gcd sparse binary search; bilingual |
 | 2026-12-21 | 3606 | Coupon Code Validator | Contests | Accepted | Python3; filter then category sort; bilingual |
 | 2026-12-20 | 3609 | Minimum Moves to Reach Target in Grid | Contests | Accepted | Python3; reverse larger coordinate; bilingual |
@@ -135,7 +138,10 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3726 | Remove Zeros in Decimal Representation | Contests | Accepted | Python3; drop zero digits; bilingual |
 | 2026-12-19 | 3729 | Count Distinct Subarrays Divisible by K in Sorted Array | Contests | Accepted | Python3; prefix mod + run dedup; bilingual |
 | 2026-12-20 | 3734 | Lexicographically Smallest Palindromic Permutation Greater Than Target | Contests | Accepted | Python3; palindrome prefix raise; bilingual |
+| 2026-12-23 | 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | Contests | Accepted | Python3; join runs across one replace; bilingual |
+| 2026-12-23 | 3739 | Count Subarrays With Majority Element II | Contests | Accepted | Python3; prefix balance Fenwick; bilingual |
 | 2026-12-19 | 3740 | Minimum Distance Between Three Equal Elements I | Contests | Accepted | Python3; consecutive equal span; bilingual |
+| 2026-12-23 | 3742 | Maximum Path Score in a Grid | Contests | Accepted | Python3; grid DP by path cost; bilingual |
 | 2026-12-19 | 3743 | Maximize Cyclic Partition Score | Contests | Accepted | Python3; cyclic range DP; bilingual |
 | 2026-12-19 | 3745 | Maximize Expression of Three Elements | Contests | Accepted | Python3; two max minus min; bilingual |
 | 2026-12-22 | 3747 | Count Distinct Integers After Removing Zeros | Contests | Accepted | Python3; zero-free count up to n; bilingual |
@@ -317,6 +323,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3994 | Minimum Adjacent Swaps to Partition Array | Contests | Accepted | Python3; class inversion count; bilingual |
 | 2026-12-20 | 3995 | Minimum Cost to Convert String III | Contests | Accepted | Python3; unused-range rule DP; bilingual |
 | 2026-12-20 | 3996 | Even Number of Knight Moves | Contests | Accepted | Python3; knight color parity; bilingual |
+| 2026-12-23 | 3997 | Count Dominant Nodes in a Binary Tree | Contests | Accepted | Python3; postorder subtree max; bilingual |
 | 2026-12-16 | 3998 | Transform Binary String Using Subsequence Sort | Contests | Accepted | Python3; ones window; bilingual |
 | 2026-12-18 | 3999 | Minimum Number of String Groups Through Transformations | Contests | Accepted | Python3; even/odd least rot; bilingual |
 | 2026-12-17 | 4000 | Largest Integer With Given Digit Sum | Contests | Accepted | Python3; greedy MSB digits; bilingual |
