@@ -349,6 +349,14 @@ def test_longest_special_path_ii():
     assert s.longestSpecialPath([[1, 0, 3], [0, 2, 4], [0, 3, 5]], [1, 1, 0, 2]) == [5, 2]
 
 
+def test_maximum_unique_subarray_sum_after_deletion():
+    s = load("13-contests/3487-maximum-unique-subarray-sum-after-deletion.py")
+    assert s.maxSum([1, 2, 3, 4, 5]) == 15
+    assert s.maxSum([1, 1, 0, 1, 1]) == 1
+    assert s.maxSum([1, 2, -1, -2, 1, 0, -1]) == 3
+    assert s.maxSum([-3, -1, -2]) == -1
+
+
 def test_count_beautiful_numbers():
     s = load("13-contests/3490-count-beautiful-numbers.py")
     assert s.beautifulNumbers(10, 20) == 2
@@ -1455,6 +1463,13 @@ def test_maximum_subarray_xor_with_bounded_range():
     assert s.maxXor([5, 4, 5, 6], 1) == 6
 
 
+def test_find_the_score_difference_in_a_game():
+    s = load("13-contests/3847-find-the-score-difference-in-a-game.py")
+    assert s.scoreDifference([1, 2, 3]) == 0
+    assert s.scoreDifference([2, 4, 2, 1, 2, 1]) == 4
+    assert s.scoreDifference([1]) == -1
+
+
 def test_check_digitorial_permutation():
     s = load("13-contests/3848-check-digitorial-permutation.py")
     assert s.isDigitorialPermutation(145) is True
@@ -2233,6 +2248,13 @@ def test_create_grid_with_exactly_k_paths_i():
     g2 = s.createGrid(3, 3, 4)
     assert count_paths(g2) == 4
     assert s.createGrid(1, 4, 2) == []
+
+
+def test_maximum_consistent_columns_in_a_grid():
+    s = load("13-contests/3989-maximum-consistent-columns-in-a-grid.py")
+    assert s.maxConsistentColumns([[-2, 0, 3]], 2) == 2
+    assert s.maxConsistentColumns([[1, -1, 1], [2, 2, 2]], 1) == 2
+    assert s.maxConsistentColumns([[-5, 5]], 9) == 1
 
 
 def test_rearrange_string_to_avoid_character_pair():
