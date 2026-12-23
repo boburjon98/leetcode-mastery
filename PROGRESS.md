@@ -38,6 +38,7 @@ Update after each LeetCode submit.
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
+| 2026-12-24 | 3343 | Count Number of Balanced Permutations | Contests | Accepted | Python3; even-index digit DP; bilingual |
 | 2026-12-23 | 3347 | Maximum Frequency of an Element After Performing Operations II | Contests | Accepted | Python3; reachable window frequency; bilingual |
 | 2026-12-24 | 3348 | Smallest Divisible Digit Product II | Contests | Accepted | Python3; raise digit and pack factors; bilingual |
 | 2026-12-23 | 3351 | Sum of Good Subsequences | Contests | Accepted | Python3; good subsequence sums by value; bilingual |

@@ -3718,3 +3718,10 @@ def test_longest_balanced_substring_ii():
     assert s.longestBalanced("abbac") == 4
     assert s.longestBalanced("aabcc") == 3
     assert s.longestBalanced("aba") == 2
+
+
+def test_count_number_of_balanced_permutations():
+    s = load("13-contests/3343-count-number-of-balanced-permutations.py")
+    assert s.countBalancedPermutations("123") == 2
+    assert s.countBalancedPermutations("112") == 1
+    assert s.countBalancedPermutations("12345") == 0
