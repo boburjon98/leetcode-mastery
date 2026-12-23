@@ -3646,3 +3646,61 @@ def test_minimize_the_maximum_adjacent_element_difference():
     assert s.minDifference([1, 2, -1, 10, 8]) == 4
     assert s.minDifference([-1, -1, -1]) == 0
     assert s.minDifference([-1, 10, -1, 8]) == 1
+
+
+def test_minimum_string_length_after_balanced_removals():
+    s = load("13-contests/3746-minimum-string-length-after-balanced-removals.py")
+    assert s.minLengthAfterRemovals("aabbab") == 0
+    assert s.minLengthAfterRemovals("aaaa") == 4
+    assert s.minLengthAfterRemovals("aaabb") == 1
+
+
+def test_count_k_reducible_numbers_less_than_n():
+    s = load("13-contests/3352-count-k-reducible-numbers-less-than-n.py")
+    assert s.countKReducibleNumbers("111", 1) == 3
+    assert s.countKReducibleNumbers("1000", 2) == 6
+    assert s.countKReducibleNumbers("1", 3) == 0
+
+
+def test_count_subarrays_with_majority_element_i():
+    s = load("13-contests/3737-count-subarrays-with-majority-element-i.py")
+    assert s.countMajoritySubarrays([1, 2, 2, 3], 2) == 5
+    assert s.countMajoritySubarrays([1, 1, 1, 1], 1) == 10
+    assert s.countMajoritySubarrays([1, 2, 3], 4) == 0
+
+
+def test_digit_frequency_score():
+    s = load("13-contests/3945-digit-frequency-score.py")
+    assert s.digitFrequencyScore(122) == 5
+    assert s.digitFrequencyScore(101) == 2
+
+
+def test_sum_of_good_subsequences():
+    s = load("13-contests/3351-sum-of-good-subsequences.py")
+    assert s.sumOfGoodSubsequences([1, 2, 1]) == 14
+    assert s.sumOfGoodSubsequences([3, 4, 5]) == 40
+
+
+def test_maximum_alternating_sum_of_squares():
+    s = load("13-contests/3727-maximum-alternating-sum-of-squares.py")
+    assert s.maxAlternatingSum([1, 2, 3]) == 12
+    assert s.maxAlternatingSum([1, -1, 2, -2, 3, -3]) == 16
+
+
+def test_concatenate_array_with_reverse():
+    s = load("13-contests/3925-concatenate-array-with-reverse.py")
+    assert s.concatWithReverse([1, 2, 3]) == [1, 2, 3, 3, 2, 1]
+    assert s.concatWithReverse([1]) == [1, 1]
+
+
+def test_maximum_frequency_of_an_element_after_performing_operations_ii():
+    s = load("13-contests/3347-maximum-frequency-of-an-element-after-performing-operations-ii.py")
+    assert s.maxFrequency([1, 4, 5], 1, 2) == 2
+    assert s.maxFrequency([5, 11, 20, 20], 5, 1) == 2
+
+
+def test_longest_balanced_substring_i():
+    s = load("13-contests/3713-longest-balanced-substring-i.py")
+    assert s.longestBalanced("abbac") == 4
+    assert s.longestBalanced("zzabccy") == 4
+    assert s.longestBalanced("aba") == 2
