@@ -3639,3 +3639,10 @@ def test_check_good_integer():
     s = load("13-contests/3959-check-good-integer.py")
     assert s.checkGoodInteger(1000) is False
     assert s.checkGoodInteger(19) is True
+
+
+def test_minimize_the_maximum_adjacent_element_difference():
+    s = load("13-contests/3357-minimize-the-maximum-adjacent-element-difference.py")
+    assert s.minDifference([1, 2, -1, 10, 8]) == 4
+    assert s.minDifference([-1, -1, -1]) == 0
+    assert s.minDifference([-1, 10, -1, 8]) == 1

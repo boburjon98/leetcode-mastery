@@ -38,6 +38,7 @@ Update after each LeetCode submit.
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
+| 2026-12-24 | 3357 | Minimize the Maximum Adjacent Element Difference | Contests | Accepted | Python3; binary search two replacements; bilingual |
 | 2026-12-23 | 3363 | Find the Maximum Number of Fruits Collected | Contests | Accepted | Python3; diagonal plus side DP; bilingual |
 | 2026-12-23 | 3367 | Maximize Sum of Weights after Edge Removals | Contests | Accepted | Python3; degree-limited tree DP; bilingual |
 | 2026-12-23 | 3373 | Maximize the Number of Target Nodes After Connecting Trees II | Contests | Accepted | Python3; bipartite even distance; bilingual |
