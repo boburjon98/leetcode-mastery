@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-23 | 3389 | Minimum Operations to Make Character Frequencies Equal | Contests | Accepted | Python3; frequency DP over alphabet; bilingual |
 | 2026-12-23 | 3395 | Subsequences with a Unique Middle Mode I | Contests | Accepted | Python3; middle frequency counts; bilingual |
 | 2026-12-23 | 3398 | Smallest Substring With Identical Characters I | Contests | Accepted | Python3; binary search identical run; bilingual |
 | 2026-12-23 | 3399 | Smallest Substring With Identical Characters II | Contests | Accepted | Python3; binary search identical run; bilingual |
@@ -144,6 +145,7 @@ Update after each LeetCode submit.
 | 2026-12-22 | 3712 | Sum of Elements With Frequency Divisible by K | Contests | Accepted | Python3; frequency divisible sum; bilingual |
 | 2026-12-19 | 3715 | Sum of Perfect Square Ancestors | Contests | Accepted | Python3; square-free kernel DFS; bilingual |
 | 2026-12-19 | 3718 | Smallest Missing Multiple of K | Contests | Accepted | Python3; missing multiple scan; bilingual |
+| 2026-12-23 | 3720 | Lexicographically Smallest Permutation Greater Than Target | Contests | Accepted | Python3; rightmost greater pivot; bilingual |
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
 | 2026-12-23 | 3722 | Lexicographically Smallest String After Reverse | Contests | Accepted | Python3; prefix and suffix reverses; bilingual |
 | 2026-12-23 | 3723 | Maximize Sum of Squares of Digits | Contests | Accepted | Python3; greedy largest digits; bilingual |

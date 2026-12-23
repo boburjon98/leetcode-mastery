@@ -182,6 +182,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_minimum_operations_to_make_character_frequencies_equal():
+    s = load("13-contests/3389-minimum-operations-to-make-character-frequencies-equal.py")
+    assert s.makeStringGood("acab") == 1
+    assert s.makeStringGood("wddw") == 0
+    assert s.makeStringGood("aaabc") == 2
+
+
 def test_subsequences_with_a_unique_middle_mode_i():
     s = load("13-contests/3395-subsequences-with-a-unique-middle-mode-i.py")
     assert s.subsequencesWithMiddleMode([1, 1, 1, 1, 1, 1]) == 6
@@ -968,6 +975,13 @@ def test_smallest_missing_multiple_of_k():
     s = load("13-contests/3718-smallest-missing-multiple-of-k.py")
     assert s.missingMultiple([8, 2, 3, 4, 6], 2) == 10
     assert s.missingMultiple([1, 4, 7, 10, 15], 5) == 5
+
+
+def test_lexicographically_smallest_permutation_greater_than_target():
+    s = load("13-contests/3720-lexicographically-smallest-permutation-greater-than-target.py")
+    assert s.lexGreaterPermutation("abc", "bba") == "bca"
+    assert s.lexGreaterPermutation("leet", "code") == "eelt"
+    assert s.lexGreaterPermutation("baba", "bbaa") == ""
 
 
 def test_longest_balanced_subarray_ii():
