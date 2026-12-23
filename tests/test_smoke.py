@@ -1615,6 +1615,17 @@ def test_house_robber_v():
     assert s.rob([10, 1, 3, 9], [1, 1, 1, 2]) == 22
 
 
+def test_palindromic_path_queries_in_a_tree():
+    s = load("13-contests/3841-palindromic-path-queries-in-a-tree.py")
+    assert s.palindromePath(3, [[0, 1], [1, 2]], "aac", ["query 0 2", "update 1 b", "query 0 2"]) == [True, False]
+    assert s.palindromePath(
+        4,
+        [[0, 1], [0, 2], [0, 3]],
+        "abca",
+        ["query 1 2", "update 0 b", "query 2 3", "update 3 a", "query 1 3"],
+    ) == [False, False, True]
+
+
 def test_toggle_light_bulbs():
     s = load("13-contests/3842-toggle-light-bulbs.py")
     assert s.toggleLightBulbs([10, 30, 20, 10]) == [20, 30]
@@ -3122,6 +3133,13 @@ def test_repeated_string_match_ii():
     assert s.repeatedStringMatch("ab", "abab", 2, 1) is True
     assert s.repeatedStringMatch("abc", "bc", 2, 3) is False
     assert s.repeatedStringMatch("abcd", "cdab", 2, 1) is True
+
+
+def test_find_mismatched_segments_between_two_strings():
+    s = load("13-contests/4106-find-mismatched-segments-between-two-strings.py")
+    assert s.findMismatchedSegments("earth", "empty") == [["ar", "mp"], ["h", "y"]]
+    assert s.findMismatchedSegments("action", "nation") == [["ac", "na"]]
+    assert s.findMismatchedSegments("hot", "hot") == []
 
 
 def test_count_valid_suffix_sorts_i():

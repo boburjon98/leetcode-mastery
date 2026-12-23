@@ -234,6 +234,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3836 | Maximum Score Using Exactly K Pairs | Contests | Accepted | Python3; pair DP prefixes; bilingual |
 | 2026-12-20 | 3839 | Number of Prefix Connected Groups | Contests | Accepted | Python3; prefix group counts; bilingual |
 | 2026-12-20 | 3840 | House Robber V | Contests | Accepted | Python3; color-aware robber DP; bilingual |
+| 2026-12-23 | 3841 | Palindromic Path Queries in a Tree | Contests | Accepted | Python3; path mask XOR Fenwick; bilingual |
 | 2026-12-19 | 3842 | Toggle Light Bulbs | Contests | Accepted | Python3; bulb toggle scan; bilingual |
 | 2026-12-22 | 3843 | First Element with Unique Frequency | Contests | Accepted | Python3; unique frequency scan; bilingual |
 | 2026-12-20 | 3844 | Longest Almost-Palindromic Substring | Contests | Accepted | Python3; expand then one deletion; bilingual |
@@ -443,6 +444,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 4103 | Remove Elements by Type and Color | Contests | Accepted | Python3; type-color run stack; bilingual |
 | 2026-12-19 | 4104 | Count Valid Substrings II | Contests | Accepted | Python3; earliest abc subsequence; bilingual |
 | 2026-12-16 | 4105 | Repeated String Match II | Contests | Accepted | Python3; periodic check; bilingual |
+| 2026-12-23 | 4106 | Find Mismatched Segments Between Two Strings | Contests | Accepted | Python3; maximal mismatch runs; bilingual |
 | 2026-12-16 | 4107 | Count Valid Suffix Sorts I | Contests | Accepted | Python3; LCP + descent; bilingual |
 | 2026-12-19 | 4108 | Minimum Cost to Make Red Nodes Connected | Contests | Accepted | Python3; tree DP red components; bilingual |
 | 2026-12-16 | 4109 | Count Valid Suffix Sorts II | Contests | Accepted | Python3; Z + window; bilingual |
