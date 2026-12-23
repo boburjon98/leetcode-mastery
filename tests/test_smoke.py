@@ -3503,3 +3503,139 @@ def test_sum_of_subarray_extremum_ratios_iv():
     assert s.extremumRatioSum([2, 5, 3]) == 8
     assert s.extremumRatioSum([2, 10]) == 7
     assert s.extremumRatioSum([1]) == 1
+
+
+def _count_right_down_paths(grid):
+    m, n = len(grid), len(grid[0])
+    if grid[0][0] != "." or grid[m - 1][n - 1] != ".":
+        return 0
+    ways = [[0] * n for _ in range(m)]
+    ways[0][0] = 1
+    for i in range(m):
+        for j in range(n):
+            if grid[i][j] != ".":
+                continue
+            if i:
+                ways[i][j] += ways[i - 1][j]
+            if j:
+                ways[i][j] += ways[i][j - 1]
+    return ways[m - 1][n - 1]
+
+
+def test_sum_of_primes_between_number_and_its_reverse():
+    s = load("13-contests/3918-sum-of-primes-between-number-and-its-reverse.py")
+    assert s.sumOfPrimesInRange(13) == 132
+    assert s.sumOfPrimesInRange(10) == 17
+    assert s.sumOfPrimesInRange(8) == 0
+
+
+def test_minimum_cost_to_divide_array_into_subarrays():
+    s = load("13-contests/3500-minimum-cost-to-divide-array-into-subarrays.py")
+    assert s.minimumCost([3, 1, 4], [4, 6, 6], 1) == 110
+    assert s.minimumCost([4, 8, 5, 1, 14, 2, 2, 12, 1], [7, 2, 8, 4, 2, 2, 1, 1, 2], 7) == 985
+
+
+def test_smallest_stable_index_ii():
+    s = load("13-contests/3904-smallest-stable-index-ii.py")
+    assert s.firstStableIndex([5, 0, 1, 4], 3) == 3
+    assert s.firstStableIndex([3, 2, 1], 1) == -1
+    assert s.firstStableIndex([0], 0) == 0
+
+
+def test_elevator_requests_i():
+    s = load("13-contests/4020-elevator-requests-i.py")
+    assert s.elevatorRequests(5, [2, 1, 4, 3]) == 7
+    assert s.elevatorRequests(3, [2, 0, 0]) == 4
+
+
+def test_maximum_area_rectangle_with_point_constraints_ii():
+    s = load("13-contests/3382-maximum-area-rectangle-with-point-constraints-ii.py")
+    assert s.maxRectangleArea([1, 1, 3, 3], [1, 3, 1, 3]) == 4
+    assert s.maxRectangleArea([1, 1, 3, 3, 2], [1, 3, 1, 3, 2]) == -1
+    assert s.maxRectangleArea([1, 1, 3, 3, 1, 3], [1, 3, 1, 3, 2, 2]) == 2
+
+
+def test_count_digit_appearances():
+    s = load("13-contests/3895-count-digit-appearances.py")
+    assert s.countDigitOccurrences([12, 54, 32, 22], 2) == 4
+    assert s.countDigitOccurrences([1, 34, 7], 9) == 0
+
+
+def test_count_connected_components_in_lcm_graph():
+    s = load("13-contests/3378-count-connected-components-in-lcm-graph.py")
+    assert s.countComponents([2, 4, 8, 3, 9], 5) == 4
+    assert s.countComponents([2, 4, 8, 3, 9, 12], 10) == 2
+
+
+def test_sum_of_gcd_of_formed_pairs():
+    s = load("13-contests/3867-sum-of-gcd-of-formed-pairs.py")
+    assert s.gcdSum([2, 6, 4]) == 2
+    assert s.gcdSum([3, 6, 2, 8]) == 5
+
+
+def test_maximize_the_number_of_target_nodes_after_connecting_trees_ii():
+    s = load(
+        "13-contests/3373-maximize-the-number-of-target-nodes-after-connecting-trees-ii.py"
+    )
+    assert s.maxTargetNodes(
+        [[0, 1], [0, 2], [2, 3], [2, 4]],
+        [[0, 1], [0, 2], [0, 3], [2, 7], [1, 4], [4, 5], [4, 6]],
+    ) == [8, 7, 7, 8, 8]
+    assert s.maxTargetNodes(
+        [[0, 1], [0, 2], [0, 3], [0, 4]],
+        [[0, 1], [1, 2], [2, 3]],
+    ) == [3, 6, 6, 6, 6]
+
+
+def test_minimum_cost_to_split_into_ones():
+    s = load("13-contests/3857-minimum-cost-to-split-into-ones.py")
+    assert s.minCost(3) == 3
+    assert s.minCost(4) == 6
+
+
+def test_create_grid_with_exactly_one_path():
+    s = load("13-contests/3963-create-grid-with-exactly-one-path.py")
+    assert _count_right_down_paths(s.createGrid(2, 3)) == 1
+    assert _count_right_down_paths(s.createGrid(3, 3)) == 1
+    assert _count_right_down_paths(s.createGrid(1, 4)) == 1
+    assert _count_right_down_paths(["..#", "#.."]) == 1
+    assert _count_right_down_paths(["..#", "#..", "##."]) == 1
+    assert _count_right_down_paths(["...."]) == 1
+
+
+def test_maximize_sum_of_weights_after_edge_removals():
+    s = load("13-contests/3367-maximize-sum-of-weights-after-edge-removals.py")
+    assert s.maximizeSumOfWeights([[0, 1, 4], [0, 2, 2], [2, 3, 12], [2, 4, 6]], 2) == 22
+    assert (
+        s.maximizeSumOfWeights(
+            [[0, 1, 5], [1, 2, 10], [0, 3, 15], [3, 4, 20], [3, 5, 5], [0, 6, 10]],
+            3,
+        )
+        == 65
+    )
+
+
+def test_maximum_substrings_with_distinct_start():
+    s = load("13-contests/3760-maximum-substrings-with-distinct-start.py")
+    assert s.maxDistinct("abab") == 2
+    assert s.maxDistinct("abcd") == 4
+    assert s.maxDistinct("aaaa") == 1
+
+
+def test_find_the_maximum_number_of_fruits_collected():
+    s = load("13-contests/3363-find-the-maximum-number-of-fruits-collected.py")
+    assert s.maxCollectedFruits([[1, 2, 3, 4], [5, 6, 8, 7], [9, 10, 11, 12], [13, 14, 15, 16]]) == 100
+    assert s.maxCollectedFruits([[1, 1], [1, 1]]) == 4
+
+
+def test_total_waviness_of_numbers_in_range_i():
+    s = load("13-contests/3751-total-waviness-of-numbers-in-range-i.py")
+    assert s.totalWaviness(120, 130) == 3
+    assert s.totalWaviness(198, 202) == 3
+    assert s.totalWaviness(4848, 4848) == 2
+
+
+def test_check_good_integer():
+    s = load("13-contests/3959-check-good-integer.py")
+    assert s.checkGoodInteger(1000) is False
+    assert s.checkGoodInteger(19) is True
