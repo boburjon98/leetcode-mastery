@@ -3704,3 +3704,17 @@ def test_longest_balanced_substring_i():
     assert s.longestBalanced("abbac") == 4
     assert s.longestBalanced("zzabccy") == 4
     assert s.longestBalanced("aba") == 2
+
+
+def test_smallest_divisible_digit_product_ii():
+    s = load("13-contests/3348-smallest-divisible-digit-product-ii.py")
+    assert s.smallestNumber("1234", 256) == "1488"
+    assert s.smallestNumber("12355", 50) == "12355"
+    assert s.smallestNumber("11111", 26) == "-1"
+
+
+def test_longest_balanced_substring_ii():
+    s = load("13-contests/3714-longest-balanced-substring-ii.py")
+    assert s.longestBalanced("abbac") == 4
+    assert s.longestBalanced("aabcc") == 3
+    assert s.longestBalanced("aba") == 2

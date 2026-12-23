@@ -39,6 +39,7 @@ Update after each LeetCode submit.
 
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
 | 2026-12-23 | 3347 | Maximum Frequency of an Element After Performing Operations II | Contests | Accepted | Python3; reachable window frequency; bilingual |
+| 2026-12-24 | 3348 | Smallest Divisible Digit Product II | Contests | Accepted | Python3; raise digit and pack factors; bilingual |
 | 2026-12-23 | 3351 | Sum of Good Subsequences | Contests | Accepted | Python3; good subsequence sums by value; bilingual |
 | 2026-12-23 | 3352 | Count K-Reducible Numbers Less Than N | Contests | Accepted | Python3; bit-count digit DP; bilingual |
 | 2026-12-24 | 3357 | Minimize the Maximum Adjacent Element Difference | Contests | Accepted | Python3; binary search two replacements; bilingual |
@@ -158,6 +159,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3710 | Maximum Partition Factor | Contests | Accepted | Python3; BS + bipartite; bilingual |
 | 2026-12-22 | 3712 | Sum of Elements With Frequency Divisible by K | Contests | Accepted | Python3; frequency divisible sum; bilingual |
 | 2026-12-23 | 3713 | Longest Balanced Substring I | Contests | Accepted | Python3; equal frequency substring scan; bilingual |
+| 2026-12-24 | 3714 | Longest Balanced Substring II | Contests | Accepted | Python3; balanced prefix keys; bilingual |
 | 2026-12-19 | 3715 | Sum of Perfect Square Ancestors | Contests | Accepted | Python3; square-free kernel DFS; bilingual |
 | 2026-12-19 | 3718 | Smallest Missing Multiple of K | Contests | Accepted | Python3; missing multiple scan; bilingual |
 | 2026-12-23 | 3719 | Longest Balanced Subarray I | Contests | Accepted | Python3; distinct parity scan; bilingual |
