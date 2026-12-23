@@ -145,6 +145,7 @@ Update after each LeetCode submit.
 | 2026-12-22 | 3712 | Sum of Elements With Frequency Divisible by K | Contests | Accepted | Python3; frequency divisible sum; bilingual |
 | 2026-12-19 | 3715 | Sum of Perfect Square Ancestors | Contests | Accepted | Python3; square-free kernel DFS; bilingual |
 | 2026-12-19 | 3718 | Smallest Missing Multiple of K | Contests | Accepted | Python3; missing multiple scan; bilingual |
+| 2026-12-23 | 3719 | Longest Balanced Subarray I | Contests | Accepted | Python3; distinct parity scan; bilingual |
 | 2026-12-23 | 3720 | Lexicographically Smallest Permutation Greater Than Target | Contests | Accepted | Python3; rightmost greater pivot; bilingual |
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
 | 2026-12-23 | 3722 | Lexicographically Smallest String After Reverse | Contests | Accepted | Python3; prefix and suffix reverses; bilingual |
@@ -213,6 +214,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3809 | Best Reachable Tower | Contests | Accepted | Python3; quality then lex coordinates; bilingual |
 | 2026-12-20 | 3810 | Minimum Operations to Reach Target Array | Contests | Accepted | Python3; distinct mismatched values; bilingual |
 | 2026-12-20 | 3811 | Number of Alternating XOR Partitions | Contests | Accepted | Python3; prefix xor alternating ways; bilingual |
+| 2026-12-23 | 3812 | Minimum Edge Toggles on a Tree | Contests | Accepted | Python3; postorder parent-edge flips; bilingual |
 | 2026-12-18 | 3813 | Vowel-Consonant Score | Contests | Accepted | Python3; vowel/cons counts; bilingual |
 | 2026-12-20 | 3814 | Maximum Capacity Within Budget | Contests | Accepted | Python3; cost prefix best pair; bilingual |
 | 2026-12-18 | 3816 | Lexicographically Smallest String After Deleting Duplicate Characters | Contests | Accepted | Python3; greedy keep letters; bilingual |
@@ -340,6 +342,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3983 | Subsequence After One Replacement | Contests | Accepted | Python3; L/R match gap; bilingual |
 | 2026-12-17 | 3984 | Divisible Game | Contests | Accepted | Python3; k-Kadane ±nums; bilingual |
 | 2026-12-16 | 3985 | Palindromic Subarray Sum | Contests | Accepted | Python3; Manacher + prefix; bilingual |
+| 2026-12-23 | 3986 | Number of Elapsed Seconds Between Two Times | Contests | Accepted | Python3; seconds since midnight; bilingual |
 | 2026-12-16 | 3987 | Minimum Total Cost to Process All Elements | Contests | Accepted | Python3; top-up triangle; bilingual |
 | 2026-12-16 | 3988 | Create Grid With Exactly K Paths I | Contests | Accepted | Python3; construct k≤4; bilingual |
 | 2026-12-23 | 3989 | Maximum Consistent Columns in a Grid | Contests | Accepted | Python3; compatible column chain; bilingual |

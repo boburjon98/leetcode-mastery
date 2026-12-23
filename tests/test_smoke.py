@@ -984,6 +984,13 @@ def test_lexicographically_smallest_permutation_greater_than_target():
     assert s.lexGreaterPermutation("baba", "bbaa") == ""
 
 
+def test_longest_balanced_subarray_i():
+    s = load("13-contests/3719-longest-balanced-subarray-i.py")
+    assert s.longestBalanced([2, 5, 4, 3]) == 4
+    assert s.longestBalanced([3, 2, 2, 5, 4]) == 5
+    assert s.longestBalanced([1, 2, 3, 2]) == 3
+
+
 def test_longest_balanced_subarray_ii():
     s = load("13-contests/3721-longest-balanced-subarray-ii.py")
     assert s.longestBalanced([2, 5, 4, 3]) == 4
@@ -1462,6 +1469,13 @@ def test_number_of_alternating_xor_partitions():
     assert s.alternatingXOR([2, 3, 1, 4], 1, 5) == 1
     assert s.alternatingXOR([1, 0, 0], 1, 0) == 3
     assert s.alternatingXOR([7], 1, 7) == 0
+
+
+def test_minimum_edge_toggles_on_a_tree():
+    s = load("13-contests/3812-minimum-edge-toggles-on-a-tree.py")
+    assert s.minimumFlips(3, [[0, 1], [1, 2]], "010", "100") == [0]
+    assert s.minimumFlips(7, [[0, 1], [1, 2], [2, 3], [3, 4], [3, 5], [1, 6]], "0011000", "0010001") == [1, 2, 5]
+    assert s.minimumFlips(2, [[0, 1]], "00", "01") == [-1]
 
 
 def test_vowel_consonant_score():
@@ -2304,6 +2318,12 @@ def test_palindromic_subarray_sum():
     assert s.getSum([7, 1, 2, 1, 7, 3, 4, 3, 4]) == 18
     assert s.getSum([1, 2, 3, 4, 5]) == 5
     assert s.getSum([1000]) == 1000
+
+
+def test_number_of_elapsed_seconds_between_two_times():
+    s = load("13-contests/3986-number-of-elapsed-seconds-between-two-times.py")
+    assert s.secondsBetweenTimes("01:00:00", "01:00:25") == 25
+    assert s.secondsBetweenTimes("12:34:56", "13:00:00") == 1504
 
 
 def test_minimum_total_cost_to_process_all_elements():
