@@ -519,6 +519,13 @@ def test_count_numbers_with_non_decreasing_digits():
     assert s.countNumbers("2", "7", 2) == 2
 
 
+def test_find_x_value_of_array_ii():
+    s = load("13-contests/3525-find-x-value-of-array-ii.py")
+    assert s.resultArray([1, 2, 3, 4, 5], 3, [[2, 2, 0, 2], [3, 3, 3, 0], [0, 1, 0, 1]]) == [2, 2, 2]
+    assert s.resultArray([1, 2, 4, 8, 16, 32], 4, [[0, 2, 0, 2], [0, 2, 0, 1]]) == [1, 0]
+    assert s.resultArray([1, 1, 2, 1, 1], 2, [[2, 1, 0, 1]]) == [5]
+
+
 def test_maximum_profit_from_valid_topological_order_in_dag():
     s = load("13-contests/3530-maximum-profit-from-valid-topological-order-in-dag.py")
     assert s.maxProfit(2, [[0, 1]], [2, 3]) == 8

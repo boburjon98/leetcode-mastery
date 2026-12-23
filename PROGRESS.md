@@ -81,6 +81,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3515 | Shortest Path in a Weighted Tree | Contests | Accepted | Python3; euler tour fenwick; bilingual |
 | 2026-12-21 | 3518 | Smallest Palindromic Rearrangement II | Contests | Accepted | Python3; k-th palindrome half; bilingual |
 | 2026-12-21 | 3519 | Count Numbers with Non-Decreasing Digits | Contests | Accepted | Python3; base digit walk; bilingual |
+| 2026-12-23 | 3525 | Find X Value of Array II | Contests | Accepted | Python3; segment tree prefix remainders; bilingual |
 | 2026-12-21 | 3530 | Maximum Profit from Valid Topological Order in DAG | Contests | Accepted | Python3; free-node merge or mask DP; bilingual |
 | 2026-12-21 | 3533 | Concatenated Divisibility | Contests | Accepted | Python3; suffix mask divisibility DP; bilingual |
 | 2026-12-21 | 3534 | Path Existence Queries in a Graph II | Contests | Accepted | Python3; sorted jump binary lifting; bilingual |
