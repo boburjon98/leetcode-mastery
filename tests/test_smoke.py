@@ -3124,6 +3124,13 @@ def test_min_interval_selection_cover_targets():
     assert s.minSelection([[5, 5]], [[5, 5]]) == 1
 
 
+def test_difference_between_peaks_and_valleys():
+    s = load("13-contests/4088-difference-between-peaks-and-valleys.py")
+    assert s.peakValleyDifference([1, 5, 2, 4, 1, 3, 0]) == 9
+    assert s.peakValleyDifference([-5, -6, -1, -2, 5, 3, 2]) == 12
+    assert s.peakValleyDifference([6, 5, 2, 5, 5, 3, 6]) == -5
+
+
 def test_count_subarrays_with_loose_bounds():
     s = load("13-contests/4089-count-subarrays-with-loose-bounds.py")
     assert s.countSubarrays([1, 4, 7, 3], 1, 5) == 4

@@ -434,6 +434,7 @@ Update after each LeetCode submit.
 | 2026-12-22 | 4084 | Last Visited Cell in a Directional Grid | Contests | Accepted | Python3; directional walk until stop; bilingual |
 | 2026-12-17 | 4085 | Find Root of a Colored Tree | Contests | Accepted | Python3; color-cycle orient; bilingual |
 | 2026-12-16 | 4086 | Minimum Interval Selection to Cover Target Intervals | Contests | Accepted | Python3; greedy cover; bilingual |
+| 2026-12-23 | 4088 | Difference Between Peaks and Valleys | Contests | Accepted | Python3; peak minus valley sums; bilingual |
 | 2026-12-18 | 4089 | Count Subarrays With Loose Bounds | Contests | Accepted | Python3; in-range run lengths; bilingual |
 | 2026-12-17 | 4090 | Count Magical Substring Pairs I | Contests | Accepted | Python3; distinct split freqs; bilingual |
 | 2026-12-17 | 4091 | Count Magical Substring Pairs II | Contests | Accepted | Python3; distinct split freqs; bilingual |
