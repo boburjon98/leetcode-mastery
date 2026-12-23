@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-23 | 3398 | Smallest Substring With Identical Characters I | Contests | Accepted | Python3; binary search identical run; bilingual |
 | 2026-12-23 | 3399 | Smallest Substring With Identical Characters II | Contests | Accepted | Python3; binary search identical run; bilingual |
 | 2026-12-23 | 3405 | Count the Number of Arrays with K Matching Adjacent Elements | Contests | Accepted | Python3; match positions times runs; bilingual |
 | 2026-12-23 | 3410 | Maximize Subarray Sum After Removing All Occurrences of One Element | Contests | Accepted | Python3; segment tree Kadane gaps; bilingual |
@@ -57,6 +58,7 @@ Update after each LeetCode submit.
 | 2026-12-22 | 3463 | Check If Digits Are Equal in String After Operations II | Contests | Accepted | Python3; Lucas CRT digit survivors; bilingual |
 | 2026-12-22 | 3464 | Maximize the Distance Between Points on a Square | Contests | Accepted | Python3; perimeter binary search; bilingual |
 | 2026-12-21 | 3470 | Permutations IV | Contests | Accepted | Python3; lex alternating parity ways; bilingual |
+| 2026-12-23 | 3471 | Find the Largest Almost Missing Integer | Contests | Accepted | Python3; window value counts; bilingual |
 | 2026-12-22 | 3474 | Lexicographically Smallest Generated String | Contests | Accepted | Python3; force T greedy F windows; bilingual |
 | 2026-12-23 | 3477 | Fruits Into Baskets II | Contests | Accepted | Python3; leftmost fitting basket; bilingual |
 | 2026-12-21 | 3480 | Maximize Subarrays After Removing One Conflicting Pair | Contests | Accepted | Python3; best-left removal gain; bilingual |
@@ -142,6 +144,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3715 | Sum of Perfect Square Ancestors | Contests | Accepted | Python3; square-free kernel DFS; bilingual |
 | 2026-12-19 | 3718 | Smallest Missing Multiple of K | Contests | Accepted | Python3; missing multiple scan; bilingual |
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
+| 2026-12-23 | 3724 | Minimum Operations to Transform Array | Contests | Accepted | Python3; prefix match then best append; bilingual |
 | 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
 | 2026-12-20 | 3726 | Remove Zeros in Decimal Representation | Contests | Accepted | Python3; drop zero digits; bilingual |
 | 2026-12-23 | 3728 | Stable Subarrays With Equal Boundary and Interior Sum | Contests | Accepted | Python3; prefix delayed left ends; bilingual |

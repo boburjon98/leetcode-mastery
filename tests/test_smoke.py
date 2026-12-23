@@ -182,6 +182,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_smallest_substring_with_identical_characters_i():
+    s = load("13-contests/3398-smallest-substring-with-identical-characters-i.py")
+    assert s.minLength("000001", 1) == 2
+    assert s.minLength("0000", 2) == 1
+    assert s.minLength("0101", 0) == 1
+
+
 def test_smallest_substring_with_identical_characters_ii():
     s = load("13-contests/3399-smallest-substring-with-identical-characters-ii.py")
     assert s.minLength("000001", 1) == 2
@@ -344,6 +351,13 @@ def test_permutations_iv():
     assert s.permute(4, 6) == [3, 4, 1, 2]
     assert s.permute(3, 2) == [3, 2, 1]
     assert s.permute(2, 3) == []
+
+
+def test_find_the_largest_almost_missing_integer():
+    s = load("13-contests/3471-find-the-largest-almost-missing-integer.py")
+    assert s.largestInteger([3, 9, 2, 1, 7], 3) == 7
+    assert s.largestInteger([3, 9, 7, 2, 1, 7], 4) == 3
+    assert s.largestInteger([0, 0], 1) == -1
 
 
 def test_lexicographically_smallest_generated_string():
@@ -954,6 +968,13 @@ def test_longest_balanced_subarray_ii():
     assert s.longestBalanced([2, 5, 4, 3]) == 4
     assert s.longestBalanced([3, 2, 2, 5, 4]) == 5
     assert s.longestBalanced([1, 2, 3, 2]) == 3
+
+
+def test_minimum_operations_to_transform_array():
+    s = load("13-contests/3724-minimum-operations-to-transform-array.py")
+    assert s.minOperations([2, 8], [1, 7, 3]) == 4
+    assert s.minOperations([1, 3, 6], [2, 4, 5, 3]) == 4
+    assert s.minOperations([2], [3, 4]) == 3
 
 
 def test_count_ways_to_choose_coprime_integers_from_rows():
