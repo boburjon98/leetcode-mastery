@@ -937,6 +937,12 @@ def test_number_of_zigzag_arrays_i():
     assert s.zigZagArrays(3, 1, 3) == 10
 
 
+def test_number_of_zigzag_arrays_ii():
+    s = load("13-contests/3700-number-of-zigzag-arrays-ii.py")
+    assert s.zigZagArrays(3, 4, 5) == 2
+    assert s.zigZagArrays(3, 1, 3) == 10
+
+
 def test_count_no_zero_pairs_that_sum_to_n():
     s = load("13-contests/3704-count-no-zero-pairs-that-sum-to-n.py")
     assert s.countNoZeroPairs(2) == 1
@@ -2225,6 +2231,12 @@ def test_sum_of_compatible_numbers_in_range_i():
     assert s.sumOfGoodIntegers(5, 1) == 0
 
 
+def test_valid_binary_strings_with_cost_limit():
+    s = load("13-contests/3955-valid-binary-strings-with-cost-limit.py")
+    assert sorted(s.generateValidStrings(3, 1)) == ["000", "010", "100"]
+    assert sorted(s.generateValidStrings(1, 0)) == ["0", "1"]
+
+
 def test_maximum_total_value():
     s = load("13-contests/3971-maximum-total-value.py")
     assert s.maxTotalValue([6, 5, 4], [2, 1, 1], 4) == 19
@@ -3431,6 +3443,13 @@ def test_smallest_balanced_split_queries():
     assert s.balancedSplits("abcba", ["ac", "aa", "bb", "yz"]) == [-1, 0, 1, 0]
     assert s.balancedSplits("aabbc", ["ac", "ab", "cc", "dz"]) == [2, 1, -1, 0]
     assert s.balancedSplits("ab", ["ab", "aa", "yz"]) == [0, -1, 0]
+
+
+def test_total_character_score():
+    s = load("13-contests/4148-total-character-score.py")
+    assert s.calculateScore("aabbc", "abc", [2, 1, 3]) == 4
+    assert s.calculateScore("aba", "abc", [1, 2, 5]) == 2
+    assert s.calculateScore("leetcode", "etc", [2, 1, 2]) == 4
 
 
 def test_sum_of_subarray_extremum_ratios_iii():

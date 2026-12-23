@@ -139,6 +139,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3695 | Maximize Alternating Sum Using Swaps | Contests | Accepted | Python3; union even-slot placement; bilingual |
 | 2026-12-19 | 3697 | Compute Decimal Representation | Contests | Accepted | Python3; nonzero place parts; bilingual |
 | 2026-12-19 | 3699 | Number of ZigZag Arrays I | Contests | Accepted | Python3; zigzag prefix DP; bilingual |
+| 2026-12-23 | 3700 | Number of ZigZag Arrays II | Contests | Accepted | Python3; zigzag matrix exponentiation; bilingual |
 | 2026-12-19 | 3704 | Count No-Zero Pairs That Sum to N | Contests | Accepted | Python3; digit DP carry ends; bilingual |
 | 2026-12-19 | 3707 | Equal Score Substrings | Contests | Accepted | Python3; prefix half score; bilingual |
 | 2026-12-19 | 3710 | Maximum Partition Factor | Contests | Accepted | Python3; BS + bipartite; bilingual |
@@ -319,6 +320,7 @@ Update after each LeetCode submit.
 | 2026-12-17 | 3952 | Maximum Total Value of Covered Indices | Contests | Accepted | Python3; token stay/move DP; bilingual |
 | 2026-12-16 | 3953 | Maximum Score with Co-Prime Element | Contests | Accepted | Python3; Möbius sieve; bilingual |
 | 2026-12-17 | 3954 | Sum of Compatible Numbers in Range I | Contests | Accepted | Python3; AND enum; bilingual |
+| 2026-12-23 | 3955 | Valid Binary Strings With Cost Limit | Contests | Accepted | Python3; binary cost backtracking; bilingual |
 | 2026-12-16 | 3956 | Maximum Sum of M Non-Overlapping Subarrays I | Contests | Accepted | Python3; DP + deque; bilingual |
 | 2026-12-16 | 3957 | Maximum Sum of M Non-Overlapping Subarrays II | Contests | Accepted | Python3; WQS + deque; bilingual |
 | 2026-12-17 | 3960 | Frequency Balance Subarray | Contests | Accepted | Python3; freq-of-freq enum; bilingual |
@@ -476,6 +478,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 4140 | Count Pairs With Equal Digit Sum and Index Gap | Contests | Accepted | WC532 Virtual |
 | 2026-12-16 | 4141 | Longest Subsequence With Prime Differences II | Contests | Accepted | WC532 Virtual |
 | 2026-12-16 | 4142 | Smallest Balanced Split Queries | Contests | Accepted | WC532 Virtual |
+| 2026-12-23 | 4148 | Total Character Score | Contests | Accepted | Python3; limited character counts; bilingual |
 | 2026-12-20 | 4149 | Sum of Subarray Extremum Ratios III | Contests | Accepted | Python3; equal-run subarray count; bilingual |
 | 2026-12-20 | 4150 | Count Good Arrays | Contests | Accepted | Python3; adjacent value DP; bilingual |
 | 2026-12-20 | 4151 | Sum of Subarray Extremum Ratios IV | Contests | Accepted | Python3; min spans + Fenwick; bilingual |
