@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
 | 2026-12-23 | 3389 | Minimum Operations to Make Character Frequencies Equal | Contests | Accepted | Python3; frequency DP over alphabet; bilingual |
 | 2026-12-23 | 3395 | Subsequences with a Unique Middle Mode I | Contests | Accepted | Python3; middle frequency counts; bilingual |
 | 2026-12-23 | 3398 | Smallest Substring With Identical Characters I | Contests | Accepted | Python3; binary search identical run; bilingual |

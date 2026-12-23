@@ -182,6 +182,12 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_total_appeal_of_a_string():
+    s = load("13-contests/2262-total-appeal-of-a-string.py")
+    assert s.appealSum("abbca") == 28
+    assert s.appealSum("code") == 20
+
+
 def test_minimum_operations_to_make_character_frequencies_equal():
     s = load("13-contests/3389-minimum-operations-to-make-character-frequencies-equal.py")
     assert s.makeStringGood("acab") == 1
