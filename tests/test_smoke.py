@@ -604,6 +604,12 @@ def test_minimum_weighted_subgraph_with_the_required_paths_ii():
     assert s.minimumWeight([[1, 0, 8], [0, 2, 7]], [[0, 1, 2]]) == [15]
 
 
+def test_number_of_ways_to_assign_edge_weights_ii():
+    s = load("13-contests/3559-number-of-ways-to-assign-edge-weights-ii.py")
+    assert s.assignEdgeWeights([[1, 2]], [[1, 1], [1, 2]]) == [0, 1]
+    assert s.assignEdgeWeights([[1, 2], [1, 3], [3, 4], [3, 5]], [[1, 4], [3, 4], [2, 5]]) == [2, 1, 4]
+
+
 def test_find_minimum_log_transportation_cost():
     s = load("13-contests/3560-find-minimum-log-transportation-cost.py")
     assert s.minCuttingCost(6, 5, 5) == 5
@@ -2189,6 +2195,12 @@ def test_limit_occurrences_in_sorted_array():
     s = load("13-contests/3940-limit-occurrences-in-sorted-array.py")
     assert s.limitOccurrences([1, 1, 1, 2, 2, 3], 2) == [1, 1, 2, 2, 3]
     assert s.limitOccurrences([1, 2, 3], 1) == [1, 2, 3]
+
+
+def test_password_strength():
+    s = load("13-contests/3941-password-strength.py")
+    assert s.passwordStrength("aA1!") == 11
+    assert s.passwordStrength("bbB11#") == 11
 
 
 def test_minimum_operations_to_sort_a_permutation():

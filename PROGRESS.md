@@ -92,6 +92,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3547 | Maximum Sum of Edge Values in a Graph | Contests | Accepted | Python3; path cycle value order; bilingual |
 | 2026-12-20 | 3548 | Equal Sum Grid Partition II | Contests | Accepted | Python3; cut plus one discount; bilingual |
 | 2026-12-20 | 3553 | Minimum Weighted Subgraph With the Required Paths II | Contests | Accepted | Python3; LCA Steiner weight; bilingual |
+| 2026-12-23 | 3559 | Number of Ways to Assign Edge Weights II | Contests | Accepted | Python3; LCA path odd weights; bilingual |
 | 2026-12-21 | 3560 | Find Minimum Log Transportation Cost | Contests | Accepted | Python3; cut oversized log at k; bilingual |
 | 2026-12-20 | 3562 | Maximum Profit from Trading Stocks with Discounts | Contests | Accepted | Python3; tree knapsack discount; bilingual |
 | 2026-12-20 | 3563 | Lexicographically Smallest String After Adjacent Removals | Contests | Accepted | Python3; removable span DP; bilingual |
@@ -311,6 +312,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3938 | Maximum Path Intersection Sum in a Grid | Contests | Accepted | Python3; row/col max subarray; bilingual |
 | 2026-12-19 | 3939 | Count Non Adjacent Subsets in a Rooted Tree | Contests | Accepted | Python3; tree residue DP; bilingual |
 | 2026-12-19 | 3940 | Limit Occurrences in Sorted Array | Contests | Accepted | Python3; sorted run cap; bilingual |
+| 2026-12-23 | 3941 | Password Strength | Contests | Accepted | Python3; distinct character score; bilingual |
 | 2026-12-18 | 3942 | Minimum Operations to Sort a Permutation | Contests | Accepted | Python3; rotate/reverse check; bilingual |
 | 2026-12-16 | 3943 | Number of Pairs After Increment | Contests | Accepted | Python3; sqrt decomp; bilingual |
 | 2026-12-19 | 3946 | Maximum Number of Items From Sale I | Contests | Accepted | Python3; first-copy knapsack; bilingual |
