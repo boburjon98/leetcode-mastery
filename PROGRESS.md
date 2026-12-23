@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-23 | 3395 | Subsequences with a Unique Middle Mode I | Contests | Accepted | Python3; middle frequency counts; bilingual |
 | 2026-12-23 | 3398 | Smallest Substring With Identical Characters I | Contests | Accepted | Python3; binary search identical run; bilingual |
 | 2026-12-23 | 3399 | Smallest Substring With Identical Characters II | Contests | Accepted | Python3; binary search identical run; bilingual |
 | 2026-12-23 | 3405 | Count the Number of Arrays with K Matching Adjacent Elements | Contests | Accepted | Python3; match positions times runs; bilingual |
@@ -144,6 +145,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3715 | Sum of Perfect Square Ancestors | Contests | Accepted | Python3; square-free kernel DFS; bilingual |
 | 2026-12-19 | 3718 | Smallest Missing Multiple of K | Contests | Accepted | Python3; missing multiple scan; bilingual |
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
+| 2026-12-23 | 3723 | Maximize Sum of Squares of Digits | Contests | Accepted | Python3; greedy largest digits; bilingual |
 | 2026-12-23 | 3724 | Minimum Operations to Transform Array | Contests | Accepted | Python3; prefix match then best append; bilingual |
 | 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
 | 2026-12-20 | 3726 | Remove Zeros in Decimal Representation | Contests | Accepted | Python3; drop zero digits; bilingual |

@@ -182,6 +182,13 @@ def test_maximum_total_value_of_covered_indices():
     assert s.maxTotal([9, 3, 5], "011") == 14
 
 
+def test_subsequences_with_a_unique_middle_mode_i():
+    s = load("13-contests/3395-subsequences-with-a-unique-middle-mode-i.py")
+    assert s.subsequencesWithMiddleMode([1, 1, 1, 1, 1, 1]) == 6
+    assert s.subsequencesWithMiddleMode([1, 2, 2, 3, 3, 4]) == 4
+    assert s.subsequencesWithMiddleMode([0, 1, 2, 3, 4, 5, 6, 7, 8]) == 0
+
+
 def test_smallest_substring_with_identical_characters_i():
     s = load("13-contests/3398-smallest-substring-with-identical-characters-i.py")
     assert s.minLength("000001", 1) == 2
@@ -968,6 +975,13 @@ def test_longest_balanced_subarray_ii():
     assert s.longestBalanced([2, 5, 4, 3]) == 4
     assert s.longestBalanced([3, 2, 2, 5, 4]) == 5
     assert s.longestBalanced([1, 2, 3, 2]) == 3
+
+
+def test_maximize_sum_of_squares_of_digits():
+    s = load("13-contests/3723-maximize-sum-of-squares-of-digits.py")
+    assert s.maxSumOfSquares(2, 3) == "30"
+    assert s.maxSumOfSquares(2, 17) == "98"
+    assert s.maxSumOfSquares(1, 10) == ""
 
 
 def test_minimum_operations_to_transform_array():
