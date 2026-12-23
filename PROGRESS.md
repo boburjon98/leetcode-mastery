@@ -145,6 +145,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3715 | Sum of Perfect Square Ancestors | Contests | Accepted | Python3; square-free kernel DFS; bilingual |
 | 2026-12-19 | 3718 | Smallest Missing Multiple of K | Contests | Accepted | Python3; missing multiple scan; bilingual |
 | 2026-12-19 | 3721 | Longest Balanced Subarray II | Contests | Accepted | Python3; lazy segtree balances; bilingual |
+| 2026-12-23 | 3722 | Lexicographically Smallest String After Reverse | Contests | Accepted | Python3; prefix and suffix reverses; bilingual |
 | 2026-12-23 | 3723 | Maximize Sum of Squares of Digits | Contests | Accepted | Python3; greedy largest digits; bilingual |
 | 2026-12-23 | 3724 | Minimum Operations to Transform Array | Contests | Accepted | Python3; prefix match then best append; bilingual |
 | 2026-12-19 | 3725 | Count Ways to Choose Coprime Integers from Rows | Contests | Accepted | Python3; running gcd DP; bilingual |
@@ -180,6 +181,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3769 | Sort Integers by Binary Reflection | Contests | Accepted | Python3; reversed binary key; bilingual |
 | 2026-12-22 | 3770 | Largest Prime from Consecutive Prime Sum | Contests | Accepted | Python3; sieve consecutive prime sums; bilingual |
 | 2026-12-21 | 3771 | Total Score of Dungeon Runs | Contests | Accepted | Python3; prefix HP bisect starts; bilingual |
+| 2026-12-23 | 3772 | Maximum Subgraph Score in a Tree | Contests | Accepted | Python3; subtree score reroot; bilingual |
 | 2026-12-20 | 3774 | Absolute Difference Between Maximum and Minimum K Elements | Contests | Accepted | Python3; sorted k-sum difference; bilingual |
 | 2026-12-21 | 3775 | Reverse Words With Same Vowel Count | Contests | Accepted | Python3; reverse matching vowel words; bilingual |
 | 2026-12-21 | 3776 | Minimum Moves to Balance Circular Array | Contests | Accepted | Python3; closest surplus deficit; bilingual |
@@ -281,6 +283,7 @@ Update after each LeetCode submit.
 | 2026-12-16 | 3911 | K-th Smallest Remaining Even Integer in Subarray Queries | Contests | Accepted | Python3; even rank BS; bilingual |
 | 2026-12-18 | 3914 | Minimum Operations to Make Array Non Decreasing | Contests | Accepted | Python3; sum adjacent drops; bilingual |
 | 2026-12-17 | 3915 | Maximum Sum of Alternating Subsequence With Distance ≥ K | Contests | Accepted | Python3; peak/valley segtree; bilingual |
+| 2026-12-23 | 3917 | Count Indices With Opposite Parity | Contests | Accepted | Python3; suffix opposite parity; bilingual |
 | 2026-12-19 | 3919 | Minimum Cost to Move Between Indices | Contests | Accepted | Python3; closest prefix walk; bilingual |
 | 2026-12-16 | 3912 | Valid Elements in an Array | Contests | Accepted | Python3; prefix/suffix max; bilingual |
 | 2026-12-20 | 3913 | Sort Vowels by Frequency | Contests | Accepted | Python3; vowel freq refill; bilingual |

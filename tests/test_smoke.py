@@ -977,6 +977,13 @@ def test_longest_balanced_subarray_ii():
     assert s.longestBalanced([1, 2, 3, 2]) == 3
 
 
+def test_lexicographically_smallest_string_after_reverse():
+    s = load("13-contests/3722-lexicographically-smallest-string-after-reverse.py")
+    assert s.lexSmallest("dcab") == "acdb"
+    assert s.lexSmallest("abba") == "aabb"
+    assert s.lexSmallest("zxy") == "xzy"
+
+
 def test_maximize_sum_of_squares_of_digits():
     s = load("13-contests/3723-maximize-sum-of-squares-of-digits.py")
     assert s.maxSumOfSquares(2, 3) == "30"
@@ -1218,6 +1225,19 @@ def test_total_score_of_dungeon_runs():
     s = load("13-contests/3771-total-score-of-dungeon-runs.py")
     assert s.totalScore(11, [3, 6, 7], [4, 2, 5]) == 3
     assert s.totalScore(2, [10000, 1], [1, 1]) == 1
+
+
+def test_maximum_subgraph_score_in_a_tree():
+    s = load("13-contests/3772-maximum-subgraph-score-in-a-tree.py")
+    assert s.maxSubgraphScore(3, [[0, 1], [1, 2]], [1, 0, 1]) == [1, 1, 1]
+    assert s.maxSubgraphScore(5, [[1, 0], [1, 2], [1, 3], [3, 4]], [0, 1, 0, 1, 1]) == [
+        2,
+        3,
+        2,
+        3,
+        3,
+    ]
+    assert s.maxSubgraphScore(2, [[0, 1]], [0, 0]) == [-1, -1]
 
 
 def test_absolute_difference_between_maximum_and_minimum_k_elements():
@@ -1965,6 +1985,12 @@ def test_minimum_flips_to_make_binary_string_coherent():
     assert s.minFlips("1010") == 1
     assert s.minFlips("0110") == 1
     assert s.minFlips("1000") == 0
+
+
+def test_count_indices_with_opposite_parity():
+    s = load("13-contests/3917-count-indices-with-opposite-parity.py")
+    assert s.countOppositeParity([1, 2, 3, 4]) == [2, 1, 1, 0]
+    assert s.countOppositeParity([1]) == [0]
 
 
 def test_minimum_cost_to_move_between_indices():
