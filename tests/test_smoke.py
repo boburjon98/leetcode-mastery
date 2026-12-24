@@ -3856,3 +3856,10 @@ def test_maximum_total_subarray_value_i():
     s = load("13-contests/3689-maximum-total-subarray-value-i.py")
     assert s.maxTotalValue([1, 3, 2], 2) == 4
     assert s.maxTotalValue([4, 2, 5, 1], 3) == 12
+
+
+def test_sorted_gcd_pair_queries():
+    s = load("13-contests/3312-sorted-gcd-pair-queries.py")
+    assert s.gcdValues([2, 3, 4], [0, 2, 2]) == [1, 2, 2]
+    assert s.gcdValues([4, 4, 2, 1], [5, 3, 1, 0]) == [4, 2, 1, 1]
+    assert s.gcdValues([2, 2], [0, 0]) == [2, 2]

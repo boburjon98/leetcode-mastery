@@ -39,6 +39,7 @@ Update after each LeetCode submit.
 
 | 2026-12-24 | 319 | Bulb Switcher | Contests | Accepted | Python3; integer square root; bilingual |
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
+| 2026-12-24 | 3312 | Sorted GCD Pair Queries | Contests | Accepted | Python3; exact gcd pair counts; bilingual |
 | 2026-12-24 | 3317 | Find the Number of Possible Ways for an Event | Contests | Accepted | Python3; Stirling stage scores; bilingual |
 | 2026-12-24 | 3320 | Count The Number of Winning Sequences | Contests | Accepted | Python3; score-difference DP; bilingual |
 | 2026-12-24 | 3321 | Find X-Sum of All K-Long Subarrays II | Contests | Accepted | Python3; sliding top-x sum; bilingual |
