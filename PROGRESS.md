@@ -249,6 +249,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3789 | Minimum Cost to Acquire Required Items | Contests | Accepted | Python3; both-item need costs; bilingual |
 | 2026-12-21 | 3790 | Smallest All-Ones Multiple | Contests | Accepted | Python3; repunit remainder cycle; bilingual |
 | 2026-12-18 | 3791 | Number of Balanced Integers in a Range | Contests | Accepted | Python3; digit DP odd/even; bilingual |
+| 2026-12-25 | 3794 | Reverse String Prefix | Contests | Accepted | Python3; reverse first k chars; bilingual |
 | 2026-12-21 | 3795 | Minimum Subarray Length With Distinct Sum At Least K | Contests | Accepted | Python3; distinct-sum window; bilingual |
 | 2026-12-21 | 3796 | Find Maximum Value in a Constrained Sequence | Contests | Accepted | Python3; bidirectional cap sweep; bilingual |
 | 2026-12-19 | 3797 | Count Routes to Climb a Rectangular Grid | Contests | Accepted | Python3; grid route prefix DP; bilingual |

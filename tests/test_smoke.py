@@ -3970,3 +3970,10 @@ def test_minimum_operations_to_transform_string():
     s = load("13-contests/3675-minimum-operations-to-transform-string.py")
     assert s.minOperations("yz") == 2
     assert s.minOperations("a") == 0
+
+
+def test_reverse_string_prefix():
+    s = load("13-contests/3794-reverse-string-prefix.py")
+    assert s.reversePrefix("abcd", 2) == "bacd"
+    assert s.reversePrefix("xyz", 3) == "zyx"
+    assert s.reversePrefix("hey", 1) == "hey"
