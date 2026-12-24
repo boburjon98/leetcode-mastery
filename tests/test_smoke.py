@@ -3732,3 +3732,96 @@ def test_bulb_switcher():
     assert s.bulbSwitch(3) == 1
     assert s.bulbSwitch(0) == 0
     assert s.bulbSwitch(1) == 1
+
+
+def test_longest_fibonacci_subarray():
+    s = load("13-contests/3708-longest-fibonacci-subarray.py")
+    assert s.longestSubarray([1, 1, 1, 1, 2, 3, 5, 1]) == 5
+    assert s.longestSubarray([5, 2, 7, 9, 16]) == 5
+    assert s.longestSubarray([1000000000, 1000000000, 1000000000]) == 2
+
+
+def test_find_the_degree_of_each_vertex():
+    s = load("13-contests/3898-find-the-degree-of-each-vertex.py")
+    assert s.findDegrees([[0, 1, 1], [1, 0, 1], [1, 1, 0]]) == [2, 2, 2]
+    assert s.findDegrees([[0, 1, 0], [1, 0, 0], [0, 0, 0]]) == [1, 1, 0]
+    assert s.findDegrees([[0]]) == [0]
+
+
+def test_total_characters_in_string_after_transformations_ii():
+    s = load("13-contests/3337-total-characters-in-string-after-transformations-ii.py")
+    assert s.lengthAfterTransformations("abcyy", 2, [1] * 25 + [2]) == 7
+    assert s.lengthAfterTransformations("azbk", 1, [2] * 26) == 8
+
+
+def test_remove_k_balanced_substrings():
+    s = load("13-contests/3703-remove-k-balanced-substrings.py")
+    assert s.removeSubstring("(())", 1) == ""
+    assert s.removeSubstring("(()(", 1) == "(("
+    assert s.removeSubstring("((()))()()()", 3) == "()()()"
+
+
+def test_find_the_number_of_subsequences_with_equal_gcd():
+    s = load("13-contests/3336-find-the-number-of-subsequences-with-equal-gcd.py")
+    assert s.subsequencePairCount([1, 2, 3, 4]) == 10
+    assert s.subsequencePairCount([10, 20, 30]) == 2
+    assert s.subsequencePairCount([1, 1, 1, 1]) == 50
+
+
+def test_longest_subsequence_with_non_zero_bitwise_xor():
+    s = load("13-contests/3702-longest-subsequence-with-non-zero-bitwise-xor.py")
+    assert s.longestSubsequence([1, 2, 3]) == 2
+    assert s.longestSubsequence([2, 3, 4]) == 3
+
+
+def test_traffic_signal_color():
+    s = load("13-contests/3894-traffic-signal-color.py")
+    assert s.trafficSignal(60) == "Red"
+    assert s.trafficSignal(5) == "Invalid"
+
+
+def test_find_the_original_typed_string_ii():
+    s = load("13-contests/3333-find-the-original-typed-string-ii.py")
+    assert s.possibleStringCount("aabbccdd", 7) == 5
+    assert s.possibleStringCount("aabbccdd", 8) == 1
+    assert s.possibleStringCount("aaabbb", 3) == 8
+
+
+def test_split_array_with_minimum_difference():
+    s = load("13-contests/3698-split-array-with-minimum-difference.py")
+    assert s.splitArray([1, 3, 2]) == 2
+    assert s.splitArray([1, 2, 4, 3]) == 4
+    assert s.splitArray([3, 1, 2]) == -1
+
+
+def test_check_if_dfs_strings_are_palindromes():
+    s = load("13-contests/3327-check-if-dfs-strings-are-palindromes.py")
+    assert s.findAnswer([-1, 0, 0, 1, 1, 2], "aababa") == [True, True, False, True, True, True]
+    assert s.findAnswer([-1, 0, 0, 0, 0], "aabcb") == [True, True, True, True, True]
+
+
+def test_distinct_points_reachable_after_substring_removal():
+    s = load("13-contests/3694-distinct-points-reachable-after-substring-removal.py")
+    assert s.distinctPoints("LUL", 1) == 2
+    assert s.distinctPoints("UDLR", 4) == 1
+    assert s.distinctPoints("UU", 1) == 1
+
+
+def test_first_matching_character_from_both_ends():
+    s = load("13-contests/3884-first-matching-character-from-both-ends.py")
+    assert s.firstMatchingIndex("abcacbd") == 1
+    assert s.firstMatchingIndex("abc") == 1
+    assert s.firstMatchingIndex("abcdab") == -1
+
+
+def test_find_x_sum_of_all_k_long_subarrays_ii():
+    s = load("13-contests/3321-find-x-sum-of-all-k-long-subarrays-ii.py")
+    assert s.findXSum([1, 1, 2, 2, 3, 4, 2, 3], 6, 2) == [6, 10, 12]
+    assert s.findXSum([3, 8, 7, 8, 7, 5], 2, 2) == [11, 15, 15, 15, 12]
+
+
+def test_climbing_stairs_ii():
+    s = load("13-contests/3693-climbing-stairs-ii.py")
+    assert s.climbStairs(4, [1, 2, 3, 4]) == 13
+    assert s.climbStairs(4, [5, 1, 6, 2]) == 11
+    assert s.climbStairs(3, [9, 8, 3]) == 12
