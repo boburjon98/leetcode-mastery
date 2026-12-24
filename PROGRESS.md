@@ -39,6 +39,9 @@ Update after each LeetCode submit.
 
 | 2026-12-24 | 319 | Bulb Switcher | Contests | Accepted | Python3; integer square root; bilingual |
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
+| 2026-12-24 | 3303 | Find the Occurrence of First Almost Equal Substring | Contests | Accepted | Python3; z prefix suffix match; bilingual |
+| 2026-12-24 | 3307 | Find the K-th Character in String Game II | Contests | Accepted | Python3; undo doubling shifts; bilingual |
+| 2026-12-24 | 3311 | Construct 2D Grid Matching Graph Layout | Contests | Accepted | Python3; border walk grid fill; bilingual |
 | 2026-12-24 | 3312 | Sorted GCD Pair Queries | Contests | Accepted | Python3; exact gcd pair counts; bilingual |
 | 2026-12-24 | 3317 | Find the Number of Possible Ways for an Event | Contests | Accepted | Python3; Stirling stage scores; bilingual |
 | 2026-12-24 | 3320 | Count The Number of Winning Sequences | Contests | Accepted | Python3; score-difference DP; bilingual |
@@ -155,6 +158,8 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3674 | Minimum Operations to Equalize Array | Contests | Accepted | Python3; equal or one AND; bilingual |
 | 2026-12-19 | 3677 | Count Binary Palindromic Numbers | Contests | Accepted | Python3; binary palindrome count; bilingual |
 | 2026-12-20 | 3678 | Smallest Absent Positive Greater Than Average | Contests | Accepted | Python3; scan above average; bilingual |
+| 2026-12-24 | 3679 | Minimum Discards to Balance Inventory | Contests | Accepted | Python3; window type keep queues; bilingual |
+| 2026-12-24 | 3680 | Generate Schedule | Contests | Accepted | Python3; ordered match backtrack; bilingual |
 | 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
 | 2026-12-21 | 3684 | Maximize Sum of At Most K Distinct Elements | Contests | Accepted | Python3; top k distinct values; bilingual |
 | 2026-12-24 | 3685 | Subsequence Sum After Capping Elements | Contests | Accepted | Python3; rising cap subset sums; bilingual |
@@ -263,6 +268,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3819 | Rotate Non Negative Elements | Contests | Accepted | Python3; rotate non-negative slots; bilingual |
 | 2026-12-20 | 3820 | Pythagorean Distance Nodes in a Tree | Contests | Accepted | Python3; three BFS distances; bilingual |
 | 2026-12-17 | 3821 | Find Nth Smallest Integer With K One Bits | Contests | Accepted | Python3; comb bit greedy; bilingual |
+| 2026-12-24 | 3823 | Reverse Letters Then Special Characters in a String | Contests | Accepted | Python3; reverse by character class; bilingual |
 | 2026-12-20 | 3824 | Minimum K to Reduce Array Within Limit | Contests | Accepted | Python3; binary search step k; bilingual |
 | 2026-12-20 | 3825 | Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND | Contests | Accepted | Python3; LIS per shared bit; bilingual |
 | 2026-12-17 | 3826 | Minimum Partition Score | Contests | Accepted | Python3; partition DP DnC; bilingual |
@@ -273,6 +279,7 @@ Update after each LeetCode submit.
 | 2026-12-20 | 3834 | Merge Adjacent Equal Elements | Contests | Accepted | Python3; adjacent equal stack; bilingual |
 | 2026-12-20 | 3835 | Count Subarrays With Cost Less Than or Equal to K | Contests | Accepted | Python3; cost window deques; bilingual |
 | 2026-12-17 | 3836 | Maximum Score Using Exactly K Pairs | Contests | Accepted | Python3; pair DP prefixes; bilingual |
+| 2026-12-24 | 3838 | Weighted Word Mapping | Contests | Accepted | Python3; reverse alphabet weights; bilingual |
 | 2026-12-20 | 3839 | Number of Prefix Connected Groups | Contests | Accepted | Python3; prefix group counts; bilingual |
 | 2026-12-20 | 3840 | House Robber V | Contests | Accepted | Python3; color-aware robber DP; bilingual |
 | 2026-12-23 | 3841 | Palindromic Path Queries in a Tree | Contests | Accepted | Python3; path mask XOR Fenwick; bilingual |

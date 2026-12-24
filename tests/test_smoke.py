@@ -3869,3 +3869,84 @@ def test_subsequence_sum_after_capping_elements():
     s = load("13-contests/3685-subsequence-sum-after-capping-elements.py")
     assert s.subsequenceSumAfterCapping([4, 3, 2, 4], 5) == [False, False, True, True]
     assert s.subsequenceSumAfterCapping([1, 2, 3, 4, 5], 3) == [True, True, True, True, True]
+
+
+def test_weighted_word_mapping():
+    s = load("13-contests/3838-weighted-word-mapping.py")
+    weights = [5, 3, 12, 14, 1, 2, 3, 2, 10, 6, 6, 9, 7, 8, 7, 10, 8, 9, 6, 9, 9, 8, 3, 7, 7, 2]
+    assert s.mapWordWeights(["abcd", "def", "xyz"], weights) == "rij"
+    assert s.mapWordWeights(["a", "b", "c"], [1] * 26) == "yyy"
+    assert s.mapWordWeights(["abcd"], [7, 5, 3, 4, 3, 5, 4, 9, 4, 2, 2, 7, 10, 2, 5, 10, 6, 1, 2, 2, 4, 1, 3, 4, 4, 5]) == "g"
+
+
+def test_construct_2d_grid_matching_graph_layout():
+    s = load("13-contests/3311-construct-2d-grid-matching-graph-layout.py")
+
+    def valid(n, edges, grid):
+        flat = [x for row in grid for x in row]
+        if sorted(flat) != list(range(n)):
+            return False
+        rows, cols = len(grid), len(grid[0])
+        if rows * cols != n or any(len(row) != cols for row in grid):
+            return False
+        got = set()
+        for r in range(rows):
+            for c in range(cols):
+                if c + 1 < cols:
+                    a, b = grid[r][c], grid[r][c + 1]
+                    got.add((min(a, b), max(a, b)))
+                if r + 1 < rows:
+                    a, b = grid[r][c], grid[r + 1][c]
+                    got.add((min(a, b), max(a, b)))
+        want = {(min(a, b), max(a, b)) for a, b in edges}
+        return got == want
+
+    cases = [
+        (4, [[0, 1], [0, 2], [1, 3], [2, 3]]),
+        (5, [[0, 1], [1, 3], [2, 3], [2, 4]]),
+        (9, [[0, 1], [0, 4], [0, 5], [1, 7], [2, 3], [2, 4], [2, 5], [3, 6], [4, 6], [4, 7], [6, 8], [7, 8]]),
+    ]
+    for n, edges in cases:
+        assert valid(n, edges, s.constructGridLayout(n, edges))
+
+
+def test_generate_schedule():
+    s = load("13-contests/3680-generate-schedule.py")
+    assert s.generateSchedule(3) == []
+    sched = s.generateSchedule(5)
+    assert len(sched) == 20
+    seen = set()
+    for i, (home, away) in enumerate(sched):
+        assert home != away
+        assert (home, away) not in seen
+        seen.add((home, away))
+        if i:
+            assert set(sched[i - 1]).isdisjoint((home, away))
+    assert len(seen) == 20
+
+
+def test_find_the_k_th_character_in_string_game_ii():
+    s = load("13-contests/3307-find-the-k-th-character-in-string-game-ii.py")
+    assert s.kthCharacter(5, [0, 0, 0]) == "a"
+    assert s.kthCharacter(10, [0, 1, 0, 1]) == "b"
+
+
+def test_minimum_discards_to_balance_inventory():
+    s = load("13-contests/3679-minimum-discards-to-balance-inventory.py")
+    assert s.minArrivalsToDiscard([1, 2, 1, 3, 1], 4, 2) == 0
+    assert s.minArrivalsToDiscard([1, 2, 3, 3, 3, 4], 3, 2) == 1
+
+
+def test_reverse_letters_then_special_characters_in_a_string():
+    s = load("13-contests/3823-reverse-letters-then-special-characters-in-a-string.py")
+    assert s.reverseByType(")ebc#da@f(") == "(fad@cb#e)"
+    assert s.reverseByType("z") == "z"
+    assert s.reverseByType("!@#$%^&*()") == ")(*&^%$#@!"
+
+
+def test_find_the_occurrence_of_first_almost_equal_substring():
+    s = load("13-contests/3303-find-the-occurrence-of-first-almost-equal-substring.py")
+    assert s.minStartingIndex("abcdefg", "bcdffg") == 1
+    assert s.minStartingIndex("ababbababa", "bacaba") == 4
+    assert s.minStartingIndex("abcd", "dba") == -1
+    assert s.minStartingIndex("dde", "d") == 0
