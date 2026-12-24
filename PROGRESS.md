@@ -39,6 +39,7 @@ Update after each LeetCode submit.
 
 | 2026-12-24 | 319 | Bulb Switcher | Contests | Accepted | Python3; integer square root; bilingual |
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
+| 2026-12-25 | 3273 | Minimum Amount of Damage Dealt to Bob | Contests | Accepted | Python3; damage over kill time; bilingual |
 | 2026-12-24 | 3298 | Count Substrings That Can Be Rearranged to Contain a String II | Contests | Accepted | Python3; cover window counts; bilingual |
 | 2026-12-24 | 3303 | Find the Occurrence of First Almost Equal Substring | Contests | Accepted | Python3; z prefix suffix match; bilingual |
 | 2026-12-24 | 3307 | Find the K-th Character in String Game II | Contests | Accepted | Python3; undo doubling shifts; bilingual |

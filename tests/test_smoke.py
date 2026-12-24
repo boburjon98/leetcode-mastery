@@ -3977,3 +3977,10 @@ def test_reverse_string_prefix():
     assert s.reversePrefix("abcd", 2) == "bacd"
     assert s.reversePrefix("xyz", 3) == "zyx"
     assert s.reversePrefix("hey", 1) == "hey"
+
+
+def test_minimum_amount_of_damage_dealt_to_bob():
+    s = load("13-contests/3273-minimum-amount-of-damage-dealt-to-bob.py")
+    assert s.minDamage(4, [1, 2, 3, 4], [4, 5, 6, 8]) == 39
+    assert s.minDamage(1, [1, 1, 1, 1], [1, 2, 3, 4]) == 20
+    assert s.minDamage(8, [40], [59]) == 320
