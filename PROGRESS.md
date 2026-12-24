@@ -37,6 +37,7 @@ Update after each LeetCode submit.
 | | 62 | Unique Paths | 2D DP | | |
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
+| 2026-12-24 | 319 | Bulb Switcher | Contests | Accepted | Python3; integer square root; bilingual |
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
 | 2026-12-24 | 3343 | Count Number of Balanced Permutations | Contests | Accepted | Python3; even-index digit DP; bilingual |
 | 2026-12-23 | 3347 | Maximum Frequency of an Element After Performing Operations II | Contests | Accepted | Python3; reachable window frequency; bilingual |

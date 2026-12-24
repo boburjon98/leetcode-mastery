@@ -3725,3 +3725,10 @@ def test_count_number_of_balanced_permutations():
     assert s.countBalancedPermutations("123") == 2
     assert s.countBalancedPermutations("112") == 1
     assert s.countBalancedPermutations("12345") == 0
+
+
+def test_bulb_switcher():
+    s = load("13-contests/319-bulb-switcher.py")
+    assert s.bulbSwitch(3) == 1
+    assert s.bulbSwitch(0) == 0
+    assert s.bulbSwitch(1) == 1
