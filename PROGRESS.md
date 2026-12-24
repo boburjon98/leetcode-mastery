@@ -39,6 +39,7 @@ Update after each LeetCode submit.
 
 | 2026-12-24 | 319 | Bulb Switcher | Contests | Accepted | Python3; integer square root; bilingual |
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
+| 2026-12-24 | 3298 | Count Substrings That Can Be Rearranged to Contain a String II | Contests | Accepted | Python3; cover window counts; bilingual |
 | 2026-12-24 | 3303 | Find the Occurrence of First Almost Equal Substring | Contests | Accepted | Python3; z prefix suffix match; bilingual |
 | 2026-12-24 | 3307 | Find the K-th Character in String Game II | Contests | Accepted | Python3; undo doubling shifts; bilingual |
 | 2026-12-24 | 3311 | Construct 2D Grid Matching Graph Layout | Contests | Accepted | Python3; border walk grid fill; bilingual |
@@ -156,6 +157,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3666 | Minimum Operations to Equalize Binary String | Contests | Accepted | Python3; zero-count BFS; bilingual |
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
 | 2026-12-20 | 3674 | Minimum Operations to Equalize Array | Contests | Accepted | Python3; equal or one AND; bilingual |
+| 2026-12-24 | 3676 | Count Bowl Subarrays | Contests | Accepted | Python3; nearest greater bowls; bilingual |
 | 2026-12-19 | 3677 | Count Binary Palindromic Numbers | Contests | Accepted | Python3; binary palindrome count; bilingual |
 | 2026-12-20 | 3678 | Smallest Absent Positive Greater Than Average | Contests | Accepted | Python3; scan above average; bilingual |
 | 2026-12-24 | 3679 | Minimum Discards to Balance Inventory | Contests | Accepted | Python3; window type keep queues; bilingual |

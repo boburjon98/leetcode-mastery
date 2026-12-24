@@ -3950,3 +3950,17 @@ def test_find_the_occurrence_of_first_almost_equal_substring():
     assert s.minStartingIndex("ababbababa", "bacaba") == 4
     assert s.minStartingIndex("abcd", "dba") == -1
     assert s.minStartingIndex("dde", "d") == 0
+
+
+def test_count_bowl_subarrays():
+    s = load("13-contests/3676-count-bowl-subarrays.py")
+    assert s.bowlSubarrays([2, 5, 3, 1, 4]) == 2
+    assert s.bowlSubarrays([5, 1, 2, 3, 4]) == 3
+    assert s.bowlSubarrays([1000000000, 999999999, 999999998]) == 0
+
+
+def test_count_substrings_that_can_be_rearranged_to_contain_a_string_ii():
+    s = load("13-contests/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii.py")
+    assert s.validSubstringCount("bcca", "abc") == 1
+    assert s.validSubstringCount("abcabc", "abc") == 10
+    assert s.validSubstringCount("abcabc", "aaabc") == 0
