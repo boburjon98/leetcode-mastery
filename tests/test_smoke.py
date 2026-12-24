@@ -4004,3 +4004,9 @@ def test_xor_after_range_multiplication_queries_i():
     s = load("13-contests/3653-xor-after-range-multiplication-queries-i.py")
     assert s.xorAfterQueries([1, 1, 1], [[0, 2, 1, 4]]) == 4
     assert s.xorAfterQueries([2, 3, 1, 5, 4], [[1, 4, 2, 3], [0, 2, 1, 2]]) == 31
+
+
+def test_maximum_xor_score_subarray_queries():
+    s = load("13-contests/3277-maximum-xor-score-subarray-queries.py")
+    assert s.maximumSubarrayXor([2, 8, 4, 32, 16, 1], [[0, 2], [1, 4], [0, 5]]) == [12, 60, 60]
+    assert s.maximumSubarrayXor([0, 7, 3, 2, 8, 5, 1], [[0, 3], [1, 5], [2, 4], [2, 6], [5, 6]]) == [7, 14, 11, 14, 5]
