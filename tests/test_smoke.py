@@ -3984,3 +3984,10 @@ def test_minimum_amount_of_damage_dealt_to_bob():
     assert s.minDamage(4, [1, 2, 3, 4], [4, 5, 6, 8]) == 39
     assert s.minDamage(1, [1, 1, 1, 1], [1, 2, 3, 4]) == 20
     assert s.minDamage(8, [40], [59]) == 320
+
+
+def test_partition_array_into_k_distinct_groups():
+    s = load("13-contests/3659-partition-array-into-k-distinct-groups.py")
+    assert s.partitionArray([1, 2, 3, 4], 2) is True
+    assert s.partitionArray([3, 5, 2, 2], 2) is True
+    assert s.partitionArray([1, 5, 2, 3], 3) is False
