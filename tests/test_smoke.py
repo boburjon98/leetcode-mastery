@@ -3843,3 +3843,10 @@ def test_construct_uniform_parity_array_i():
     s = load("13-contests/3875-construct-uniform-parity-array-i.py")
     assert s.uniformArray([2, 3]) is True
     assert s.uniformArray([4, 6]) is True
+
+
+def test_find_the_number_of_possible_ways_for_an_event():
+    s = load("13-contests/3317-find-the-number-of-possible-ways-for-an-event.py")
+    assert s.numberOfWays(1, 2, 3) == 6
+    assert s.numberOfWays(5, 2, 1) == 32
+    assert s.numberOfWays(3, 3, 4) == 684
