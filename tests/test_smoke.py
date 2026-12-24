@@ -4010,3 +4010,10 @@ def test_maximum_xor_score_subarray_queries():
     s = load("13-contests/3277-maximum-xor-score-subarray-queries.py")
     assert s.maximumSubarrayXor([2, 8, 4, 32, 16, 1], [[0, 2], [1, 4], [0, 5]]) == [12, 60, 60]
     assert s.maximumSubarrayXor([0, 7, 3, 2, 8, 5, 1], [[0, 3], [1, 5], [2, 4], [2, 6], [5, 6]]) == [7, 14, 11, 14, 5]
+
+
+def test_twisted_mirror_path_count():
+    s = load("13-contests/3665-twisted-mirror-path-count.py")
+    assert s.uniquePaths([[0, 1, 0], [0, 0, 1], [1, 0, 0]]) == 5
+    assert s.uniquePaths([[0, 0], [0, 0]]) == 2
+    assert s.uniquePaths([[0, 1, 1], [1, 1, 0]]) == 1

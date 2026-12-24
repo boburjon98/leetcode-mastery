@@ -159,6 +159,7 @@ Update after each LeetCode submit.
 | 2026-12-25 | 3659 | Partition Array Into K-Distinct Groups | Contests | Accepted | Python3; frequency vs group count; bilingual |
 | 2026-12-20 | 3661 | Maximum Walls Destroyed by Robots | Contests | Accepted | Python3; robot shot DP; bilingual |
 | 2026-12-20 | 3663 | Find The Least Frequent Digit | Contests | Accepted | Python3; rarest smallest digit; bilingual |
+| 2026-12-25 | 3665 | Twisted Mirror Path Count | Contests | Accepted | Python3; mirror reflection paths; bilingual |
 | 2026-12-19 | 3666 | Minimum Operations to Equalize Binary String | Contests | Accepted | Python3; zero-count BFS; bilingual |
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
 | 2026-12-20 | 3674 | Minimum Operations to Equalize Array | Contests | Accepted | Python3; equal or one AND; bilingual |
