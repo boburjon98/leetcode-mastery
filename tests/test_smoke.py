@@ -3964,3 +3964,9 @@ def test_count_substrings_that_can_be_rearranged_to_contain_a_string_ii():
     assert s.validSubstringCount("bcca", "abc") == 1
     assert s.validSubstringCount("abcabc", "abc") == 10
     assert s.validSubstringCount("abcabc", "aaabc") == 0
+
+
+def test_minimum_operations_to_transform_string():
+    s = load("13-contests/3675-minimum-operations-to-transform-string.py")
+    assert s.minOperations("yz") == 2
+    assert s.minOperations("a") == 0

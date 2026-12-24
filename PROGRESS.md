@@ -157,6 +157,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3666 | Minimum Operations to Equalize Binary String | Contests | Accepted | Python3; zero-count BFS; bilingual |
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
 | 2026-12-20 | 3674 | Minimum Operations to Equalize Array | Contests | Accepted | Python3; equal or one AND; bilingual |
+| 2026-12-25 | 3675 | Minimum Operations to Transform String | Contests | Accepted | Python3; farthest letter to a; bilingual |
 | 2026-12-24 | 3676 | Count Bowl Subarrays | Contests | Accepted | Python3; nearest greater bowls; bilingual |
 | 2026-12-19 | 3677 | Count Binary Palindromic Numbers | Contests | Accepted | Python3; binary palindrome count; bilingual |
 | 2026-12-20 | 3678 | Smallest Absent Positive Greater Than Average | Contests | Accepted | Python3; scan above average; bilingual |
