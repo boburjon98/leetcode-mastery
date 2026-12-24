@@ -3825,3 +3825,21 @@ def test_climbing_stairs_ii():
     assert s.climbStairs(4, [1, 2, 3, 4]) == 13
     assert s.climbStairs(4, [5, 1, 6, 2]) == 11
     assert s.climbStairs(3, [9, 8, 3]) == 12
+
+
+def test_count_the_number_of_winning_sequences():
+    s = load("13-contests/3320-count-the-number-of-winning-sequences.py")
+    assert s.countWinningSequences("FFF") == 3
+    assert s.countWinningSequences("FWEFW") == 18
+
+
+def test_split_and_merge_array_transformation():
+    s = load("13-contests/3690-split-and-merge-array-transformation.py")
+    assert s.minSplitMerge([3, 1, 2], [1, 2, 3]) == 1
+    assert s.minSplitMerge([1, 1, 2, 3, 4, 5], [5, 4, 3, 2, 1, 1]) == 3
+
+
+def test_construct_uniform_parity_array_i():
+    s = load("13-contests/3875-construct-uniform-parity-array-i.py")
+    assert s.uniformArray([2, 3]) is True
+    assert s.uniformArray([4, 6]) is True

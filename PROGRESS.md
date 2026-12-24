@@ -39,6 +39,7 @@ Update after each LeetCode submit.
 
 | 2026-12-24 | 319 | Bulb Switcher | Contests | Accepted | Python3; integer square root; bilingual |
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
+| 2026-12-24 | 3320 | Count The Number of Winning Sequences | Contests | Accepted | Python3; score-difference DP; bilingual |
 | 2026-12-24 | 3321 | Find X-Sum of All K-Long Subarrays II | Contests | Accepted | Python3; sliding top-x sum; bilingual |
 | 2026-12-24 | 3327 | Check if DFS Strings Are Palindromes | Contests | Accepted | Python3; postorder segment hashes; bilingual |
 | 2026-12-24 | 3333 | Find the Original Typed String II | Contests | Accepted | Python3; run-length knapsack; bilingual |
@@ -155,6 +156,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
 | 2026-12-21 | 3684 | Maximize Sum of At Most K Distinct Elements | Contests | Accepted | Python3; top k distinct values; bilingual |
 | 2026-12-21 | 3686 | Number of Stable Subsequences | Contests | Accepted | Python3; parity run counts; bilingual |
+| 2026-12-24 | 3690 | Split and Merge Array Transformation | Contests | Accepted | Python3; subarray-move BFS; bilingual |
 | 2026-12-19 | 3691 | Maximum Total Subarray Value II | Contests | Accepted | Python3; sparse table top-k; bilingual |
 | 2026-12-19 | 3692 | Majority Frequency Characters | Contests | Accepted | Python3; frequency group size; bilingual |
 | 2026-12-24 | 3693 | Climbing Stairs II | Contests | Accepted | Python3; jump cost DP; bilingual |
@@ -289,6 +291,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3863 | Minimum Operations to Sort a String | Contests | Accepted | Python3; substring sort cases; bilingual |
 | 2026-12-18 | 3864 | Minimum Cost to Partition a Binary String | Contests | Accepted | Python3; equal-split DP; bilingual |
 | 2026-12-18 | 3873 | Maximum Points Activated with One Addition | Contests | Accepted | Python3; UF x/y components; bilingual |
+| 2026-12-24 | 3875 | Construct Uniform Parity Array I | Contests | Accepted | Python3; always uniform parity; bilingual |
 | 2026-12-21 | 3876 | Construct Uniform Parity Array II | Contests | Accepted | Python3; smallest odd parity fix; bilingual |
 | 2026-12-19 | 3877 | Minimum Removals to Achieve Target XOR | Contests | Accepted | Python3; MITM subset xor; bilingual |
 | 2026-12-18 | 3852 | Smallest Pair With Different Frequencies | Contests | Accepted | Python3; freq pair scan; bilingual |
