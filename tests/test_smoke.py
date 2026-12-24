@@ -3863,3 +3863,9 @@ def test_sorted_gcd_pair_queries():
     assert s.gcdValues([2, 3, 4], [0, 2, 2]) == [1, 2, 2]
     assert s.gcdValues([4, 4, 2, 1], [5, 3, 1, 0]) == [4, 2, 1, 1]
     assert s.gcdValues([2, 2], [0, 0]) == [2, 2]
+
+
+def test_subsequence_sum_after_capping_elements():
+    s = load("13-contests/3685-subsequence-sum-after-capping-elements.py")
+    assert s.subsequenceSumAfterCapping([4, 3, 2, 4], 5) == [False, False, True, True]
+    assert s.subsequenceSumAfterCapping([1, 2, 3, 4, 5], 3) == [True, True, True, True, True]
