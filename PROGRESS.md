@@ -157,6 +157,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3681 | Maximum XOR of Subsequences | Contests | Accepted | Python3; linear basis max xor; bilingual |
 | 2026-12-21 | 3684 | Maximize Sum of At Most K Distinct Elements | Contests | Accepted | Python3; top k distinct values; bilingual |
 | 2026-12-21 | 3686 | Number of Stable Subsequences | Contests | Accepted | Python3; parity run counts; bilingual |
+| 2026-12-24 | 3689 | Maximum Total Subarray Value I | Contests | Accepted | Python3; repeat whole-array range; bilingual |
 | 2026-12-24 | 3690 | Split and Merge Array Transformation | Contests | Accepted | Python3; subarray-move BFS; bilingual |
 | 2026-12-19 | 3691 | Maximum Total Subarray Value II | Contests | Accepted | Python3; sparse table top-k; bilingual |
 | 2026-12-19 | 3692 | Majority Frequency Characters | Contests | Accepted | Python3; frequency group size; bilingual |
