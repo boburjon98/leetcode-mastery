@@ -3991,3 +3991,10 @@ def test_partition_array_into_k_distinct_groups():
     assert s.partitionArray([1, 2, 3, 4], 2) is True
     assert s.partitionArray([3, 5, 2, 2], 2) is True
     assert s.partitionArray([1, 5, 2, 3], 3) is False
+
+
+def test_find_the_count_of_good_integers():
+    s = load("13-contests/3272-find-the-count-of-good-integers.py")
+    assert s.countGoodIntegers(3, 5) == 27
+    assert s.countGoodIntegers(1, 4) == 2
+    assert s.countGoodIntegers(5, 6) == 2468
