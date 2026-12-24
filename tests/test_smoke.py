@@ -3998,3 +3998,9 @@ def test_find_the_count_of_good_integers():
     assert s.countGoodIntegers(3, 5) == 27
     assert s.countGoodIntegers(1, 4) == 2
     assert s.countGoodIntegers(5, 6) == 2468
+
+
+def test_xor_after_range_multiplication_queries_i():
+    s = load("13-contests/3653-xor-after-range-multiplication-queries-i.py")
+    assert s.xorAfterQueries([1, 1, 1], [[0, 2, 1, 4]]) == 4
+    assert s.xorAfterQueries([2, 3, 1, 5, 4], [[1, 4, 2, 3], [0, 2, 1, 2]]) == 31

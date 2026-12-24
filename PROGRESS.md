@@ -153,6 +153,7 @@ Update after each LeetCode submit.
 | 2026-12-22 | 3643 | Flip Square Submatrix Vertically | Contests | Accepted | Python3; reverse square rows; bilingual |
 | 2026-12-19 | 3646 | Next Special Palindrome Number | Contests | Accepted | Python3; precompute special pals; bilingual |
 | 2026-12-19 | 3651 | Minimum Cost Path with Teleportations | Contests | Accepted | Python3; layered teleport DP; bilingual |
+| 2026-12-25 | 3653 | XOR After Range Multiplication Queries I | Contests | Accepted | Python3; strided range multiply; bilingual |
 | 2026-12-19 | 3655 | XOR After Range Multiplication Queries II | Contests | Accepted | Python3; sqrt step chains; bilingual |
 | 2026-12-25 | 3659 | Partition Array Into K-Distinct Groups | Contests | Accepted | Python3; frequency vs group count; bilingual |
 | 2026-12-20 | 3661 | Maximum Walls Destroyed by Robots | Contests | Accepted | Python3; robot shot DP; bilingual |
