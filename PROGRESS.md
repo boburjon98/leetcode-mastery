@@ -41,6 +41,7 @@ Update after each LeetCode submit.
 | 2026-12-25 | 672 | Bulb Switcher II | Contests | Accepted | Python3; bulb and press cases; bilingual |
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
 | 2026-12-25 | 3256 | Maximum Value Sum by Placing Three Rooks I | Contests | Accepted | Python3; top three cells per row; bilingual |
+| 2026-12-25 | 3261 | Count Substrings That Satisfy K-Constraint II | Contests | Accepted | Python3; farthest valid right; bilingual |
 | 2026-12-25 | 3272 | Find the Count of Good Integers | Contests | Accepted | Python3; k-palindrome rearrangements; bilingual |
 | 2026-12-25 | 3273 | Minimum Amount of Damage Dealt to Bob | Contests | Accepted | Python3; damage over kill time; bilingual |
 | 2026-12-25 | 3276 | Select Cells in Grid With Maximum Score | Contests | Accepted | Python3; value rows bitmask DP; bilingual |

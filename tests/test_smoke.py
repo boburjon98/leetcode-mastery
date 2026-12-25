@@ -4088,3 +4088,9 @@ def test_minimum_sum_after_divisible_sum_deletions():
     s = load("13-contests/3654-minimum-sum-after-divisible-sum-deletions.py")
     assert s.minArraySum([1, 1, 1], 2) == 1
     assert s.minArraySum([3, 1, 4, 1, 5], 3) == 5
+
+
+def test_count_substrings_that_satisfy_k_constraint_ii():
+    s = load("13-contests/3261-count-substrings-that-satisfy-k-constraint-ii.py")
+    assert s.countKConstraintSubstrings("0001111", 2, [[0, 6]]) == [26]
+    assert s.countKConstraintSubstrings("010101", 1, [[0, 5], [1, 4], [2, 3]]) == [15, 9, 3]
