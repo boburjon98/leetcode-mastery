@@ -4030,3 +4030,9 @@ def test_mirror_distance_of_an_integer():
     assert s.mirrorDistance(25) == 27
     assert s.mirrorDistance(10) == 9
     assert s.mirrorDistance(7) == 0
+
+
+def test_find_the_maximum_sequence_value_of_array():
+    s = load("13-contests/3287-find-the-maximum-sequence-value-of-array.py")
+    assert s.maxValue([2, 6, 7], 1) == 5
+    assert s.maxValue([4, 2, 5, 6, 7], 2) == 2
