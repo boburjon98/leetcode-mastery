@@ -38,6 +38,7 @@ Update after each LeetCode submit.
 | | 1143 | Longest Common Subsequence | 2D DP | | |
 
 | 2026-12-24 | 319 | Bulb Switcher | Contests | Accepted | Python3; integer square root; bilingual |
+| 2026-12-25 | 672 | Bulb Switcher II | Contests | Accepted | Python3; bulb and press cases; bilingual |
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
 | 2026-12-25 | 3272 | Find the Count of Good Integers | Contests | Accepted | Python3; k-palindrome rearrangements; bilingual |
 | 2026-12-25 | 3273 | Minimum Amount of Damage Dealt to Bob | Contests | Accepted | Python3; damage over kill time; bilingual |

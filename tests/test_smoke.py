@@ -4036,3 +4036,10 @@ def test_find_the_maximum_sequence_value_of_array():
     s = load("13-contests/3287-find-the-maximum-sequence-value-of-array.py")
     assert s.maxValue([2, 6, 7], 1) == 5
     assert s.maxValue([4, 2, 5, 6, 7], 2) == 2
+
+
+def test_bulb_switcher_ii():
+    s = load("13-contests/672-bulb-switcher-ii.py")
+    assert s.flipLights(1, 1) == 2
+    assert s.flipLights(2, 1) == 3
+    assert s.flipLights(3, 1) == 4
