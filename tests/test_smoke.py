@@ -4062,3 +4062,16 @@ def test_minimum_moves_to_equal_array_elements_iii():
     s = load("13-contests/3736-minimum-moves-to-equal-array-elements-iii.py")
     assert s.minMoves([2, 1, 3]) == 3
     assert s.minMoves([4, 4, 5]) == 2
+
+
+def test_select_cells_in_grid_with_maximum_score():
+    s = load("13-contests/3276-select-cells-in-grid-with-maximum-score.py")
+    assert s.maxScore([[1, 2, 3], [4, 3, 2], [1, 1, 1]]) == 8
+    assert s.maxScore([[8, 7, 6], [8, 3, 2]]) == 15
+
+
+def test_find_missing_elements():
+    s = load("13-contests/3731-find-missing-elements.py")
+    assert s.findMissingElements([1, 4, 2, 5]) == [3]
+    assert s.findMissingElements([7, 8, 6, 9]) == []
+    assert s.findMissingElements([5, 1]) == [2, 3, 4]

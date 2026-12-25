@@ -42,6 +42,7 @@ Update after each LeetCode submit.
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
 | 2026-12-25 | 3272 | Find the Count of Good Integers | Contests | Accepted | Python3; k-palindrome rearrangements; bilingual |
 | 2026-12-25 | 3273 | Minimum Amount of Damage Dealt to Bob | Contests | Accepted | Python3; damage over kill time; bilingual |
+| 2026-12-25 | 3276 | Select Cells in Grid With Maximum Score | Contests | Accepted | Python3; value rows bitmask DP; bilingual |
 | 2026-12-25 | 3277 | Maximum XOR Score Subarray Queries | Contests | Accepted | Python3; interval XOR score DP; bilingual |
 | 2026-12-25 | 3283 | Maximum Number of Moves to Kill All Pawns | Contests | Accepted | Python3; knight BFS minimax; bilingual |
 | 2026-12-25 | 3287 | Find the Maximum Sequence Value of Array | Contests | Accepted | Python3; prefix suffix OR masks; bilingual |
@@ -211,6 +212,7 @@ Update after each LeetCode submit.
 | 2026-12-23 | 3727 | Maximum Alternating Sum of Squares | Contests | Accepted | Python3; largest squares on plus slots; bilingual |
 | 2026-12-23 | 3728 | Stable Subarrays With Equal Boundary and Interior Sum | Contests | Accepted | Python3; prefix delayed left ends; bilingual |
 | 2026-12-19 | 3729 | Count Distinct Subarrays Divisible by K in Sorted Array | Contests | Accepted | Python3; prefix mod + run dedup; bilingual |
+| 2026-12-25 | 3731 | Find Missing Elements | Contests | Accepted | Python3; missing range scan; bilingual |
 | 2026-12-23 | 3732 | Maximum Product of Three Elements After One Replacement | Contests | Accepted | Python3; endpoint replacement product; bilingual |
 | 2026-12-23 | 3733 | Minimum Time to Complete All Deliveries | Contests | Accepted | Python3; binary search delivery slots; bilingual |
 | 2026-12-20 | 3734 | Lexicographically Smallest Palindromic Permutation Greater Than Target | Contests | Accepted | Python3; palindrome prefix raise; bilingual |
