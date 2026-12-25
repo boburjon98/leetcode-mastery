@@ -4075,3 +4075,10 @@ def test_find_missing_elements():
     assert s.findMissingElements([1, 4, 2, 5]) == [3]
     assert s.findMissingElements([7, 8, 6, 9]) == []
     assert s.findMissingElements([5, 1]) == [2, 3, 4]
+
+
+def test_maximum_value_sum_by_placing_three_rooks_i():
+    s = load("13-contests/3256-maximum-value-sum-by-placing-three-rooks-i.py")
+    assert s.maximumValueSum([[-3, 1, 1, 1], [-3, 1, -3, 1], [-3, 2, 1, 1]]) == 4
+    assert s.maximumValueSum([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) == 15
+    assert s.maximumValueSum([[1, 1, 1], [1, 1, 1], [1, 1, 1]]) == 3
