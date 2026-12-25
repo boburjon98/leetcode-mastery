@@ -249,6 +249,7 @@ Update after each LeetCode submit.
 | 2026-12-21 | 3780 | Maximum Sum of Three Numbers Divisible by Three | Contests | Accepted | Python3; remainder bucket triples; bilingual |
 | 2026-12-21 | 3781 | Maximum Score After Binary Swaps | Contests | Accepted | Python3; leftward one max heap; bilingual |
 | 2026-12-18 | 3782 | Last Remaining Integer After Alternating Deletion Operations | Contests | Accepted | Python3; AP survivor scan; bilingual |
+| 2026-12-25 | 3783 | Mirror Distance of an Integer | Contests | Accepted | Python3; reverse digit distance; bilingual |
 | 2026-12-21 | 3784 | Minimum Deletion Cost to Make All Characters Equal | Contests | Accepted | Python3; keep costliest letter; bilingual |
 | 2026-12-19 | 3785 | Minimum Swaps to Avoid Forbidden Values | Contests | Accepted | Python3; bad-count swap bound; bilingual |
 | 2026-12-18 | 3786 | Total Sum of Interaction Cost in Tree Groups | Contests | Accepted | Python3; tree edge groups; bilingual |

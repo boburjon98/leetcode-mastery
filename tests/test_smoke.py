@@ -4023,3 +4023,10 @@ def test_length_of_the_longest_increasing_path():
     s = load("13-contests/3288-length-of-the-longest-increasing-path.py")
     assert s.maxPathLength([[3, 1], [2, 2], [4, 1], [0, 0], [5, 3]], 1) == 3
     assert s.maxPathLength([[2, 1], [7, 0], [5, 6]], 2) == 2
+
+
+def test_mirror_distance_of_an_integer():
+    s = load("13-contests/3783-mirror-distance-of-an-integer.py")
+    assert s.mirrorDistance(25) == 27
+    assert s.mirrorDistance(10) == 9
+    assert s.mirrorDistance(7) == 0
