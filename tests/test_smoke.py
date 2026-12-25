@@ -4043,3 +4043,9 @@ def test_bulb_switcher_ii():
     assert s.flipLights(1, 1) == 2
     assert s.flipLights(2, 1) == 3
     assert s.flipLights(3, 1) == 4
+
+
+def test_jump_game_ix():
+    s = load("13-contests/3660-jump-game-ix.py")
+    assert s.maxValue([2, 1, 3]) == [2, 2, 3]
+    assert s.maxValue([2, 3, 1]) == [3, 3, 3]
