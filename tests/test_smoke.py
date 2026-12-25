@@ -4049,3 +4049,10 @@ def test_jump_game_ix():
     s = load("13-contests/3660-jump-game-ix.py")
     assert s.maxValue([2, 1, 3]) == [2, 2, 3]
     assert s.maxValue([2, 3, 1]) == [3, 3, 3]
+
+
+def test_maximum_number_of_moves_to_kill_all_pawns():
+    s = load("13-contests/3283-maximum-number-of-moves-to-kill-all-pawns.py")
+    assert s.maxMoves(1, 1, [[0, 0]]) == 4
+    assert s.maxMoves(0, 2, [[1, 1], [2, 2], [3, 3]]) == 8
+    assert s.maxMoves(0, 0, [[1, 2], [2, 4]]) == 3

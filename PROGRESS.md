@@ -43,6 +43,7 @@ Update after each LeetCode submit.
 | 2026-12-25 | 3272 | Find the Count of Good Integers | Contests | Accepted | Python3; k-palindrome rearrangements; bilingual |
 | 2026-12-25 | 3273 | Minimum Amount of Damage Dealt to Bob | Contests | Accepted | Python3; damage over kill time; bilingual |
 | 2026-12-25 | 3277 | Maximum XOR Score Subarray Queries | Contests | Accepted | Python3; interval XOR score DP; bilingual |
+| 2026-12-25 | 3283 | Maximum Number of Moves to Kill All Pawns | Contests | Accepted | Python3; knight BFS minimax; bilingual |
 | 2026-12-25 | 3287 | Find the Maximum Sequence Value of Array | Contests | Accepted | Python3; prefix suffix OR masks; bilingual |
 | 2026-12-25 | 3288 | Length of the Longest Increasing Path | Contests | Accepted | Python3; split 2D LIS; bilingual |
 | 2026-12-24 | 3298 | Count Substrings That Can Be Rearranged to Contain a String II | Contests | Accepted | Python3; cover window counts; bilingual |
