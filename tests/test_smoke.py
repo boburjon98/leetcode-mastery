@@ -4082,3 +4082,9 @@ def test_maximum_value_sum_by_placing_three_rooks_i():
     assert s.maximumValueSum([[-3, 1, 1, 1], [-3, 1, -3, 1], [-3, 2, 1, 1]]) == 4
     assert s.maximumValueSum([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) == 15
     assert s.maximumValueSum([[1, 1, 1], [1, 1, 1], [1, 1, 1]]) == 3
+
+
+def test_minimum_sum_after_divisible_sum_deletions():
+    s = load("13-contests/3654-minimum-sum-after-divisible-sum-deletions.py")
+    assert s.minArraySum([1, 1, 1], 2) == 1
+    assert s.minArraySum([3, 1, 4, 1, 5], 3) == 5
