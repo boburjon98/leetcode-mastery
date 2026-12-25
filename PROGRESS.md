@@ -40,8 +40,12 @@ Update after each LeetCode submit.
 | 2026-12-24 | 319 | Bulb Switcher | Contests | Accepted | Python3; integer square root; bilingual |
 | 2026-12-25 | 672 | Bulb Switcher II | Contests | Accepted | Python3; bulb and press cases; bilingual |
 | 2026-12-23 | 2262 | Total Appeal of A String | Contests | Accepted | Python3; last occurrence appeal; bilingual |
+| 2026-12-25 | 3251 | Find the Count of Monotonic Pairs II | Contests | Accepted | Python3; prefix sum pair DP; bilingual |
 | 2026-12-25 | 3256 | Maximum Value Sum by Placing Three Rooks I | Contests | Accepted | Python3; top three cells per row; bilingual |
+| 2026-12-25 | 3260 | Find the Largest Palindrome Divisible by K | Contests | Accepted | Python3; remainder palindrome greedy; bilingual |
 | 2026-12-25 | 3261 | Count Substrings That Satisfy K-Constraint II | Contests | Accepted | Python3; farthest valid right; bilingual |
+| 2026-12-25 | 3266 | Final Array State After K Multiplication Operations II | Contests | Accepted | Python3; heap then modular rounds; bilingual |
+| 2026-12-25 | 3267 | Count Almost Equal Pairs II | Contests | Accepted | Python3; padded two-swap count; bilingual |
 | 2026-12-25 | 3272 | Find the Count of Good Integers | Contests | Accepted | Python3; k-palindrome rearrangements; bilingual |
 | 2026-12-25 | 3273 | Minimum Amount of Damage Dealt to Bob | Contests | Accepted | Python3; damage over kill time; bilingual |
 | 2026-12-25 | 3276 | Select Cells in Grid With Maximum Score | Contests | Accepted | Python3; value rows bitmask DP; bilingual |
@@ -160,7 +164,10 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3640 | Trionic Array II | Contests | Accepted | Python3; prefix run extrema; bilingual |
 | 2026-12-22 | 3643 | Flip Square Submatrix Vertically | Contests | Accepted | Python3; reverse square rows; bilingual |
 | 2026-12-19 | 3646 | Next Special Palindrome Number | Contests | Accepted | Python3; precompute special pals; bilingual |
+| 2026-12-25 | 3648 | Minimum Sensors to Cover Grid | Contests | Accepted | Python3; Chebyshev square tile; bilingual |
+| 2026-12-25 | 3649 | Number of Perfect Pairs | Contests | Accepted | Python3; sorted absolute two pointers; bilingual |
 | 2026-12-19 | 3651 | Minimum Cost Path with Teleportations | Contests | Accepted | Python3; layered teleport DP; bilingual |
+| 2026-12-25 | 3652 | Best Time to Buy and Sell Stock using Strategy | Contests | Accepted | Python3; one strategy window; bilingual |
 | 2026-12-25 | 3653 | XOR After Range Multiplication Queries I | Contests | Accepted | Python3; strided range multiply; bilingual |
 | 2026-12-25 | 3654 | Minimum Sum After Divisible Sum Deletions | Contests | Accepted | Python3; remainder prefix DP; bilingual |
 | 2026-12-19 | 3655 | XOR After Range Multiplication Queries II | Contests | Accepted | Python3; sqrt step chains; bilingual |
@@ -168,6 +175,7 @@ Update after each LeetCode submit.
 | 2026-12-25 | 3660 | Jump Game IX | Contests | Accepted | Python3; prefix max suffix min; bilingual |
 | 2026-12-20 | 3661 | Maximum Walls Destroyed by Robots | Contests | Accepted | Python3; robot shot DP; bilingual |
 | 2026-12-20 | 3663 | Find The Least Frequent Digit | Contests | Accepted | Python3; rarest smallest digit; bilingual |
+| 2026-12-25 | 3664 | Two-Letter Card Game | Contests | Accepted | Python3; pair cards containing x; bilingual |
 | 2026-12-25 | 3665 | Twisted Mirror Path Count | Contests | Accepted | Python3; mirror reflection paths; bilingual |
 | 2026-12-19 | 3666 | Minimum Operations to Equalize Binary String | Contests | Accepted | Python3; zero-count BFS; bilingual |
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
@@ -193,6 +201,7 @@ Update after each LeetCode submit.
 | 2026-12-19 | 3697 | Compute Decimal Representation | Contests | Accepted | Python3; nonzero place parts; bilingual |
 | 2026-12-19 | 3699 | Number of ZigZag Arrays I | Contests | Accepted | Python3; zigzag prefix DP; bilingual |
 | 2026-12-23 | 3700 | Number of ZigZag Arrays II | Contests | Accepted | Python3; zigzag matrix exponentiation; bilingual |
+| 2026-12-25 | 3701 | Compute Alternating Sum | Contests | Accepted | Python3; alternating index sum; bilingual |
 | 2026-12-24 | 3702 | Longest Subsequence With Non-Zero Bitwise XOR | Contests | Accepted | Python3; drop one nonzero xor; bilingual |
 | 2026-12-24 | 3703 | Remove K-Balanced Substrings | Contests | Accepted | Python3; run-length parenthesis stack; bilingual |
 | 2026-12-19 | 3704 | Count No-Zero Pairs That Sum to N | Contests | Accepted | Python3; digit DP carry ends; bilingual |

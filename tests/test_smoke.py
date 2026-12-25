@@ -4094,3 +4094,60 @@ def test_count_substrings_that_satisfy_k_constraint_ii():
     s = load("13-contests/3261-count-substrings-that-satisfy-k-constraint-ii.py")
     assert s.countKConstraintSubstrings("0001111", 2, [[0, 6]]) == [26]
     assert s.countKConstraintSubstrings("010101", 1, [[0, 5], [1, 4], [2, 3]]) == [15, 9, 3]
+
+
+def test_best_time_to_buy_and_sell_stock_using_strategy():
+    s = load("13-contests/3652-best-time-to-buy-and-sell-stock-using-strategy.py")
+    assert s.maxProfit([4, 2, 8], [-1, 0, 1], 2) == 10
+    assert s.maxProfit([5, 4, 3], [1, 1, 0], 2) == 9
+
+
+def test_find_the_count_of_monotonic_pairs_ii():
+    s = load("13-contests/3251-find-the-count-of-monotonic-pairs-ii.py")
+    assert s.countOfPairs([2, 3, 2]) == 4
+    assert s.countOfPairs([5, 5, 5, 5]) == 126
+
+
+def test_number_of_perfect_pairs():
+    s = load("13-contests/3649-number-of-perfect-pairs.py")
+    assert s.perfectPairs([0, 1, 2, 3]) == 2
+    assert s.perfectPairs([-3, 2, -1, 4]) == 4
+    assert s.perfectPairs([1, 10, 100, 1000]) == 0
+
+
+def test_find_the_largest_palindrome_divisible_by_k():
+    s = load("13-contests/3260-find-the-largest-palindrome-divisible-by-k.py")
+    assert s.largestPalindrome(3, 5) == "595"
+    assert s.largestPalindrome(1, 4) == "8"
+    assert s.largestPalindrome(5, 6) == "89898"
+
+
+def test_minimum_sensors_to_cover_grid():
+    s = load("13-contests/3648-minimum-sensors-to-cover-grid.py")
+    assert s.minSensors(5, 5, 1) == 4
+    assert s.minSensors(2, 2, 2) == 1
+
+
+def test_compute_alternating_sum():
+    s = load("13-contests/3701-compute-alternating-sum.py")
+    assert s.alternatingSum([1, 3, 5, 7]) == -4
+    assert s.alternatingSum([100]) == 100
+
+
+def test_final_array_state_after_k_multiplication_operations_ii():
+    s = load("13-contests/3266-final-array-state-after-k-multiplication-operations-ii.py")
+    assert s.getFinalState([2, 1, 3, 5, 6], 5, 2) == [8, 4, 6, 5, 6]
+    assert s.getFinalState([100000, 2000], 2, 1000000) == [999999307, 999999993]
+
+
+def test_two_letter_card_game():
+    s = load("13-contests/3664-two-letter-card-game.py")
+    assert s.score(["aa", "ab", "ba", "ac"], "a") == 2
+    assert s.score(["aa", "ab", "ba"], "a") == 1
+    assert s.score(["aa", "ab", "ba", "ac"], "b") == 0
+
+
+def test_count_almost_equal_pairs_ii():
+    s = load("13-contests/3267-count-almost-equal-pairs-ii.py")
+    assert s.countPairs([1023, 2310, 2130, 213]) == 4
+    assert s.countPairs([1, 10, 100]) == 3
