@@ -4056,3 +4056,9 @@ def test_maximum_number_of_moves_to_kill_all_pawns():
     assert s.maxMoves(1, 1, [[0, 0]]) == 4
     assert s.maxMoves(0, 2, [[1, 1], [2, 2], [3, 3]]) == 8
     assert s.maxMoves(0, 0, [[1, 2], [2, 4]]) == 3
+
+
+def test_minimum_moves_to_equal_array_elements_iii():
+    s = load("13-contests/3736-minimum-moves-to-equal-array-elements-iii.py")
+    assert s.minMoves([2, 1, 3]) == 3
+    assert s.minMoves([4, 4, 5]) == 2

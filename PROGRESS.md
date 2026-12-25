@@ -214,6 +214,7 @@ Update after each LeetCode submit.
 | 2026-12-23 | 3732 | Maximum Product of Three Elements After One Replacement | Contests | Accepted | Python3; endpoint replacement product; bilingual |
 | 2026-12-23 | 3733 | Minimum Time to Complete All Deliveries | Contests | Accepted | Python3; binary search delivery slots; bilingual |
 | 2026-12-20 | 3734 | Lexicographically Smallest Palindromic Permutation Greater Than Target | Contests | Accepted | Python3; palindrome prefix raise; bilingual |
+| 2026-12-25 | 3736 | Minimum Moves to Equal Array Elements III | Contests | Accepted | Python3; raise to maximum; bilingual |
 | 2026-12-23 | 3737 | Count Subarrays With Majority Element I | Contests | Accepted | Python3; majority count scan; bilingual |
 | 2026-12-23 | 3738 | Longest Non-Decreasing Subarray After Replacing at Most One Element | Contests | Accepted | Python3; join runs across one replace; bilingual |
 | 2026-12-23 | 3739 | Count Subarrays With Majority Element II | Contests | Accepted | Python3; prefix balance Fenwick; bilingual |
