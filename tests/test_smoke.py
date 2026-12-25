@@ -4151,3 +4151,10 @@ def test_count_almost_equal_pairs_ii():
     s = load("13-contests/3267-count-almost-equal-pairs-ii.py")
     assert s.countPairs([1023, 2310, 2130, 213]) == 4
     assert s.countPairs([1, 10, 100]) == 3
+
+
+def test_maximum_product_of_two_integers_with_no_common_bits():
+    s = load("13-contests/3670-maximum-product-of-two-integers-with-no-common-bits.py")
+    assert s.maxProduct([1, 2, 3, 4, 5, 6, 7]) == 12
+    assert s.maxProduct([5, 6, 4]) == 0
+    assert s.maxProduct([64, 8, 32]) == 2048

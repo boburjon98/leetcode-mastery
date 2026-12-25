@@ -178,6 +178,7 @@ Update after each LeetCode submit.
 | 2026-12-25 | 3664 | Two-Letter Card Game | Contests | Accepted | Python3; pair cards containing x; bilingual |
 | 2026-12-25 | 3665 | Twisted Mirror Path Count | Contests | Accepted | Python3; mirror reflection paths; bilingual |
 | 2026-12-19 | 3666 | Minimum Operations to Equalize Binary String | Contests | Accepted | Python3; zero-count BFS; bilingual |
+| 2026-12-25 | 3670 | Maximum Product of Two Integers With No Common Bits | Contests | Accepted | Python3; complementary submask max; bilingual |
 | 2026-12-19 | 3671 | Sum of Beautiful Subsequences | Contests | Accepted | Python3; gcd Fenwick beauty; bilingual |
 | 2026-12-20 | 3674 | Minimum Operations to Equalize Array | Contests | Accepted | Python3; equal or one AND; bilingual |
 | 2026-12-25 | 3675 | Minimum Operations to Transform String | Contests | Accepted | Python3; farthest letter to a; bilingual |
